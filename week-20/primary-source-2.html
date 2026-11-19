@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="author" content="Optima Academy Online">
+<meta name="author" content="Phyllis">
 <title>Herodotus, Histories, Book 5</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
@@ -32,7 +32,7 @@ h1,h2,h3{font-family:var(--head);font-weight:400;color:var(--terra-d);line-heigh
 
 /* hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:#EFE5D3}
-.hero::before{content:"";position:absolute;inset:0;background:url(img/head-l3-chigi.jpg) center 45%/cover;opacity:.22;filter:sepia(.5)}
+.hero::before{content:"";position:absolute;inset:0;background:url(img/ps2-herodotus.jpg) center 45%/cover;opacity:.22;filter:sepia(.5)}
 .hero .wrap{position:relative;padding:16px 20px 14px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
 .kicker{font:700 12px/1 system-ui,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
 .hero h1{font-size:30px;margin:0}
@@ -921,19 +921,54 @@ body.reading-open .asktab .at-n{display:none}
 .plate .ow-select .row-feedback{margin-top:5px;padding:5px 9px;font-size:13.5px;line-height:1.35}
 }
 
+/* workspace pass (kit, newer than live 19-21): a typed box wherever a task asks the student to write */
+.wsbox{margin:10px 0 6px;text-indent:0;break-inside:avoid}
+.wsbox label{display:block;font:600 15px/1.4 system-ui,sans-serif;color:var(--ink);margin:8px 0 5px}
+.wsbox textarea,.wsin{display:block;width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;font:16px/1.5 Georgia,serif;background:#fff;color:var(--ink);resize:none;user-select:text;text-indent:0;margin:0}
+.wsbox textarea:focus,.wsin:focus{outline:none;border-color:var(--terra)}
+.magnote .wsin{margin-top:8px;padding:6px 8px;font-size:15px}
+.vq-h{font:700 12px/1.2 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-d);margin:16px 0 4px}
+.vq{margin:0 0 8px}
+.flow sup.fnmark,sup.fnmark{font:600 .6em/1 system-ui,"Segoe UI",sans-serif;color:var(--ink2);vertical-align:super;margin:0 1px;user-select:none;-webkit-user-select:none}
+.ml-capg{display:none}
+.ml-stepcap{font:700 14.5px/1.35 system-ui,"Segoe UI",sans-serif;color:var(--ink);margin:0 2px 8px;min-height:1.35em}
+.ml-stage .ml-cut{visibility:hidden}
+.bfig figure img,figure img{max-width:100%;height:auto}
+@media (min-width:700px){
+.plate .ow-scale .widget-row{padding:6px 10px;margin-bottom:6px}
+.plate .ow-scale .widget-row-prompt{font-size:14.5px;line-height:1.35;margin:0 0 5px}
+.plate .ow-scale .widget-options button{padding:3px 10px;font-size:14px}
+.plate .ow-scale .widget-question{font-size:16.5px;line-height:1.35;margin-bottom:8px}
+.plate .ow-scale .row-feedback{margin-top:5px;padding:5px 9px;font-size:13.5px;line-height:1.35}
+}
+@media (min-width:700px){.plate .ow-bins:not(:has(> .ow-bin:nth-child(3))){grid-template-columns:repeat(2,1fr)}}
+@media (max-width:699px){.plate .ow-bins:not(:has(> .ow-bin:nth-child(3))) > .ow-bin{flex:1 1 calc(50% - 6px);min-width:0;box-sizing:border-box}}
+
+
 </style>
 </head>
-<body class="novoice">
+<body class="">
 
-<header class="mhead">
-  <div class="mh-art" style="background-image:url(https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Map_of_Ancient_Greece_and_the_Aegean_5th_Century_B.C.jpg/1280px-Map_of_Ancient_Greece_and_the_Aegean_5th_Century_B.C.jpg)"></div>
+<!-- Header --><header class="mhead">
+  <div class="mh-art" style="background-image:url(img/ps2-cover.jpg)"></div>
   <div class="mh-in">
     <div class="mh-brand"><span class="mh-owl"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy"></span><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span></div>
     <div class="mh-k">6th Grade World History &middot; Athens: From Aristocrats to Democracy</div>
     <h1>Herodotus, <em>Histories</em>, Book 5</h1>
   </div>
-  <div class="mh-credit">Greece and the Aegean in the fifth century BC. Map by GreekMaps, Wikimedia Commons, CC BY 4.0.</div>
+  <div class="mh-credit">Euboea and the Aegean coast, from real elevation data. Terrain: NOAA ETOPO1 via OpenTopoData, public domain.</div>
 </header>
+<!-- [pt-bar] -->
+<div id="optima-read-aloud" data-ra-skip role="group" aria-label="Read aloud">
+  <span class="ora-k">Read aloud</span>
+  <button id="ora-play" type="button" aria-label="Listen to this lesson">&#9654; Listen</button>
+  <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+  <label>Speed <select id="ora-rate" aria-label="Reading speed"><option value="0.8">Slower</option><option value="1" selected>Normal</option><option value="1.25">Faster</option></select></label>
+  <span id="ora-status" role="status" aria-live="polite"></span>
+  <button id="pt-full" type="button" aria-pressed="false" aria-label="Full screen"><span>Full screen</span></button>
+</div>
+<!-- /pt-bar -->
+<template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so it carries no standards tag and is not counted.</p></template>
 
 <nav class="route" aria-label="Lesson parts"><div class="wrap">
   <div class="stops" id="stops"></div>
@@ -946,40 +981,36 @@ body.reading-open .asktab .at-n{display:none}
   <div class="arrive2">
   <div class="intro">
   <div class="minis">
-  <div class="ml" data-mini="mini1">
+  <!-- Mini-lesson --><div class="ml" data-mini="mini4">
     <div class="ml-head"><img src="img/peregrin.jpg" alt="Mr. Peregrin"><div><div class="label">Mini-lesson · Mr. Peregrin</div><h3>The First Historian on Athens</h3></div><button class="btn small ml-play">&#9654; Play</button></div>
     <div class="ml-stage">
-      <!--MAP-->
+      <!-- [MAP] -->
       <svg viewBox="0 0 640 360" role="img" aria-label="A simple sketch about Herodotus: his name and birthplace, Greek and Persian armies facing each other, a gap of one generation with stories passing along, a speech bubble for equality of speech, two bars comparing Athens under tyrants with Athens once free, and two figures, one working for a master and one working for himself">
 <rect width="640" height="360" fill="#EFE8D2"/>
-<text x="14" y="350" font-family="system-ui,sans-serif" font-size="9.5" font-weight="400" fill="#3A2A1A" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">A simple sketch, not a real map</text>
-<g data-step-at="0" data-step-until="0"><rect x="190" y="90" width="260" height="110" rx="10" fill="#FBF6EC" stroke="#D9C9A4" stroke-width="1.8"/><text x="320" y="130" font-family="Marcellus,Georgia,serif" font-size="22" font-weight="400" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus</text><text x="320" y="160" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">born in Halicarnassus</text><text x="320" y="182" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">around 484 BC</text></g>
-<g data-step-at="0" data-step-until="0"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus was a Greek writer, often called the first historian</text></g>
-<g data-step-at="1" data-step-until="1"><rect x="70" y="140" width="12" height="12" fill="#24515F"/><rect x="94" y="154" width="12" height="12" fill="#24515F"/><rect x="118" y="140" width="12" height="12" fill="#24515F"/><rect x="142" y="154" width="12" height="12" fill="#24515F"/><rect x="166" y="140" width="12" height="12" fill="#24515F"/><rect x="190" y="154" width="12" height="12" fill="#24515F"/><rect x="410" y="140" width="12" height="12" fill="#A3431E"/><rect x="434" y="154" width="12" height="12" fill="#A3431E"/><rect x="458" y="140" width="12" height="12" fill="#A3431E"/><rect x="482" y="154" width="12" height="12" fill="#A3431E"/><rect x="506" y="140" width="12" height="12" fill="#A3431E"/><rect x="530" y="154" width="12" height="12" fill="#A3431E"/>
-<text x="140" y="214" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#24515F" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Greeks</text><text x="480" y="214" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#A3431E" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Persians</text><text x="320" y="180" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">the wars</text></g>
-<g data-step-at="1" data-step-until="1"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">His Histories tell the story of the wars between Greeks and Persians</text></g>
-<g data-step-at="2" data-step-until="2"><path d="M30 220 H590" stroke="#3A2A1A" stroke-width="3"/><polygon points="604,220 588,212 588,228" fill="#3A2A1A"/><text x="606" y="252" font-family="system-ui,sans-serif" font-size="11" font-weight="400" fill="#3A2A1A" text-anchor="end" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">later</text><circle cx="120" cy="220" r="10" fill="#A3431E" stroke="#fff" stroke-width="2"/><text x="120" y="196" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">the events</text><circle cx="470" cy="220" r="10" fill="#C7922C" stroke="#fff" stroke-width="2"/><text x="470" y="196" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus writes</text>
-<path d="M134 160 H456" stroke="#A3431E" stroke-width="3" stroke-dasharray="8 6"/><path d="M134 160 l12 -7 v14 z M456 160 l-12 -7 v14 z" fill="#A3431E"/><text x="295" y="148" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">a generation later, from stories he collected</text></g>
-<g data-step-at="2" data-step-until="2"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">He writes about Athens a generation after the events</text></g>
-<g data-step-at="3" data-step-until="3"><rect x="150" y="90" width="340" height="120" rx="18" fill="#FBF6EC" stroke="#D9C9A4" stroke-width="1.8"/><text x="320" y="140" font-family="Marcellus,Georgia,serif" font-size="20" font-weight="400" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">equality of speech</text><text x="320" y="172" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">is a good thing</text><text x="320" y="250" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">and the proof is not from one example</text></g>
-<g data-step-at="3" data-step-until="3"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus says equality of speech is a good thing</text></g>
-<g data-step-at="4" data-step-until="4"><rect x="150" y="190" width="120" height="90" rx="4" fill="#D9C9A4" stroke="#A99B7A" stroke-width="1.5"/><text x="210" y="176" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">ruled by tyrants</text><text x="210" y="300" font-family="system-ui,sans-serif" font-size="11" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">no better than</text><text x="210" y="314" font-family="system-ui,sans-serif" font-size="11" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">their neighbors</text>
-<rect x="370" y="100" width="120" height="180" rx="4" fill="#E7C27A" stroke="#C7922C" stroke-width="1.5"/><text x="430" y="86" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">once rid of tyrants</text><text x="430" y="300" font-family="system-ui,sans-serif" font-size="11" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">by far the first</text></g>
-<g data-step-at="4" data-step-until="4"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Under tyrants, no better than their neighbors. Once free, by far the first</text></g>
-<g data-step-at="5" data-step-until="5"><rect x="60" y="100" width="220" height="150" rx="10" fill="#E7DCC3" stroke="#A99B7A" stroke-width="1.5"/><text x="170" y="130" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">held down</text><text x="170" y="170" font-family="system-ui,sans-serif" font-size="12" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">as men working</text><text x="170" y="188" font-family="system-ui,sans-serif" font-size="12" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">for a master</text><text x="170" y="226" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">fought below their strength</text>
-<rect x="360" y="100" width="220" height="150" rx="10" fill="#E3E8C8" stroke="#A9B27E" stroke-width="1.5"/><text x="470" y="130" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#4F5E2A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">freed</text><text x="470" y="170" font-family="system-ui,sans-serif" font-size="12" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">each man was eager</text><text x="470" y="188" font-family="system-ui,sans-serif" font-size="12" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">to work for himself</text></g>
-<g data-step-at="5" data-step-until="5"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus gives a reason. Does it fit the facts you know?</text></g>
+<text x="320" y="350" font-family="system-ui,sans-serif" font-size="11.5" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">A simple sketch, not a real map</text>
+<g data-step-at="0" data-step-until="0"><rect x="170" y="40" width="300" height="1" fill="none"/><rect x="190" y="90" width="260" height="110" rx="10" fill="#FBF6EC" stroke="#D9C9A4" stroke-width="1.8"/><text x="320" y="130" font-family="Marcellus,Georgia,serif" font-size="22" font-weight="400" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus</text><text x="320" y="160" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">born in Halicarnassus</text><text x="320" y="182" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">around 484 BC</text></g>
+<g data-step-at="0" data-step-until="0"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" text-anchor="start" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus was a Greek writer, often called the first historian</text></g>
+<g data-step-at="1" data-step-until="1"><rect x="170" y="40" width="300" height="1" fill="none"/><rect x="176" y="140" width="12" height="12" fill="#24515F"/><rect x="191" y="154" width="12" height="12" fill="#24515F"/><rect x="206" y="140" width="12" height="12" fill="#24515F"/><rect x="221" y="154" width="12" height="12" fill="#24515F"/><rect x="236" y="140" width="12" height="12" fill="#24515F"/><rect x="251" y="154" width="12" height="12" fill="#24515F"/><rect x="377" y="140" width="12" height="12" fill="#A3431E"/><rect x="392" y="154" width="12" height="12" fill="#A3431E"/><rect x="407" y="140" width="12" height="12" fill="#A3431E"/><rect x="422" y="154" width="12" height="12" fill="#A3431E"/><rect x="437" y="140" width="12" height="12" fill="#A3431E"/><rect x="452" y="154" width="12" height="12" fill="#A3431E"/><text x="220" y="194" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#24515F" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Greeks</text><text x="420" y="194" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#A3431E" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Persians</text><text x="320" y="160" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">the wars</text></g>
+<g data-step-at="1" data-step-until="1"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" text-anchor="start" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">His Histories tell the story of the wars between Greeks and Persians</text></g>
+<g data-step-at="2" data-step-until="2"><rect x="170" y="40" width="300" height="1" fill="none"/><path d="M176 220 H452" stroke="#3A2A1A" stroke-width="3" fill="none"/><polygon points="466,220 452,212 452,228" fill="#3A2A1A"/><text x="466" y="248" font-family="system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#3A2A1A" text-anchor="end" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">later</text><circle cx="206" cy="220" r="10" fill="#A3431E" stroke="#fff" stroke-width="2"/><text x="206" y="196" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">the events</text><circle cx="410" cy="220" r="10" fill="#C7922C" stroke="#fff" stroke-width="2"/><text x="410" y="196" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus writes</text><path d="M222 160 H394" stroke="#A3431E" stroke-width="3" stroke-dasharray="8 6" fill="none"/><path d="M222 160 l12 -7 v14 z M394 160 l-12 -7 v14 z" fill="#A3431E"/><text x="308" y="130" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">a generation later,</text><text x="308" y="147" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">from stories he collected</text></g>
+<g data-step-at="2" data-step-until="2"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" text-anchor="start" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">He writes about Athens a generation after the events</text></g>
+<g data-step-at="3" data-step-until="3"><rect x="170" y="40" width="300" height="1" fill="none"/><rect x="172" y="90" width="296" height="120" rx="18" fill="#FBF6EC" stroke="#D9C9A4" stroke-width="1.8"/><text x="320" y="140" font-family="Marcellus,Georgia,serif" font-size="20" font-weight="400" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">equality of speech</text><text x="320" y="172" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">is a good thing</text><text x="320" y="250" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">and the proof is not from one example</text></g>
+<g data-step-at="3" data-step-until="3"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" text-anchor="start" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus says equality of speech is a good thing</text></g>
+<g data-step-at="4" data-step-until="4"><rect x="170" y="40" width="300" height="1" fill="none"/><rect x="190" y="190" width="100" height="90" rx="4" fill="#D9C9A4" stroke="#A99B7A" stroke-width="1.5"/><text x="240" y="176" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">ruled by tyrants</text><text x="240" y="300" font-family="system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">no better than</text><text x="240" y="316" font-family="system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">their neighbors</text><rect x="350" y="100" width="100" height="180" rx="4" fill="#E7C27A" stroke="#C7922C" stroke-width="1.5"/><text x="400" y="86" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">once rid of tyrants</text><text x="400" y="300" font-family="system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">by far the first</text></g>
+<g data-step-at="4" data-step-until="4"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" text-anchor="start" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Under tyrants, no better than their neighbors. Once free, by far the first</text></g>
+<g data-step-at="5" data-step-until="5"><rect x="170" y="40" width="300" height="1" fill="none"/><rect x="172" y="100" width="144" height="160" rx="10" fill="#E7DCC3" stroke="#A99B7A" stroke-width="1.5"/><text x="244" y="130" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">held down</text><text x="244" y="166" font-family="system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">as men working</text><text x="244" y="184" font-family="system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">for a master</text><text x="244" y="222" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">fought below</text><text x="244" y="239" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#7C3115" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">their strength</text><rect x="324" y="100" width="144" height="160" rx="10" fill="#E3E8C8" stroke="#A9B27E" stroke-width="1.5"/><text x="396" y="130" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#4F5E2A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">freed</text><text x="396" y="166" font-family="system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">each man was eager</text><text x="396" y="184" font-family="system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#3A2A1A" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">to work for himself</text></g>
+<g data-step-at="5" data-step-until="5"><text x="14" y="24" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#3A2A1A" text-anchor="start" paint-order="stroke" stroke="#F6F0E4" stroke-width="3.4" stroke-linejoin="round">Herodotus gives a reason. Does it fit the facts you know?</text></g>
 </svg>
       <!--/MAP-->
     </div>
     <div class="ml-cap"></div>
     <div class="ml-ctl"><button class="ml-prev" aria-label="Back">&#8249;</button><span class="ml-n"></span><button class="ml-next" aria-label="Next">&#8250;</button></div>
-  </div>
-  <div class="card terra">
+  </div><template class="tg"><p>Mini-lesson steps. Each line is the caption of one step of the picture, shown one at a time:</p><p>Herodotus was a Greek writer born in Halicarnassus around 484 BC. He is often called the first historian.</p><p>His Histories tell the story of the wars between Greeks and Persians.</p><p>He writes about Athens a generation after the events, working from stories he collected.</p><p>In the passage, he says that equality of speech is a good thing, and that the proof is not from one example.</p><p>While Athens was ruled by tyrants, he says, the Athenians were no better in war than their neighbors. Once rid of tyrants, they became by far the first.</p><p>Herodotus gives a reason. As you read, ask whether it fits the facts you know.</p><p>Picture: A simple sketch about Herodotus: his name and birthplace, Greek and Persian armies facing each other, a gap of one generation with stories passing along, a speech bubble for equality of speech, two bars comparing Athens under tyrants with Athens once free, and two figures, one working for a master and one working for himself</p></template>
+  <!-- Today's Focus --><div class="card terra">
     <div class="label">Today's Focus</div>
     <p class="focusq">Does the reason Herodotus gives explain why Athens grew strong once it was free?</p>
     <p style="margin:0">Herodotus wrote about Athens a generation after the events, working from stories he collected. You will read one short passage and ask what it says, and whether the reason it gives fits the facts you know.</p>
-  </div>
+  </div><template class="tg"></template>
   <details class="card objs">
     <summary class="label">By the end of this lesson you will be able to…</summary>
     <ol class="obj">
@@ -989,7 +1020,7 @@ body.reading-open .asktab .at-n{display:none}
       <li><span>say what you would want to check before you accept his reason.</span></li>
     </ol>
   </details>
-  <div class="card gold">
+  <!-- Quick Check-in --><div class="card gold">
     <div class="label">Quick Check-in</div>
     <p style="margin:0 0 12px">Before you read: what could make a city grow strong once it is free of a tyrant? A guess is fine.</p>
     <div class="opts" id="guess">
@@ -1000,12 +1031,14 @@ body.reading-open .asktab .at-n{display:none}
     </div>
     <textarea class="guesstext" id="guessText" rows="2" placeholder="Why? One sentence (optional)"></textarea>
     <div class="note" id="guessNote"></div>
-  </div>
+  </div><template class="tg"><p>Choices the student picks from, one guess sealed before reading: Free men work harder for themselves | A new set of laws | Help from other cities | I am not sure yet</p><p>The guess comes back at Part 2 and above the final written answer.</p></template>
+
+  
 
   </div>
   </div>
-  <aside class="bookside" aria-label="The book"><div class="bs-in">
-    <button class="bigbook" data-openbook="" aria-label="Open the book"><div class="cv-in"><div class="cv-k">Optima Academy Online</div><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Map_of_Ancient_Greece_and_the_Aegean_5th_Century_B.C.jpg/1280px-Map_of_Ancient_Greece_and_the_Aegean_5th_Century_B.C.jpg" alt=""><div class="cv-t">Herodotus, Histories, Book 5</div></div></button>
+  <!-- Header: the book card --><template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so it carries no standards tag and</p></template><aside class="bookside" aria-label="The book"><div class="bs-in">
+    <button class="bigbook" data-openbook="" aria-label="Open the book"><div class="cv-in"><div class="cv-k">Optima Academy Online</div><img src="img/ps2-herodotus.jpg" alt=""><div class="cv-t">Herodotus, Histories, Book 5</div></div></button>
     <div class="bl-body">
       <div class="kicker">The Book</div>
       <h2>Parts 1 to 3</h2>
@@ -1017,42 +1050,45 @@ body.reading-open .asktab .at-n{display:none}
 </section>
 
 <section class="bookhold" hidden>
-<div class="card gold" id="guessBack" data-book="open:2"><div class="reveal"><div id="guessBackText"></div></div></div>
-<div class="magnote" data-book="fig:c2_1"><img src="img/peregrin.jpg" alt=""><div><b>Mr. Peregrin</b><p>Herodotus compares two periods of Athenian history. Find the two periods. He says the proof is not from one example. What kind of evidence does he point to?</p></div></div>
-<div class="magnote" data-book="fig:c3_1"><img src="img/peregrin.jpg" alt=""><div><b>Mr. Peregrin</b><p>Notice the words he uses for men working for a master and men working for themselves.</p></div></div>
+<!-- Mr Peregrin note: This page is one writer --><div class="magnote" data-book="fig:c1_1"><img src="img/peregrin.jpg" alt=""><div><b>Mr. Peregrin</b><p>This page is one writer's account. Herodotus wrote about Athens a generation after the events. Keep asking how he could know each thing he says.</p></div></div><template class="tg"><p>Mr. Peregrin note in chapter 1 (About This Source): a margin note beside the text.</p></template>
+<!-- Header: first guess card --><template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so it carries no standards tag and is not counted.</p></template><div class="card gold" id="guessBack" data-book="open:2"><div class="reveal"><div id="guessBackText"></div></div></div>
+<!-- Mr Peregrin note: Herodotus compares two --><div class="magnote" data-book="fig:c2_1"><img src="img/peregrin.jpg" alt=""><div><b>Mr. Peregrin</b><p>Herodotus compares two periods of Athenian history. Find the two periods. He says the proof is not from one example. What kind of evidence does he point to?</p></div></div><template class="tg"><p>Mr. Peregrin note in chapter 2 (Equality of Speech): a margin note beside the text.</p></template>
+<!-- Mr Peregrin note: Notice the words he use --><div class="magnote" data-book="fig:c3_1"><img src="img/peregrin.jpg" alt=""><div><b>Mr. Peregrin</b><p>Notice the words he uses for men working for a master and men working for themselves.</p></div></div><template class="tg"><p>Mr. Peregrin note in chapter 3 (Working for a Master): a margin note beside the text.</p></template>
+<!-- Mr Peregrin note: This is the same passag --><div class="magnote" data-book="fig:c4_1"><img src="img/peregrin.jpg" alt=""><div><b>Mr. Peregrin</b><p>This is the same passage in the translator's own words. Mark one phrase that the plain version above changed.</p></div></div><template class="tg"><p>Mr. Peregrin note in chapter 4 (In the Translator's Words): a margin note beside the text.</p></template>
+
 </section>
-<!-- CURTAIN -->
-<section class="step" data-step="4">
+<!-- [CURTAIN] -->
+<!-- Page quiz --><section class="step" data-step="4">
   <div class="parthead"><div><div class="kicker">The Verdict</div><h2>What the Passage Says</h2></div></div>
   <div class="meander"></div>
   <p class="instr">Choose the best answer for each question. Then write your answers below.</p>
-  <div id="quiz"></div>
+  <div id="quiz"></div><template class="tg"><p>Item 1: When did Herodotus write, compared with the events he tells about Athens?</p><p>Options: At the time the events happened, as an eyewitness | About a generation later, from stories he collected | Hundreds of years later, from a written constitution. Right answer: About a generation later, from stories he collected.</p><p>Feedback when right: Right. Herodotus writes about Athens a generation after the events, working from stories he collected.</p><p>Feedback when wrong: Not quite. The page says he writes a generation after the events, working from stories he collected. Look again at About This Source in Part 1.</p><p>Item 2: What does Herodotus say happened once the Athenians were rid of the tyrants?</p><p>Options: They became by far the first in war | They grew no better than their neighbors | They lost much of their strength in war. Right answer: They became by far the first in war.</p><p>Feedback when right: Right. Once rid of the tyrants, Herodotus says, the Athenians became by far the first.</p><p>Feedback when wrong: Not quite. The passage says that while they were ruled by tyrants the Athenians were no better than their neighbors, and that once rid of them they became by far the first. Look again at Part 2.</p><p>Item 3: What reason does Herodotus give for the change?</p><p>Options: Free men fear their neighbors more than slaves do, so they train harder every single year | The Athenians had learned new ways of fighting from the Persians in the earlier wars with them | Men held down fight below their strength, and free men work for themselves. Right answer: Men held down fight below their strength, and free men work for themselves.</p><p>Feedback when right: Right. Herodotus says that when held down they fought below their strength, as men working for a master, but when freed each man was eager to work for himself.</p><p>Feedback when wrong: Not quite. The passage's reason is about working for a master and working for yourself. Look again at Part 3.</p><p>The student picks an answer for each item and may try again; the result prints in My Notebook.</p></template>
   <div class="tally" id="quizTally"></div>
-  <div class="card terra final">
+  <!-- Question 1 --><div class="card terra final">
     <div class="label">Question 1</div>
     <p style="margin:0 0 10px">Herodotus gives one explanation for why Athens grew strong after the tyrants. State it in your own words. Then, using what you have learned, explain which changes made by Cleisthenes could have produced the eagerness Herodotus describes.</p>
     <textarea id="vQ1" rows="6" placeholder="Your answer"></textarea>
-  </div>
-  <div class="card terra final">
+  </div><template class="tg"><p>Written answer: the student types it here; it prints in My Notebook, the page's graded result.</p></template>
+  <!-- Question 2 --><div class="card terra final">
     <div class="label">Question 2</div>
     <p style="margin:0 0 10px">Herodotus praises equality of speech, yet what you have learned reminds us that women, slaves, and foreigners living in Athens had no voice in the Assembly. Explain how both things can be true. Does the second fact weaken what Herodotus claims? Give your reasons.</p>
     <div class="note" id="firstAns" style="margin:0 0 10px"></div>
     <textarea id="vQ2" rows="6" placeholder="Your answer"></textarea>
-  </div>
-  <div class="card gold final">
+  </div><template class="tg"><p>Written answer: the student types it here; it prints in My Notebook, the page's graded result.</p></template>
+  <!-- The Big Question --><div class="card gold final">
     <div class="label">The Big Question</div>
-    <p style="margin:0 0 6px"><b>Was Solon's compromise justice, or only a deal that left both sides angry?</b></p>
+    <p style="margin:0 0 6px"><b>How did Athens move from rule by a few rich families toward rule by its citizens?</b></p>
     <p style="margin:0 0 10px">Write your answer in four or five sentences. Use at least two things you have learned.</p>
     <textarea id="vEq" rows="6" placeholder="Your answer"></textarea>
-  </div>
-  <div class="card gold final">
+  </div><template class="tg"><p>Written answer: the student types it here; it prints in My Notebook, the page's graded result.</p></template>
+  <!-- Which Virtue --><div class="card gold final">
     <div class="label">Which Virtue?</div>
-    <p style="margin:0 0 10px">Which of these virtues did the people you studied this week need the most?</p>
+    <p style="margin:0 0 10px">Which of these virtues did this reading ask the most of you, or of the people you studied?</p>
     <div class="opts pq" id="virtues"></div>
-    <p style="margin:12px 0 8px">In one or two sentences, explain your choice. Give an example from your reading or from your own week.</p>
+    <p style="margin:12px 0 8px">In one or two sentences, explain your choice. Give an example from this reading or from your own week.</p>
     <textarea id="vWhy" rows="3" placeholder="Your answer"></textarea>
-  </div>
-  <div class="card gold" id="nbCard">
+  </div><template class="tg"><p>Choices: Courage | Courtesy | Honesty | Perseverance | Self-government | Service | Responsibility</p><p>Written answer: the student types it here; it prints in My Notebook, the page's graded result.</p></template>
+  <!-- Footer: My Notebook --><template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so it carries no standards tag and is not counted.</p></template><div class="card gold" id="nbCard">
     <div class="label">My Notebook</div>
     <div class="nbstats" id="nbStats"></div>
     <div class="wrow"><button class="btn" id="nbBtn">&#11015; Download My Notebook (PDF)</button><span class="note" id="nbNote" style="margin:0"></span></div>
@@ -1065,7 +1101,7 @@ body.reading-open .asktab .at-n{display:none}
 
 
 
-<!-- dock -->
+<!-- [dock] -->
 <div class="dock" id="dock" aria-live="polite">
   <img src="img/peregrin.jpg" alt="">
   <div style="min-width:0">
@@ -1090,21 +1126,23 @@ body.reading-open .asktab .at-n{display:none}
 <aside class="drawer" id="glossDrawer" aria-label="Vocab">
   <header><h3>Vocab</h3><button class="x" data-close>&times;</button></header>
   <div class="body"><div class="glh">Subject vocabulary</div>
-<div class="gl"><span class="nob"></span><b>tyrants<small>TY-runts</small></b><span>In Greece, men who took power by force.</span></div>
-<div class="gl"><span class="nob"></span><b>equality of speech<small>ee-seh-goh-REE-uh</small></b><span>Isegoria in Greek: the equal right of every citizen to speak in the Assembly.</span></div>
-<div class="glh">Foreign language vocabulary</div></div>
+<div class="gl"><button data-g="g_tyrants" aria-label="Hear tyrants">&#9654;</button><b>tyrants<small>TY-runts</small></b><span>In Greece, men who took power by force.</span></div>
+<div class="gl"><button data-g="g_equality-of-speech" aria-label="Hear equality of speech">&#9654;</button><b>equality of speech<small>ee-seh-goh-REE-uh</small></b><span>Isegoria in Greek: the equal right of every citizen to speak in the Assembly.</span></div>
+<div class="gl"><button data-g="g_despots" aria-label="Hear despots">&#9654;</button><b>despots<small>DES-puts</small></b><span>Rulers who hold complete power.</span></div>
+<div class="gl"><button data-g="g_wilfully" aria-label="Hear wilfully">&#9654;</button><b>wilfully<small>WIL-ful-lee</small></b><span>On purpose.</span></div>
+<div class="gl"><button data-g="g_slack" aria-label="Hear slack">&#9654;</button><b>slack<small>SLAK</small></b><span>Not working with enough care or effort.</span></div></div>
 </aside>
-<aside class="drawer" id="askDrawer" aria-label="Ask Mr. Peregrin">
+<!-- Footer: Ask and the reader's tools --><template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so it carries no standards tag and is not</p></template><aside class="drawer" id="askDrawer" aria-label="Ask Mr. Peregrin">
   <header><img src="img/peregrin.jpg" alt="" style="width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)"><h3>Ask Mr. Peregrin</h3><button class="x" data-close>&times;</button></header>
   <div class="body"><div class="chat" id="chat"></div></div>
   <form class="askrow" id="askForm"><input id="askIn" placeholder="Ask about the lesson" autocomplete="off"><button class="btn" type="submit">Ask</button></form>
 </aside>
 <div class="pop" id="pop"></div>
 
-<!-- voice: off until the student turns it on -->
+<!-- [voice: off until the student turns it on] -->
 <button class="voicetab" id="voiceTab" aria-label="Listen to Mr. Peregrin"><img src="img/peregrin.jpg" alt=""><span id="voiceLbl">Listen</span></button>
 
-<!-- the book -->
+<!-- [the book] -->
 <div class="reader" id="reader" role="dialog" aria-label="The book" aria-hidden="true">
   <div class="rbar">
     <div class="rtitle"><span class="kicker" id="rKick"></span><b id="rChap"></b></div>
@@ -1123,14 +1161,18 @@ body.reading-open .asktab .at-n{display:none}
     <div class="book" id="book">
       <div class="paper pl"></div><div class="paper pr"></div>
       <div class="hd hdL" id="hL"></div><div class="hd hdR" id="hR"></div>
-      <div class="vp" id="vp"><div class="flow" id="flow"><section class="titlepg"><div class="tp-k">Optima Academy Online &middot; 6th Grade World History</div><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Map_of_Ancient_Greece_and_the_Aegean_5th_Century_B.C.jpg/1280px-Map_of_Ancient_Greece_and_the_Aegean_5th_Century_B.C.jpg" alt=""><h2>Herodotus, Histories, Book 5</h2><div class="meander"></div></section>
-<section class="partpg" data-pt="1"><div class="chk" data-n="1">Part 1</div><h2>Who Wrote This</h2><div class="meander"></div><div class="pt-ch"><b>Chapter 1</b>About This Source</div><div class="pt-slot"></div></section>
-<section class="ch" data-ch="c1"><div class="chk">Chapter 1</div><h3>About This Source</h3><div class="readfor" data-rf="r1"></div><p class="prose" data-clip="c1_1"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">Herodotus</span><span class="s" data-s="0"> </span><span class="w" data-w="1">was</span><span class="s" data-s="1"> </span><span class="w" data-w="2">a</span><span class="s" data-s="2"> </span><span class="w" data-w="3">Greek</span><span class="s" data-s="3"> </span><span class="w" data-w="4">writer</span><span class="s" data-s="4"> </span><span class="w" data-w="5">born</span><span class="s" data-s="5"> </span><span class="w" data-w="6">in</span><span class="s" data-s="6"> </span><span class="w" data-w="7">Halicarnassus</span><span class="s" data-s="7"> </span><span class="w" data-w="8">around</span><span class="s" data-s="8"> </span><span class="w" data-w="9">484</span><span class="s" data-s="9"> </span><span class="w" data-w="10">BC.</span><span class="s" data-s="10"> </span><span class="w" data-w="11">He</span><span class="s" data-s="11"> </span><span class="w" data-w="12">is</span><span class="s" data-s="12"> </span><span class="w" data-w="13">often</span><span class="s" data-s="13"> </span><span class="w" data-w="14">called</span><span class="s" data-s="14"> </span><span class="w" data-w="15">the</span><span class="s" data-s="15"> </span><span class="w" data-w="16">first</span><span class="s" data-s="16"> </span><span class="w" data-w="17">historian,</span><span class="s" data-s="17"> </span><span class="w" data-w="18">and</span><span class="s" data-s="18"> </span><span class="w" data-w="19">his</span><span class="s" data-s="19"> </span><em><span class="w" data-w="20">Histories</span></em><span class="s" data-s="20"> </span><span class="w" data-w="21">tell</span><span class="s" data-s="21"> </span><span class="w" data-w="22">the</span><span class="s" data-s="22"> </span><span class="w" data-w="23">story</span><span class="s" data-s="23"> </span><span class="w" data-w="24">of</span><span class="s" data-s="24"> </span><span class="w" data-w="25">the</span><span class="s" data-s="25"> </span><span class="w" data-w="26">wars</span><span class="s" data-s="26"> </span><span class="w" data-w="27">between</span><span class="s" data-s="27"> </span><span class="w" data-w="28">Greeks</span><span class="s" data-s="28"> </span><span class="w" data-w="29">and</span><span class="s" data-s="29"> </span><span class="w" data-w="30">Persians.</span><span class="s" data-s="30"> </span><span class="w" data-w="31">He</span><span class="s" data-s="31"> </span><span class="w" data-w="32">writes</span><span class="s" data-s="32"> </span><span class="w" data-w="33">about</span><span class="s" data-s="33"> </span><span class="w" data-w="34">Athens</span><span class="s" data-s="34"> </span><span class="w" data-w="35">a</span><span class="s" data-s="35"> </span><span class="w" data-w="36">generation</span><span class="s" data-s="36"> </span><span class="w" data-w="37">after</span><span class="s" data-s="37"> </span><span class="w" data-w="38">the</span><span class="s" data-s="38"> </span><span class="w" data-w="39">events,</span><span class="s" data-s="39"> </span><span class="w" data-w="40">working</span><span class="s" data-s="40"> </span><span class="w" data-w="41">from</span><span class="s" data-s="41"> </span><span class="w" data-w="42">stories</span><span class="s" data-s="42"> </span><span class="w" data-w="43">he</span><span class="s" data-s="43"> </span><span class="w" data-w="44">collected.</span><span class="s" data-s="44"> </span><span class="w" data-w="45">The</span><span class="s" data-s="45"> </span><span class="w" data-w="46">passage</span><span class="s" data-s="46"> </span><span class="w" data-w="47">below</span><span class="s" data-s="47"> </span><span class="w" data-w="48">is</span><span class="s" data-s="48"> </span><span class="w" data-w="49">adapted</span><span class="s" data-s="49"> </span><span class="w" data-w="50">from</span><span class="s" data-s="50"> </span><span class="w" data-w="51">a</span><span class="s" data-s="51"> </span><span class="w" data-w="52">public-domain</span><span class="s" data-s="52"> </span><span class="w" data-w="53">translation.</span></p><p class="prose" data-clip="c1_2"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">Why</span><span class="s" data-s="0"> </span><span class="w" data-w="1">did</span><span class="s" data-s="1"> </span><span class="w" data-w="2">Athenians</span><span class="s" data-s="2"> </span><span class="w" data-w="3">suddenly</span><span class="s" data-s="3"> </span><span class="w" data-w="4">fight</span><span class="s" data-s="4"> </span><span class="w" data-w="5">harder</span><span class="s" data-s="5"> </span><span class="w" data-w="6">than</span><span class="s" data-s="6"> </span><span class="w" data-w="7">they</span><span class="s" data-s="7"> </span><span class="w" data-w="8">ever</span><span class="s" data-s="8"> </span><span class="w" data-w="9">had</span><span class="s" data-s="9"> </span><span class="w" data-w="10">for</span><span class="s" data-s="10"> </span><span class="w" data-w="11">a</span><span class="s" data-s="11"> </span><span class="w" data-w="12">master?</span><span class="s" data-s="12"> </span><span class="w" data-w="13">A</span><span class="s" data-s="13"> </span><span class="w" data-w="14">Greek</span><span class="s" data-s="14"> </span><span class="w" data-w="15">historian</span><span class="s" data-s="15"> </span><span class="w" data-w="16">thinks</span><span class="s" data-s="16"> </span><span class="w" data-w="17">he</span><span class="s" data-s="17"> </span><span class="w" data-w="18">knows.</span><span class="s" data-s="18"> </span><span class="w" data-w="19">See</span><span class="s" data-s="19"> </span><span class="w" data-w="20">whether</span><span class="s" data-s="20"> </span><span class="w" data-w="21">his</span><span class="s" data-s="21"> </span><span class="w" data-w="22">answer</span><span class="s" data-s="22"> </span><span class="w" data-w="23">convinces</span><span class="s" data-s="23"> </span><span class="w" data-w="24">you.</span></p><p class="prose" data-clip="c1_3"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">In</span><span class="s" data-s="0"> </span><span class="w" data-w="1">the</span><span class="s" data-s="1"> </span><span class="w" data-w="2">lesson</span><span class="s" data-s="2"> </span><span class="w" data-w="3">“Cleisthenes</span><span class="s" data-s="3"> </span><span class="w" data-w="4">Invents</span><span class="s" data-s="4"> </span><span class="w" data-w="5">Democracy”</span><span class="s" data-s="5"> </span><span class="w" data-w="6">you</span><span class="s" data-s="6"> </span><span class="w" data-w="7">saw</span><span class="s" data-s="7"> </span><span class="w" data-w="8">Cleisthenes</span><span class="s" data-s="8"> </span><span class="w" data-w="9">remake</span><span class="s" data-s="9"> </span><span class="w" data-w="10">Athens.</span><span class="s" data-s="10"> </span><span class="w" data-w="11">Here</span><span class="s" data-s="11"> </span><span class="w" data-w="12">is</span><span class="s" data-s="12"> </span><span class="w" data-w="13">the</span><span class="s" data-s="13"> </span><span class="w" data-w="14">explanation</span><span class="s" data-s="14"> </span><span class="w" data-w="15">Herodotus</span><span class="s" data-s="15"> </span><span class="w" data-w="16">gives</span><span class="s" data-s="16"> </span><span class="w" data-w="17">for</span><span class="s" data-s="17"> </span><span class="w" data-w="18">what</span><span class="s" data-s="18"> </span><span class="w" data-w="19">happened</span><span class="s" data-s="19"> </span><span class="w" data-w="20">next.</span></p><p class="prose" data-clip="c1_4"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">Notice</span><span class="s" data-s="0"> </span><span class="w" data-w="1">that</span><span class="s" data-s="1"> </span><span class="w" data-w="2">Herodotus</span><span class="s" data-s="2"> </span><span class="w" data-w="3">offers</span><span class="s" data-s="3"> </span><span class="w" data-w="4">a</span><span class="s" data-s="4"> </span><span class="w" data-w="5">reason,</span><span class="s" data-s="5"> </span><span class="w" data-w="6">not</span><span class="s" data-s="6"> </span><span class="w" data-w="7">only</span><span class="s" data-s="7"> </span><span class="w" data-w="8">a</span><span class="s" data-s="8"> </span><span class="w" data-w="9">report.</span><span class="s" data-s="9"> </span><span class="w" data-w="10">Decide</span><span class="s" data-s="10"> </span><span class="w" data-w="11">for</span><span class="s" data-s="11"> </span><span class="w" data-w="12">yourself</span><span class="s" data-s="12"> </span><span class="w" data-w="13">whether</span><span class="s" data-s="13"> </span><span class="w" data-w="14">his</span><span class="s" data-s="14"> </span><span class="w" data-w="15">reason</span><span class="s" data-s="15"> </span><span class="w" data-w="16">fits</span><span class="s" data-s="16"> </span><span class="w" data-w="17">the</span><span class="s" data-s="17"> </span><span class="w" data-w="18">facts</span><span class="s" data-s="18"> </span><span class="w" data-w="19">you</span><span class="s" data-s="19"> </span><span class="w" data-w="20">know.</span></p><div class="ansbox" data-slot="r1"></div></section>
-<section class="partpg" data-pt="2"><div class="chk" data-n="2">Part 2</div><h2>Equality of Speech</h2><div class="meander"></div><div class="pt-ch"><b>Chapter 2</b>Equality of Speech</div><div class="pt-slot"></div></section>
-<section class="ch doc" data-ch="c2"><div class="chk">Chapter 2</div><h3>Equality of Speech</h3><div class="readfor" data-rf="r2"></div><p class="doccite">Herodotus, Histories, book 5, chapter 78 (adapted from a public-domain translation)</p><p class="prose" data-clip="c2_1"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">So</span><span class="s" data-s="0"> </span><span class="w" data-w="1">the</span><span class="s" data-s="1"> </span><span class="w" data-w="2">Athenians</span><span class="s" data-s="2"> </span><span class="w" data-w="3">grew</span><span class="s" data-s="3"> </span><span class="w" data-w="4">in</span><span class="s" data-s="4"> </span><span class="w" data-w="5">power.</span><span class="s" data-s="5"> </span><span class="w" data-w="6">And</span><span class="s" data-s="6"> </span><span class="w" data-w="7">it</span><span class="s" data-s="7"> </span><span class="w" data-w="8">is</span><span class="s" data-s="8"> </span><span class="w" data-w="9">clear,</span><span class="s" data-s="9"> </span><span class="w" data-w="10">not</span><span class="s" data-s="10"> </span><span class="w" data-w="11">from</span><span class="s" data-s="11"> </span><span class="w" data-w="12">one</span><span class="s" data-s="12"> </span><span class="w" data-w="13">example</span><span class="s" data-s="13"> </span><span class="w" data-w="14">but</span><span class="s" data-s="14"> </span><span class="w" data-w="15">in</span><span class="s" data-s="15"> </span><span class="w" data-w="16">every</span><span class="s" data-s="16"> </span><span class="w" data-w="17">way,</span><span class="s" data-s="17"> </span><span class="w" data-w="18">that</span><span class="s" data-s="18"> </span><span class="term" data-pron="ee-seh-goh-REE-uh" data-tip="Isegoria in Greek: the equal right of every citizen to speak in the Assembly." data-g="g_equality-of-speech"><span class="w" data-w="19">equality</span><span class="s" data-s="19"> </span><span class="w" data-w="20">of</span><span class="s" data-s="20"> </span><span class="w" data-w="21">speech</span></span><span class="s" data-s="21"> </span><span class="w" data-w="22">is</span><span class="s" data-s="22"> </span><span class="w" data-w="23">a</span><span class="s" data-s="23"> </span><span class="w" data-w="24">good</span><span class="s" data-s="24"> </span><span class="w" data-w="25">thing.</span><span class="s" data-s="25"> </span><span class="w" data-w="26">While</span><span class="s" data-s="26"> </span><span class="w" data-w="27">the</span><span class="s" data-s="27"> </span><span class="w" data-w="28">Athenians</span><span class="s" data-s="28"> </span><span class="w" data-w="29">were</span><span class="s" data-s="29"> </span><span class="w" data-w="30">ruled</span><span class="s" data-s="30"> </span><span class="w" data-w="31">by</span><span class="s" data-s="31"> </span><span class="term" data-pron="TY-runts" data-tip="In Greece, men who took power by force." data-g="g_tyrants"><span class="w" data-w="32">tyrants</span></span><span class="s" data-s="32"> </span><span class="w" data-w="33">they</span><span class="s" data-s="33"> </span><span class="w" data-w="34">were</span><span class="s" data-s="34"> </span><span class="w" data-w="35">no</span><span class="s" data-s="35"> </span><span class="w" data-w="36">better</span><span class="s" data-s="36"> </span><span class="w" data-w="37">in</span><span class="s" data-s="37"> </span><span class="w" data-w="38">war</span><span class="s" data-s="38"> </span><span class="w" data-w="39">than</span><span class="s" data-s="39"> </span><span class="w" data-w="40">any</span><span class="s" data-s="40"> </span><span class="w" data-w="41">of</span><span class="s" data-s="41"> </span><span class="w" data-w="42">their</span><span class="s" data-s="42"> </span><span class="w" data-w="43">neighbors,</span><span class="s" data-s="43"> </span><span class="w" data-w="44">but</span><span class="s" data-s="44"> </span><span class="w" data-w="45">once</span><span class="s" data-s="45"> </span><span class="w" data-w="46">they</span><span class="s" data-s="46"> </span><span class="w" data-w="47">were</span><span class="s" data-s="47"> </span><span class="w" data-w="48">rid</span><span class="s" data-s="48"> </span><span class="w" data-w="49">of</span><span class="s" data-s="49"> </span><span class="w" data-w="50">the</span><span class="s" data-s="50"> </span><span class="w" data-w="51">tyrants</span><span class="s" data-s="51"> </span><span class="w" data-w="52">they</span><span class="s" data-s="52"> </span><span class="w" data-w="53">became</span><span class="s" data-s="53"> </span><span class="w" data-w="54">by</span><span class="s" data-s="54"> </span><span class="w" data-w="55">far</span><span class="s" data-s="55"> </span><span class="w" data-w="56">the</span><span class="s" data-s="56"> </span><span class="w" data-w="57">first.</span></p><div class="ansbox" data-slot="r2"></div></section>
-<section class="partpg" data-pt="3"><div class="chk" data-n="3">Part 3</div><h2>Working for a Master</h2><div class="meander"></div><div class="pt-ch"><b>Chapter 3</b>Working for a Master</div><div class="pt-slot"></div></section>
-<section class="ch doc" data-ch="c3"><div class="chk">Chapter 3</div><h3>Working for a Master</h3><div class="readfor" data-rf="r3"></div><p class="prose" data-clip="c3_1"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">This</span><span class="s" data-s="0"> </span><span class="w" data-w="1">shows</span><span class="s" data-s="1"> </span><span class="w" data-w="2">that</span><span class="s" data-s="2"> </span><span class="w" data-w="3">when</span><span class="s" data-s="3"> </span><span class="w" data-w="4">they</span><span class="s" data-s="4"> </span><span class="w" data-w="5">were</span><span class="s" data-s="5"> </span><span class="w" data-w="6">held</span><span class="s" data-s="6"> </span><span class="w" data-w="7">down</span><span class="s" data-s="7"> </span><span class="w" data-w="8">they</span><span class="s" data-s="8"> </span><span class="w" data-w="9">fought</span><span class="s" data-s="9"> </span><span class="w" data-w="10">below</span><span class="s" data-s="10"> </span><span class="w" data-w="11">their</span><span class="s" data-s="11"> </span><span class="w" data-w="12">strength,</span><span class="s" data-s="12"> </span><span class="w" data-w="13">as</span><span class="s" data-s="13"> </span><span class="w" data-w="14">men</span><span class="s" data-s="14"> </span><span class="w" data-w="15">working</span><span class="s" data-s="15"> </span><span class="w" data-w="16">for</span><span class="s" data-s="16"> </span><span class="w" data-w="17">a</span><span class="s" data-s="17"> </span><span class="w" data-w="18">master.</span><span class="s" data-s="18"> </span><span class="w" data-w="19">But</span><span class="s" data-s="19"> </span><span class="w" data-w="20">when</span><span class="s" data-s="20"> </span><span class="w" data-w="21">they</span><span class="s" data-s="21"> </span><span class="w" data-w="22">were</span><span class="s" data-s="22"> </span><span class="w" data-w="23">freed,</span><span class="s" data-s="23"> </span><span class="w" data-w="24">each</span><span class="s" data-s="24"> </span><span class="w" data-w="25">man</span><span class="s" data-s="25"> </span><span class="w" data-w="26">was</span><span class="s" data-s="26"> </span><span class="w" data-w="27">eager</span><span class="s" data-s="27"> </span><span class="w" data-w="28">to</span><span class="s" data-s="28"> </span><span class="w" data-w="29">work</span><span class="s" data-s="29"> </span><span class="w" data-w="30">for</span><span class="s" data-s="30"> </span><span class="w" data-w="31">himself.</span></p><div class="ansbox" data-slot="r3"></div></section>
-<section class="endpg"><div class="chk">End of the reading</div><h2>The Verdict</h2><div class="meander"></div><button class="btn" data-go="4">Go to The Verdict &rarr;</button></section></div></div>
+      <div class="vp" id="vp"><div class="flow" id="flow"><!-- Header: title page of the book --><template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so</p></template><section class="titlepg"><div class="tp-k">Optima Academy Online · 6th Grade World History</div><img src="img/ps2-herodotus.jpg" alt=""><h2>Herodotus, Histories, Book 5</h2><div class="meander"></div></section>
+<!-- Header: part page --><template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so it carries no standards tag and</p></template><section class="partpg" data-pt="1"><div class="chk" data-n="1">Part 1</div><h2>Who Wrote This</h2><div class="meander"></div><div class="pt-ch"><b>Chapter 1</b>About This Source</div><div class="pt-slot"></div></section>
+<!-- Chapter 1 --><section class="ch" data-ch="c1"><div class="chk">Chapter 1</div><h3>About This Source</h3><div class="readfor" data-rf="r1"></div><p class="prose" data-clip="c1_1"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">Herodotus</span><span class="s" data-s="0"> </span><span class="w" data-w="1">was</span><span class="s" data-s="1"> </span><span class="w" data-w="2">a</span><span class="s" data-s="2"> </span><span class="w" data-w="3">Greek</span><span class="s" data-s="3"> </span><span class="w" data-w="4">writer</span><span class="s" data-s="4"> </span><span class="w" data-w="5">born</span><span class="s" data-s="5"> </span><span class="w" data-w="6">in</span><span class="s" data-s="6"> </span><span class="w" data-w="7">Halicarnassus</span><span class="s" data-s="7"> </span><span class="w" data-w="8">around</span><span class="s" data-s="8"> </span><span class="w" data-w="9">484</span><span class="s" data-s="9"> </span><span class="w" data-w="10">BC.</span><span class="s" data-s="10"> </span><span class="w" data-w="11">He</span><span class="s" data-s="11"> </span><span class="w" data-w="12">is</span><span class="s" data-s="12"> </span><span class="w" data-w="13">often</span><span class="s" data-s="13"> </span><span class="w" data-w="14">called</span><span class="s" data-s="14"> </span><span class="w" data-w="15">the</span><span class="s" data-s="15"> </span><span class="w" data-w="16">first</span><span class="s" data-s="16"> </span><span class="w" data-w="17">historian,</span><span class="s" data-s="17"> </span><span class="w" data-w="18">and</span><span class="s" data-s="18"> </span><span class="w" data-w="19">his</span><span class="s" data-s="19"> </span><em><span class="w" data-w="20">Histories</span></em><span class="s" data-s="20"> </span><span class="w" data-w="21">tell</span><span class="s" data-s="21"> </span><span class="w" data-w="22">the</span><span class="s" data-s="22"> </span><span class="w" data-w="23">story</span><span class="s" data-s="23"> </span><span class="w" data-w="24">of</span><span class="s" data-s="24"> </span><span class="w" data-w="25">the</span><span class="s" data-s="25"> </span><span class="w" data-w="26">wars</span><span class="s" data-s="26"> </span><span class="w" data-w="27">between</span><span class="s" data-s="27"> </span><span class="w" data-w="28">Greeks</span><span class="s" data-s="28"> </span><span class="w" data-w="29">and</span><span class="s" data-s="29"> </span><span class="w" data-w="30">Persians.</span><span class="s" data-s="30"> </span><span class="w" data-w="31">He</span><span class="s" data-s="31"> </span><span class="w" data-w="32">writes</span><span class="s" data-s="32"> </span><span class="w" data-w="33">about</span><span class="s" data-s="33"> </span><span class="w" data-w="34">Athens</span><span class="s" data-s="34"> </span><span class="w" data-w="35">a</span><span class="s" data-s="35"> </span><span class="w" data-w="36">generation</span><span class="s" data-s="36"> </span><span class="w" data-w="37">after</span><span class="s" data-s="37"> </span><span class="w" data-w="38">the</span><span class="s" data-s="38"> </span><span class="w" data-w="39">events,</span><span class="s" data-s="39"> </span><span class="w" data-w="40">working</span><span class="s" data-s="40"> </span><span class="w" data-w="41">from</span><span class="s" data-s="41"> </span><span class="w" data-w="42">stories</span><span class="s" data-s="42"> </span><span class="w" data-w="43">he</span><span class="s" data-s="43"> </span><span class="w" data-w="44">collected.</span><span class="s" data-s="44"> </span><span class="w" data-w="45">The</span><span class="s" data-s="45"> </span><span class="w" data-w="46">passage</span><span class="s" data-s="46"> </span><span class="w" data-w="47">below</span><span class="s" data-s="47"> </span><span class="w" data-w="48">is</span><span class="s" data-s="48"> </span><span class="w" data-w="49">adapted</span><span class="s" data-s="49"> </span><span class="w" data-w="50">from</span><span class="s" data-s="50"> </span><span class="w" data-w="51">a</span><span class="s" data-s="51"> </span><span class="w" data-w="52">public-domain</span><span class="s" data-s="52"> </span><span class="w" data-w="53">translation.</span></p>
+<p class="prose" data-clip="c1_2"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">Why</span><span class="s" data-s="0"> </span><span class="w" data-w="1">did</span><span class="s" data-s="1"> </span><span class="w" data-w="2">Athenians</span><span class="s" data-s="2"> </span><span class="w" data-w="3">suddenly</span><span class="s" data-s="3"> </span><span class="w" data-w="4">fight</span><span class="s" data-s="4"> </span><span class="w" data-w="5">harder</span><span class="s" data-s="5"> </span><span class="w" data-w="6">than</span><span class="s" data-s="6"> </span><span class="w" data-w="7">they</span><span class="s" data-s="7"> </span><span class="w" data-w="8">ever</span><span class="s" data-s="8"> </span><span class="w" data-w="9">had</span><span class="s" data-s="9"> </span><span class="w" data-w="10">for</span><span class="s" data-s="10"> </span><span class="w" data-w="11">a</span><span class="s" data-s="11"> </span><span class="w" data-w="12">master?</span><span class="s" data-s="12"> </span><span class="w" data-w="13">A</span><span class="s" data-s="13"> </span><span class="w" data-w="14">Greek</span><span class="s" data-s="14"> </span><span class="w" data-w="15">historian</span><span class="s" data-s="15"> </span><span class="w" data-w="16">thinks</span><span class="s" data-s="16"> </span><span class="w" data-w="17">he</span><span class="s" data-s="17"> </span><span class="w" data-w="18">knows.</span><span class="s" data-s="18"> </span><span class="w" data-w="19">See</span><span class="s" data-s="19"> </span><span class="w" data-w="20">whether</span><span class="s" data-s="20"> </span><span class="w" data-w="21">his</span><span class="s" data-s="21"> </span><span class="w" data-w="22">answer</span><span class="s" data-s="22"> </span><span class="w" data-w="23">convinces</span><span class="s" data-s="23"> </span><span class="w" data-w="24">you.</span></p>
+<p class="prose" data-clip="c1_3"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">You</span><span class="s" data-s="0"> </span><span class="w" data-w="1">have</span><span class="s" data-s="1"> </span><span class="w" data-w="2">seen</span><span class="s" data-s="2"> </span><span class="w" data-w="3">Cleisthenes</span><span class="s" data-s="3"> </span><span class="w" data-w="4">remake</span><span class="s" data-s="4"> </span><span class="w" data-w="5">Athens.</span><span class="s" data-s="5"> </span><span class="w" data-w="6">Here</span><span class="s" data-s="6"> </span><span class="w" data-w="7">is</span><span class="s" data-s="7"> </span><span class="w" data-w="8">the</span><span class="s" data-s="8"> </span><span class="w" data-w="9">explanation</span><span class="s" data-s="9"> </span><span class="w" data-w="10">Herodotus</span><span class="s" data-s="10"> </span><span class="w" data-w="11">gives</span><span class="s" data-s="11"> </span><span class="w" data-w="12">for</span><span class="s" data-s="12"> </span><span class="w" data-w="13">what</span><span class="s" data-s="13"> </span><span class="w" data-w="14">happened</span><span class="s" data-s="14"> </span><span class="w" data-w="15">next.</span></p>
+<p class="prose" data-clip="c1_4"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">Notice</span><span class="s" data-s="0"> </span><span class="w" data-w="1">that</span><span class="s" data-s="1"> </span><span class="w" data-w="2">Herodotus</span><span class="s" data-s="2"> </span><span class="w" data-w="3">offers</span><span class="s" data-s="3"> </span><span class="w" data-w="4">a</span><span class="s" data-s="4"> </span><span class="w" data-w="5">reason,</span><span class="s" data-s="5"> </span><span class="w" data-w="6">not</span><span class="s" data-s="6"> </span><span class="w" data-w="7">only</span><span class="s" data-s="7"> </span><span class="w" data-w="8">a</span><span class="s" data-s="8"> </span><span class="w" data-w="9">report.</span><span class="s" data-s="9"> </span><span class="w" data-w="10">Decide</span><span class="s" data-s="10"> </span><span class="w" data-w="11">for</span><span class="s" data-s="11"> </span><span class="w" data-w="12">yourself</span><span class="s" data-s="12"> </span><span class="w" data-w="13">whether</span><span class="s" data-s="13"> </span><span class="w" data-w="14">his</span><span class="s" data-s="14"> </span><span class="w" data-w="15">reason</span><span class="s" data-s="15"> </span><span class="w" data-w="16">fits</span><span class="s" data-s="16"> </span><span class="w" data-w="17">the</span><span class="s" data-s="17"> </span><span class="w" data-w="18">facts</span><span class="s" data-s="18"> </span><span class="w" data-w="19">you</span><span class="s" data-s="19"> </span><span class="w" data-w="20">know.</span></p><div class="ansbox" data-slot="r1"></div></section>
+<!-- Header: part page --><template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so it carries no standards tag and</p></template><section class="partpg" data-pt="2"><div class="chk" data-n="2">Part 2</div><h2>Equality of Speech</h2><div class="meander"></div><div class="pt-ch"><b>Chapter 2</b>Equality of Speech</div><div class="pt-slot"></div></section>
+<!-- Chapter 2 --><section class="ch doc" data-ch="c2"><div class="chk">Chapter 2</div><h3>Equality of Speech</h3><div class="readfor" data-rf="r2"></div><p class="doccite">Herodotus, Histories, book 5, chapter 78 (adapted from a public-domain translation)</p><p class="prose" data-clip="c2_1"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">So</span><span class="s" data-s="0"> </span><span class="w" data-w="1">the</span><span class="s" data-s="1"> </span><span class="w" data-w="2">Athenians</span><span class="s" data-s="2"> </span><span class="w" data-w="3">grew</span><span class="s" data-s="3"> </span><span class="w" data-w="4">in</span><span class="s" data-s="4"> </span><span class="w" data-w="5">power.</span><span class="s" data-s="5"> </span><span class="w" data-w="6">And</span><span class="s" data-s="6"> </span><span class="w" data-w="7">it</span><span class="s" data-s="7"> </span><span class="w" data-w="8">is</span><span class="s" data-s="8"> </span><span class="w" data-w="9">clear,</span><span class="s" data-s="9"> </span><span class="w" data-w="10">not</span><span class="s" data-s="10"> </span><span class="w" data-w="11">from</span><span class="s" data-s="11"> </span><span class="w" data-w="12">one</span><span class="s" data-s="12"> </span><span class="w" data-w="13">example</span><span class="s" data-s="13"> </span><span class="w" data-w="14">but</span><span class="s" data-s="14"> </span><span class="w" data-w="15">in</span><span class="s" data-s="15"> </span><span class="w" data-w="16">every</span><span class="s" data-s="16"> </span><span class="w" data-w="17">way,</span><span class="s" data-s="17"> </span><span class="w" data-w="18">that</span><span class="s" data-s="18"> </span><span class="term" data-pron="ee-seh-goh-REE-uh" data-tip="Isegoria in Greek: the equal right of every citizen to speak in the Assembly." data-g="g_equality-of-speech"><span class="w" data-w="19">equality</span><span class="s" data-s="19"> </span><span class="w" data-w="20">of</span><span class="s" data-s="20"> </span><span class="w" data-w="21">speech</span></span><span class="s" data-s="21"> </span><span class="w" data-w="22">is</span><span class="s" data-s="22"> </span><span class="w" data-w="23">a</span><span class="s" data-s="23"> </span><span class="w" data-w="24">good</span><span class="s" data-s="24"> </span><span class="w" data-w="25">thing.</span><span class="s" data-s="25"> </span><span class="w" data-w="26">While</span><span class="s" data-s="26"> </span><span class="w" data-w="27">the</span><span class="s" data-s="27"> </span><span class="w" data-w="28">Athenians</span><span class="s" data-s="28"> </span><span class="w" data-w="29">were</span><span class="s" data-s="29"> </span><span class="w" data-w="30">ruled</span><span class="s" data-s="30"> </span><span class="w" data-w="31">by</span><span class="s" data-s="31"> </span><span class="term" data-pron="TY-runts" data-tip="In Greece, men who took power by force." data-g="g_tyrants"><span class="w" data-w="32">tyrants</span></span><span class="s" data-s="32"> </span><span class="w" data-w="33">they</span><span class="s" data-s="33"> </span><span class="w" data-w="34">were</span><span class="s" data-s="34"> </span><span class="w" data-w="35">no</span><span class="s" data-s="35"> </span><span class="w" data-w="36">better</span><span class="s" data-s="36"> </span><span class="w" data-w="37">in</span><span class="s" data-s="37"> </span><span class="w" data-w="38">war</span><span class="s" data-s="38"> </span><span class="w" data-w="39">than</span><span class="s" data-s="39"> </span><span class="w" data-w="40">any</span><span class="s" data-s="40"> </span><span class="w" data-w="41">of</span><span class="s" data-s="41"> </span><span class="w" data-w="42">their</span><span class="s" data-s="42"> </span><span class="w" data-w="43">neighbors,</span><span class="s" data-s="43"> </span><span class="w" data-w="44">but</span><span class="s" data-s="44"> </span><span class="w" data-w="45">once</span><span class="s" data-s="45"> </span><span class="w" data-w="46">they</span><span class="s" data-s="46"> </span><span class="w" data-w="47">were</span><span class="s" data-s="47"> </span><span class="w" data-w="48">rid</span><span class="s" data-s="48"> </span><span class="w" data-w="49">of</span><span class="s" data-s="49"> </span><span class="w" data-w="50">the</span><span class="s" data-s="50"> </span><span class="w" data-w="51">tyrants</span><span class="s" data-s="51"> </span><span class="w" data-w="52">they</span><span class="s" data-s="52"> </span><span class="w" data-w="53">became</span><span class="s" data-s="53"> </span><span class="w" data-w="54">by</span><span class="s" data-s="54"> </span><span class="w" data-w="55">far</span><span class="s" data-s="55"> </span><span class="w" data-w="56">the</span><span class="s" data-s="56"> </span><span class="w" data-w="57">first.</span></p><div class="ansbox" data-slot="r2"></div></section>
+<!-- Header: part page --><template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so it carries no standards tag and</p></template><section class="partpg" data-pt="3"><div class="chk" data-n="3">Part 3</div><h2>Working for a Master</h2><div class="meander"></div><div class="pt-ch"><b>Chapter 3</b>Working for a Master</div><div class="pt-ch"><b>Chapter 4</b>In the Translator&#x27;s Words</div><div class="pt-slot"></div></section>
+<!-- Chapter 3 --><section class="ch doc" data-ch="c3"><div class="chk">Chapter 3</div><h3>Working for a Master</h3><div class="readfor" data-rf="r3"></div><p class="prose" data-clip="c3_1"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">This</span><span class="s" data-s="0"> </span><span class="w" data-w="1">shows</span><span class="s" data-s="1"> </span><span class="w" data-w="2">that</span><span class="s" data-s="2"> </span><span class="w" data-w="3">when</span><span class="s" data-s="3"> </span><span class="w" data-w="4">they</span><span class="s" data-s="4"> </span><span class="w" data-w="5">were</span><span class="s" data-s="5"> </span><span class="w" data-w="6">held</span><span class="s" data-s="6"> </span><span class="w" data-w="7">down</span><span class="s" data-s="7"> </span><span class="w" data-w="8">they</span><span class="s" data-s="8"> </span><span class="w" data-w="9">fought</span><span class="s" data-s="9"> </span><span class="w" data-w="10">below</span><span class="s" data-s="10"> </span><span class="w" data-w="11">their</span><span class="s" data-s="11"> </span><span class="w" data-w="12">strength,</span><span class="s" data-s="12"> </span><span class="w" data-w="13">as</span><span class="s" data-s="13"> </span><span class="w" data-w="14">men</span><span class="s" data-s="14"> </span><span class="w" data-w="15">working</span><span class="s" data-s="15"> </span><span class="w" data-w="16">for</span><span class="s" data-s="16"> </span><span class="w" data-w="17">a</span><span class="s" data-s="17"> </span><span class="w" data-w="18">master.</span><span class="s" data-s="18"> </span><span class="w" data-w="19">But</span><span class="s" data-s="19"> </span><span class="w" data-w="20">when</span><span class="s" data-s="20"> </span><span class="w" data-w="21">they</span><span class="s" data-s="21"> </span><span class="w" data-w="22">were</span><span class="s" data-s="22"> </span><span class="w" data-w="23">freed,</span><span class="s" data-s="23"> </span><span class="w" data-w="24">each</span><span class="s" data-s="24"> </span><span class="w" data-w="25">man</span><span class="s" data-s="25"> </span><span class="w" data-w="26">was</span><span class="s" data-s="26"> </span><span class="w" data-w="27">eager</span><span class="s" data-s="27"> </span><span class="w" data-w="28">to</span><span class="s" data-s="28"> </span><span class="w" data-w="29">work</span><span class="s" data-s="29"> </span><span class="w" data-w="30">for</span><span class="s" data-s="30"> </span><span class="w" data-w="31">himself.</span></p></section>
+<!-- Chapter 4 --><section class="ch doc" data-ch="c4"><div class="chk">Chapter 4</div><h3>In the Translator&#x27;s Words</h3><p class="doccite">Herodotus, Histories, book 5, chapter 78, translated by G. C. Macaulay (1890). Spelling and punctuation are the translator's. Text: Project Gutenberg, gutenberg.org/ebooks/2456.</p><p class="prose" data-clip="c4_1"><button class="pp" aria-label="Play from here">&#9654;</button><span class="w" data-w="0">The</span><span class="s" data-s="0"> </span><span class="w" data-w="1">Athenians</span><span class="s" data-s="1"> </span><span class="w" data-w="2">accordingly</span><span class="s" data-s="2"> </span><span class="w" data-w="3">increased</span><span class="s" data-s="3"> </span><span class="w" data-w="4">in</span><span class="s" data-s="4"> </span><span class="w" data-w="5">power;</span><span class="s" data-s="5"> </span><span class="w" data-w="6">and</span><span class="s" data-s="6"> </span><span class="w" data-w="7">it</span><span class="s" data-s="7"> </span><span class="w" data-w="8">is</span><span class="s" data-s="8"> </span><span class="w" data-w="9">evident,</span><span class="s" data-s="9"> </span><span class="w" data-w="10">not</span><span class="s" data-s="10"> </span><span class="w" data-w="11">by</span><span class="s" data-s="11"> </span><span class="w" data-w="12">one</span><span class="s" data-s="12"> </span><span class="w" data-w="13">instance</span><span class="s" data-s="13"> </span><span class="w" data-w="14">only</span><span class="s" data-s="14"> </span><span class="w" data-w="15">but</span><span class="s" data-s="15"> </span><span class="w" data-w="16">in</span><span class="s" data-s="16"> </span><span class="w" data-w="17">every</span><span class="s" data-s="17"> </span><span class="w" data-w="18">way,</span><span class="s" data-s="18"> </span><span class="w" data-w="19">that</span><span class="s" data-s="19"> </span><span class="w" data-w="20">Equality</span><sup class="fnmark">68</sup><span class="s" data-s="20"> </span><span class="w" data-w="21">is</span><span class="s" data-s="21"> </span><span class="w" data-w="22">an</span><span class="s" data-s="22"> </span><span class="w" data-w="23">excellent</span><span class="s" data-s="23"> </span><span class="w" data-w="24">thing,</span><span class="s" data-s="24"> </span><span class="w" data-w="25">since</span><span class="s" data-s="25"> </span><span class="w" data-w="26">the</span><span class="s" data-s="26"> </span><span class="w" data-w="27">Athenians</span><span class="s" data-s="27"> </span><span class="w" data-w="28">while</span><span class="s" data-s="28"> </span><span class="w" data-w="29">they</span><span class="s" data-s="29"> </span><span class="w" data-w="30">were</span><span class="s" data-s="30"> </span><span class="w" data-w="31">ruled</span><span class="s" data-s="31"> </span><span class="w" data-w="32">by</span><span class="s" data-s="32"> </span><span class="term" data-pron="DES-puts" data-tip="Rulers who hold complete power." data-g="g_despots"><span class="w" data-w="33">despots</span></span><span class="s" data-s="33"> </span><span class="w" data-w="34">were</span><span class="s" data-s="34"> </span><span class="w" data-w="35">not</span><span class="s" data-s="35"> </span><span class="w" data-w="36">better</span><span class="s" data-s="36"> </span><span class="w" data-w="37">in</span><span class="s" data-s="37"> </span><span class="w" data-w="38">war</span><span class="s" data-s="38"> </span><span class="w" data-w="39">than</span><span class="s" data-s="39"> </span><span class="w" data-w="40">any</span><span class="s" data-s="40"> </span><span class="w" data-w="41">of</span><span class="s" data-s="41"> </span><span class="w" data-w="42">those</span><span class="s" data-s="42"> </span><span class="w" data-w="43">who</span><span class="s" data-s="43"> </span><span class="w" data-w="44">dwelt</span><span class="s" data-s="44"> </span><span class="w" data-w="45">about</span><span class="s" data-s="45"> </span><span class="w" data-w="46">them,</span><span class="s" data-s="46"> </span><span class="w" data-w="47">whereas</span><span class="s" data-s="47"> </span><span class="w" data-w="48">after</span><span class="s" data-s="48"> </span><span class="w" data-w="49">they</span><span class="s" data-s="49"> </span><span class="w" data-w="50">had</span><span class="s" data-s="50"> </span><span class="w" data-w="51">got</span><span class="s" data-s="51"> </span><span class="w" data-w="52">rid</span><span class="s" data-s="52"> </span><span class="w" data-w="53">of</span><span class="s" data-s="53"> </span><span class="w" data-w="54">despots</span><span class="s" data-s="54"> </span><span class="w" data-w="55">they</span><span class="s" data-s="55"> </span><span class="w" data-w="56">became</span><span class="s" data-s="56"> </span><span class="w" data-w="57">far</span><span class="s" data-s="57"> </span><span class="w" data-w="58">the</span><span class="s" data-s="58"> </span><span class="w" data-w="59">first.</span><span class="s" data-s="59"> </span><span class="w" data-w="60">This</span><span class="s" data-s="60"> </span><span class="w" data-w="61">proves</span><span class="s" data-s="61"> </span><span class="w" data-w="62">that</span><span class="s" data-s="62"> </span><span class="w" data-w="63">when</span><span class="s" data-s="63"> </span><span class="w" data-w="64">they</span><span class="s" data-s="64"> </span><span class="w" data-w="65">were</span><span class="s" data-s="65"> </span><span class="w" data-w="66">kept</span><span class="s" data-s="66"> </span><span class="w" data-w="67">down</span><span class="s" data-s="67"> </span><span class="w" data-w="68">they</span><span class="s" data-s="68"> </span><span class="w" data-w="69">were</span><span class="s" data-s="69"> </span><span class="term" data-pron="WIL-ful-lee" data-tip="On purpose." data-g="g_wilfully"><span class="w" data-w="70">wilfully</span></span><span class="s" data-s="70"> </span><span class="term" data-pron="SLAK" data-tip="Not working with enough care or effort." data-g="g_slack"><span class="w" data-w="71">slack</span></span><span class="w" data-w="71">,</span><span class="s" data-s="71"> </span><span class="w" data-w="72">because</span><span class="s" data-s="72"> </span><span class="w" data-w="73">they</span><span class="s" data-s="73"> </span><span class="w" data-w="74">were</span><span class="s" data-s="74"> </span><span class="w" data-w="75">working</span><span class="s" data-s="75"> </span><span class="w" data-w="76">for</span><span class="s" data-s="76"> </span><span class="w" data-w="77">a</span><span class="s" data-s="77"> </span><span class="w" data-w="78">master,</span><span class="s" data-s="78"> </span><span class="w" data-w="79">whereas</span><span class="s" data-s="79"> </span><span class="w" data-w="80">when</span><span class="s" data-s="80"> </span><span class="w" data-w="81">they</span><span class="s" data-s="81"> </span><span class="w" data-w="82">had</span><span class="s" data-s="82"> </span><span class="w" data-w="83">been</span><span class="s" data-s="83"> </span><span class="w" data-w="84">set</span><span class="s" data-s="84"> </span><span class="w" data-w="85">free</span><span class="s" data-s="85"> </span><span class="w" data-w="86">each</span><span class="s" data-s="86"> </span><span class="w" data-w="87">one</span><span class="s" data-s="87"> </span><span class="w" data-w="88">was</span><span class="s" data-s="88"> </span><span class="w" data-w="89">eager</span><span class="s" data-s="89"> </span><span class="w" data-w="90">to</span><span class="s" data-s="90"> </span><span class="w" data-w="91">achieve</span><span class="s" data-s="91"> </span><span class="w" data-w="92">something</span><span class="s" data-s="92"> </span><span class="w" data-w="93">for</span><span class="s" data-s="93"> </span><span class="w" data-w="94">himself.</span></p><div class="ansbox" data-slot="r3"></div></section>
+<!-- Footer: end page of the book --><template class="tg"><p>Page furniture and not lesson content: nothing in this block is taught, practised or assessed, so it carries no standards</p></template><section class="endpg"><div class="chk">End of the reading</div><h2>The Verdict</h2><div class="meander"></div><button class="btn" data-go="4">Go to The Verdict &rarr;</button></section></div></div>
       <div class="fo foL" id="fL"></div><div class="fo foR" id="fR"></div>
       <div class="slips" id="slips"></div>
       <div class="ribbon" id="ribbon"></div>
@@ -1138,7 +1180,7 @@ body.reading-open .asktab .at-n{display:none}
       <div class="leaf" id="leaf"><div class="lf front"></div><div class="lf back"></div></div>
       <div class="lift" id="lift"></div>
       <div class="cover" id="cover">
-        <div class="cf front"><div class="cv-in"><div class="cv-k">Optima Academy Online</div><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Map_of_Ancient_Greece_and_the_Aegean_5th_Century_B.C.jpg/1280px-Map_of_Ancient_Greece_and_the_Aegean_5th_Century_B.C.jpg" alt=""><div class="cv-t">Herodotus, Histories, Book 5</div><div class="cv-s">6th Grade World History</div></div></div>
+        <div class="cf front"><div class="cv-in"><div class="cv-k">Optima Academy Online</div><img src="img/ps2-herodotus.jpg" alt=""><div class="cv-t">Herodotus, Histories, Book 5</div><div class="cv-s">6th Grade World History</div></div></div>
         <div class="cf back"></div>
       </div>
       <button class="turn prev" id="tPrev" aria-label="Previous page">&#8249;</button>
@@ -1169,9 +1211,10 @@ body.reading-open .asktab .at-n{display:none}
   <div class="zv-bar"><span id="zvCap"></span><button id="zvOut" aria-label="Zoom out">&minus;</button><button id="zvIn" aria-label="Zoom in">+</button><button id="zvFit">Fit</button><button id="zvX" aria-label="Close">&times; Close</button></div>
   <div class="zv-stage" id="zvStage"><img id="zvImg" alt=""></div>
 </div>
+<!-- Read for 1 --><template class="tg"><p>Read for (chapter 1, About This Source): Who was Herodotus, and how did he learn what he wrote about Athens?</p><p>The line opens the first of these chapters. At the end of the last one the student types an answer in a box labelled My answer; it prints in My Notebook.</p></template><!-- Read for 2 --><template class="tg"><p>Read for (chapter 2, Equality of Speech): What does Herodotus say about equality of speech, and what changed once the tyrants were gone?</p><p>The line opens the first of these chapters. At the end of the last one the student types an answer in a box labelled My answer; it prints in My Notebook.</p></template><!-- Read for 3 --><template class="tg"><p>Read for (chapter 3, Working for a Master; chapter 4, In the Translator's Words): What reason does Herodotus give for why free men fought better?</p><p>The line opens the first of these chapters. At the end of the last one the student types an answer in a box labelled My answer; it prints in My Notebook.</p></template>
 <script>
-const DATA = {"tim":{},"disp":{}};
-const LESSON = {"title": "Herodotus, Histories, Book 5", "course": "6th Grade World History", "courseText": "6th Grade World History · Athens: From Aristocrats to Democracy", "key": "mjwh20-l4-v1", "nbFile": "Herodotus-Histories-Book-5-My-Notebook", "stops": ["Arrive", "The Writer", "The Claim", "The Reason", "Verdict"], "parts": [["Who Wrote This", ["c1"]], ["Equality of Speech", ["c2"]], ["Working for a Master", ["c3"]]], "chap": [["c1", "About This Source"], ["c2", "Equality of Speech"], ["c3", "Working for a Master"]], "slots": {"r1": [["c1"], "Who was Herodotus, and how did he learn what he wrote about Athens?"], "r2": [["c2"], "What does Herodotus say about equality of speech, and what changed once the tyrants were gone?"], "r3": [["c3"], "What reason does Herodotus give for why free men fought better?"]}, "guess": {"opts": ["Free men work harder for themselves", "A new set of laws", "Help from other cities", "I am not sure yet"], "saved": "Sealed. It opens again in Part 3.", "backLabel": "Your first guess", "none": "You did not make a guess. Make one now: what makes a free city grow strong?", "backHint": "You have read the passage. Test your guess against it.", "nbLabel": "My first guess"}, "quiz": [["When did Herodotus write, compared with the events he tells about Athens?", ["At the time the events happened, as an eyewitness", "About a generation later, from stories he collected", "Hundreds of years later, from a written constitution"], 1, "Right. Herodotus writes about Athens a generation after the events, working from stories he collected.", "Not quite. The page says he writes a generation after the events, working from stories he collected. Look again at About This Source in Part 1."], ["What does Herodotus say happened once the Athenians were rid of the tyrants?", ["They became by far the first in war", "They grew no better than their neighbors", "They lost much of their strength in war"], 0, "Right. Once rid of the tyrants, Herodotus says, the Athenians became by far the first.", "Not quite. The passage says that while they were ruled by tyrants the Athenians were no better than their neighbors, and that once rid of them they became by far the first. Look again at Part 2."], ["What reason does Herodotus give for the change?", ["Free men fear their neighbors more than slaves do, so they train harder every single year", "The Athenians had learned new ways of fighting from the Persians in the earlier wars with them", "Men held down fight below their strength, and free men work for themselves"], 2, "Right. Herodotus says that when held down they fought below their strength, as men working for a master, but when freed each man was eager to work for himself.", "Not quite. The passage's reason is about working for a master and working for yourself. Look again at Part 3."]], "quizTitle": "What the Passage Says", "notes": [["herodotus|who wrote|author|writer|historian", "Herodotus was a Greek writer born in Halicarnassus around 484 BC. He is often called the first historian. Part 1, About This Source."], ["histories|persian|persians|wars", "Herodotus's Histories tell the story of the wars between Greeks and Persians. This passage is from Book 5. Part 1."], ["when|date|how long|generation|stories|collected|late", "Herodotus writes about Athens a generation after the events, working from stories he collected. Part 1, About This Source."], ["equality of speech|isegoria|speak", "Equality of speech is isegoria in Greek: the equal right of every citizen to speak in the Assembly. Herodotus says it is a good thing, and that the proof is not from one example. Part 2."], ["tyrant|tyrants|neighbor|neighbour|first", "In Part 2, Herodotus says that while the Athenians were ruled by tyrants they were no better in war than any of their neighbors. Once rid of the tyrants, they became by far the first."], ["master|himself|held down|strength|eager|work", "In Part 3, Herodotus says that when the Athenians were held down they fought below their strength, as men working for a master. When freed, each man was eager to work for himself."], ["proof|evidence|example|reason|explanation", "Herodotus says the proof is not from one example. In Part 2, he points to the change from the time of the tyrants to the time after them. In Part 3, he gives his reason."], ["peregrin|who are you|your name", "I'm Mr. Peregrin, your history teacher for this course. I'm an AI-generated character: my notes come only from this page, and nothing you type leaves the page."]], "back": [["trust|believe|reliable|true|right|convinc|fit", "That's yours to decide. Look at About This Source in Part 1 and ask where Herodotus got his stories. Then test his reason against what you learned about Cleisthenes."], ["women|slaves|foreigner|left out|fair|unfair", "That's yours to decide. Reread Part 2, then think about who is included when Herodotus says each man was eager to work for himself."]], "backDefault": "That's yours to decide. Find the line that made you ask, and use it to say whether Herodotus's reason fits the facts.", "askMiss": "My notes don't cover that. Which part were you reading? Try a word from it, like Herodotus, tyrants, equality of speech, master, or Halicarnassus.", "askHello": "Hi, I'm Mr. Peregrin. Ask me about anything on this page: Herodotus, the Histories, equality of speech, or his reason for Athens's strength.", "minis": {"mini1": ["Herodotus was a Greek writer born in Halicarnassus around 484 BC. He is often called the first historian.", "His Histories tell the story of the wars between Greeks and Persians.", "He writes about Athens a generation after the events, working from stories he collected.", "In the passage, he says that equality of speech is a good thing, and that the proof is not from one example.", "While Athens was ruled by tyrants, he says, the Athenians were no better in war than their neighbors. Once rid of tyrants, they became by far the first.", "Herodotus gives a reason. As you read, ask whether it fits the facts you know."]}, "cues": {}, "voice": false, "pl": {}};
+const DATA = {"tim":{"mini4":[[0.0,0.74],[0.74,1.02],[1.02,1.18],[1.18,1.42],[1.42,1.84],[1.84,2.16],[2.16,2.46],[2.46,3.46],[3.46,3.86],[3.86,4.96],[4.96,5.32],[6.0,6.1],[6.1,6.2],[6.2,6.48],[6.48,6.86],[6.86,7.06],[7.06,7.42],[7.42,8.08],[8.74,8.9],[8.9,9.38],[9.38,9.74],[9.74,9.96],[9.96,10.22],[10.22,10.42],[10.42,10.58],[10.58,10.8],[10.8,11.26],[11.26,11.64],[11.64,12.06],[12.06,12.6],[13.32,13.42],[13.42,13.6],[13.6,13.92],[13.92,14.44],[14.44,14.74],[14.74,15.16],[15.16,15.74],[15.74,15.96],[15.96,16.36],[16.68,16.88],[16.88,17.18],[17.18,17.56],[17.56,17.8],[17.8,18.22],[18.96,19.08],[19.08,19.2],[19.2,19.6],[20.02,20.06],[20.06,20.28],[20.28,20.5],[20.5,20.94],[20.94,21.26],[21.26,21.58],[21.58,21.82],[21.82,21.98],[21.98,22.16],[22.16,22.5],[22.5,22.86],[22.86,22.98],[22.98,23.12],[23.12,23.42],[23.42,23.72],[23.72,24.04],[24.04,24.28],[24.28,24.5],[24.5,24.98],[25.66,25.82],[25.82,26.24],[26.24,26.46],[26.46,26.74],[26.74,27.0],[27.0,27.54],[27.8,27.9],[27.9,28.2],[28.2,28.68],[28.68,29.22],[29.22,29.42],[29.42,29.7],[29.7,29.94],[29.94,30.18],[30.18,30.42],[30.42,30.66],[30.66,30.8],[30.8,31.14],[31.78,32.02],[32.02,32.3],[32.3,32.48],[32.48,32.88],[33.16,33.32],[33.32,33.68],[33.68,33.92],[33.92,34.36],[34.36,34.54],[34.54,34.96],[35.92,36.4],[36.4,36.62],[36.62,36.82],[36.82,37.16],[37.78,37.92],[37.92,38.08],[38.08,38.4],[38.72,38.98],[38.98,39.18],[39.18,39.36],[39.36,39.6],[39.6,39.82],[39.82,40.08],[40.08,40.28],[40.28,40.54]],"g_tyrants":[[0.0,0.74],[0.74,1.3],[1.3,1.64],[1.64,2.4],[2.4,2.62],[2.62,2.82],[2.82,3.2],[3.2,3.48],[3.48,3.86]],"g_equality-of-speech":[[0.0,0.48],[0.48,0.86],[0.86,1.26],[1.26,2.68],[2.68,3.1],[3.1,3.4],[4.04,4.16],[4.16,4.52],[4.52,4.82],[4.82,5.08],[5.08,5.46],[5.46,5.86],[5.86,6.22],[6.22,6.52],[6.52,6.76],[6.76,6.86],[6.86,7.24]],"g_despots":[[0.0,0.76],[1.44,1.68],[1.68,1.98],[1.98,2.24],[2.24,2.76],[2.76,3.22]],"g_wilfully":[[0.0,1.3],[1.3,1.38],[1.38,1.76]],"g_slack":[[0.0,0.44],[1.24,1.32],[1.32,1.62],[1.62,1.86],[1.86,2.08],[2.08,2.52],[2.52,2.88],[2.88,3.26]]},"disp":{"mini4":"Herodotus was a Greek writer born in Halicarnassus around 484 BC. He is often called the first historian. His Histories tell the story of the wars between Greeks and Persians. He writes about Athens a generation after the events, working from stories he collected. In the passage, he says that equality of speech is a good thing, and that the proof is not from one example. While Athens was ruled by tyrants, he says, the Athenians were no better in war than their neighbors. Once rid of tyrants, they became by far the first. Herodotus gives a reason. As you read, ask whether it fits the facts you know.","g_tyrants":"tyrants. In Greece, men who took power by force.","g_equality-of-speech":"equality of speech. Isegoria in Greek: the equal right of every citizen to speak in the Assembly.","g_despots":"despots. Rulers who hold complete power.","g_wilfully":"wilfully. On purpose.","g_slack":"slack. Not working with enough care or effort."}};
+const LESSON = {"title": "Herodotus, Histories, Book 5", "course": "6th Grade World History", "courseText": "6th Grade World History · Athens: From Aristocrats to Democracy", "key": "mjwh20-l4-v1", "nbFile": "W20-PS2-Herodotus-Histories-Book-5-My-Notebook", "stops": ["Arrive", "The Writer", "The Claim", "The Reason", "Verdict"], "parts": [["Who Wrote This", ["c1"]], ["Equality of Speech", ["c2"]], ["Working for a Master", ["c3", "c4"]]], "chap": [["c1", "About This Source"], ["c2", "Equality of Speech"], ["c3", "Working for a Master"], ["c4", "In the Translator's Words"]], "slots": {"r1": [["c1"], "Who was Herodotus, and how did he learn what he wrote about Athens?"], "r2": [["c2"], "What does Herodotus say about equality of speech, and what changed once the tyrants were gone?"], "r3": [["c3", "c4"], "What reason does Herodotus give for why free men fought better?"]}, "guess": {"opts": ["Free men work harder for themselves", "A new set of laws", "Help from other cities", "I am not sure yet"], "saved": "Sealed. It opens again in Part 3.", "backLabel": "Your first guess", "none": "You did not make a guess. Make one now: what makes a free city grow strong?", "backHint": "You have read the passage. Test your guess against it.", "nbLabel": "My first guess"}, "quiz": [["When did Herodotus write, compared with the events he tells about Athens?", ["At the time the events happened, as an eyewitness", "About a generation later, from stories he collected", "Hundreds of years later, from a written constitution"], 1, "Right. Herodotus writes about Athens a generation after the events, working from stories he collected.", "Not quite. The page says he writes a generation after the events, working from stories he collected. Look again at About This Source in Part 1."], ["What does Herodotus say happened once the Athenians were rid of the tyrants?", ["They became by far the first in war", "They grew no better than their neighbors", "They lost much of their strength in war"], 0, "Right. Once rid of the tyrants, Herodotus says, the Athenians became by far the first.", "Not quite. The passage says that while they were ruled by tyrants the Athenians were no better than their neighbors, and that once rid of them they became by far the first. Look again at Part 2."], ["What reason does Herodotus give for the change?", ["Free men fear their neighbors more than slaves do, so they train harder every single year", "The Athenians had learned new ways of fighting from the Persians in the earlier wars with them", "Men held down fight below their strength, and free men work for themselves"], 2, "Right. Herodotus says that when held down they fought below their strength, as men working for a master, but when freed each man was eager to work for himself.", "Not quite. The passage's reason is about working for a master and working for yourself. Look again at Part 3."]], "quizTitle": "What the Passage Says", "notes": [["herodotus|who wrote|author|writer|historian", "Herodotus was a Greek writer born in Halicarnassus around 484 BC. He is often called the first historian. Part 1, About This Source."], ["histories|persian|persians|wars", "Herodotus's Histories tell the story of the wars between Greeks and Persians. This passage is from Book 5. Part 1."], ["when|date|how long|generation|stories|collected|late", "Herodotus writes about Athens a generation after the events, working from stories he collected. Part 1, About This Source."], ["equality of speech|isegoria|speak", "Equality of speech is isegoria in Greek: the equal right of every citizen to speak in the Assembly. Herodotus says it is a good thing, and that the proof is not from one example. Part 2."], ["tyrant|tyrants|neighbor|neighbour|first", "In Part 2, Herodotus says that while the Athenians were ruled by tyrants they were no better in war than any of their neighbors. Once rid of the tyrants, they became by far the first."], ["master|himself|held down|strength|eager|work", "In Part 3, Herodotus says that when the Athenians were held down they fought below their strength, as men working for a master. When freed, each man was eager to work for himself."], ["proof|evidence|example|reason|explanation", "Herodotus says the proof is not from one example. In Part 2, he points to the change from the time of the tyrants to the time after them. In Part 3, he gives his reason."], ["peregrin|who are you|your name", "I'm Mr. Peregrin, your history teacher for this course. I'm an AI-generated character: my notes come only from this page, and nothing you type leaves the page."]], "back": [["trust|believe|reliable|true|right|convinc|fit", "That's yours to decide. Look at About This Source in Part 1 and ask where Herodotus got his stories. Then test his reason against what you learned about Cleisthenes."], ["women|slaves|foreigner|left out|fair|unfair", "That's yours to decide. Reread Part 2, then think about who is included when Herodotus says each man was eager to work for himself."]], "backDefault": "That's yours to decide. Find the line that made you ask, and use it to say whether Herodotus's reason fits the facts.", "askMiss": "My notes don't cover that. Which part were you reading? Try a word from it, like Herodotus, tyrants, equality of speech, master, or Halicarnassus.", "askHello": "Hi, I'm Mr. Peregrin. Ask me about anything on this page: Herodotus, the Histories, equality of speech, or his reason for Athens's strength.", "minis": {"mini4": ["Herodotus was a Greek writer born in Halicarnassus around 484 BC. He is often called the first historian.", "His Histories tell the story of the wars between Greeks and Persians.", "He writes about Athens a generation after the events, working from stories he collected.", "In the passage, he says that equality of speech is a good thing, and that the proof is not from one example.", "While Athens was ruled by tyrants, he says, the Athenians were no better in war than their neighbors. Once rid of tyrants, they became by far the first.", "Herodotus gives a reason. As you read, ask whether it fits the facts you know."]}, "cues": {"mini4": [0.0, 8.74, 13.32, 18.96, 25.66, 35.92]}, "voice": true, "pl": {}};
 const NP = LESSON.parts.length, CN = NP + 1;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const store = (() => { let s = {}; try { s = JSON.parse(localStorage.getItem(LESSON.key) || '{}'); } catch (e) {}
@@ -1615,26 +1658,71 @@ $('#askForm').onsubmit = e => { e.preventDefault(); const q = $('#askIn').value.
   wire(); new MutationObserver(() => wire()).observe(document.getElementById('flow') || document.body, { childList: true, subtree: true });
 })();
 
-/* L3: live widgets run on the kit engine. On phones the mini-lesson map scrolls sideways: keep each step's subject in view. */
+/* week 20 primary-source-2: live widgets run on the kit engine */
+/* ---------- workspaces: typed boxes for on-page tasks (saved with the answers, printed in My Notebook) ---------- */
+function wsFill() { $$('[data-ans^="w_"]').forEach(t => { t.value = ans[t.dataset.ans] || ''; }); }
+function wsRows() { return $$('[data-ans^="w_"]').map(t => [t.dataset.wslabel || t.getAttribute('aria-label') || '', (ans[t.dataset.ans] || '').trim() || 'No answer yet.']); }
+document.addEventListener('input', e => { const k = e.target && e.target.dataset && e.target.dataset.ans; if (k && k.indexOf('w_') === 0) { ans[k] = e.target.value; store.set('ans', ans); updateNb(); } });
+document.addEventListener('click', e => { if (e.target.closest && e.target.closest('.widget-reset')) setTimeout(wsFill, 0); });
+window.addEventListener("load", wsFill);
+
+/* ---------- mini-lesson on small screens: caption as a real line, each step's own content kept whole in view ---------- */
+/* The step caption (the one <text> at x=14 y=24 in its own step group) is shown as an HTML line above the stage at every width.
+   When the stage is narrower than the picture, each step zooms and pans so that everything that step adds is inside the window,
+   never larger than 1 px per drawing unit; a label that the window edge would cut in half is hidden for that step. */
 (function () {
-  var FOCUS = [330, 480, 250, 170, 235, 345];   // x (in the 640-wide map) to centre on for steps 0..5
-  var st = document.querySelector('[data-mini] .ml-stage'), n = document.querySelector('[data-mini] .ml-n'), svg = st && st.querySelector('svg');
-  if (!st || !n || !svg) return;
-  function go() {
-    if (st.scrollWidth <= st.clientWidth + 2) return;
-    var k = parseInt(n.textContent, 10) - 1; if (isNaN(k) || k < 0) return;
-    var x = FOCUS[Math.min(k, FOCUS.length - 1)] / 640 * svg.getBoundingClientRect().width - st.clientWidth / 2;
-    st.scrollTo({ left: Math.max(0, x), behavior: 'smooth' });
+  var root = document.querySelector('[data-mini]'); if (!root) return;
+  var st = root.querySelector('.ml-stage'), n = root.querySelector('.ml-n'), svg = st && st.querySelector('svg'); if (!st || !n || !svg) return;
+  var VW = (svg.viewBox && svg.viewBox.baseVal && svg.viewBox.baseVal.width) || 640;
+  var caps = {};
+  svg.querySelectorAll('g[data-step-at]').forEach(function (g) {
+    var t = g.children.length === 1 && g.firstElementChild.tagName.toLowerCase() === 'text' ? g.firstElementChild : null;
+    if (t && +t.getAttribute('x') <= 20 && +t.getAttribute('y') <= 30) { caps[g.getAttribute('data-step-at')] = t.textContent; g.classList.add('ml-capg'); }
+  });
+  var cap = document.createElement('div'); cap.className = 'ml-stepcap'; cap.setAttribute('aria-hidden', 'true'); st.parentNode.insertBefore(cap, st);
+  function shown(e) { for (var g = e.closest('[data-step-at]'); g; g = g.parentElement && g.parentElement.closest('[data-step-at]')) if (!g.classList.contains('in')) return false; return true; }
+  function cuts() {
+    var sr = st.getBoundingClientRect();
+    svg.querySelectorAll('.ml-cut').forEach(function (e) { e.classList.remove('ml-cut'); });
+    svg.querySelectorAll('text').forEach(function (t) {
+      if (t.closest('.ml-capg') || !shown(t)) return;
+      var r = t.getBoundingClientRect(); if (!r.width) return;
+      var inside = r.left >= sr.left - 0.5 && r.right <= sr.right + 0.5, outside = r.right <= sr.left || r.left >= sr.right;
+      var p = t.parentNode, host = p && p.tagName.toLowerCase() === 'g' && !p.hasAttribute('data-step-at') ? p : t;   // a plain group (scale bar, legend) goes as one
+      if (!inside && !outside) host.classList.add('ml-cut');
+    });
   }
-  new MutationObserver(go).observe(n, { childList: true, characterData: true, subtree: true });
-  window.addEventListener('load', go);
+  function fit() {
+    var k = parseInt(n.textContent, 10) - 1; if (isNaN(k) || k < 0) return;
+    cap.textContent = caps[k] || '';
+    svg.style.width = ''; svg.style.maxWidth = ''; st.scrollLeft = 0;
+    var cw = st.clientWidth;
+    if (svg.getBoundingClientRect().width <= cw + 1) { cuts(); return; }                 // the whole picture fits: nothing to do
+    var s0 = svg.getBoundingClientRect().width / VW, left0 = svg.getBoundingClientRect().left, x0 = Infinity, x1 = -Infinity;
+    svg.querySelectorAll('[data-step-at="' + k + '"]:not(.ml-capg)').forEach(function (g) {
+      [].forEach.call(g.querySelectorAll('*'), function (e) { if (e.children.length) return; var r = e.getBoundingClientRect(); if (!r.width) return; x0 = Math.min(x0, (r.left - left0) / s0); x1 = Math.max(x1, (r.right - left0) / s0); });
+    });
+    if (!isFinite(x0)) { x0 = 0; x1 = VW; }
+    x0 = Math.max(0, x0 - 8); x1 = Math.min(VW, x1 + 8);
+    var s = Math.min(1, cw / (x1 - x0)), W = Math.max(cw, Math.round(s * VW)); s = W / VW;
+    svg.style.width = W + 'px'; svg.style.maxWidth = 'none';
+    st.scrollLeft = Math.max(0, Math.min(W - cw, (x0 + x1) / 2 * s - cw / 2));
+    root.setAttribute('data-fit', s.toFixed(3));
+    cuts();
+  }
+  new MutationObserver(fit).observe(n, { childList: true, characterData: true, subtree: true });
+  st.addEventListener('scroll', cuts, { passive: true });
+  window.addEventListener('load', fit); window.addEventListener('resize', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  fit();
+  window.MINIFIT = fit;
 })();
 
 
 /* ---------- The Verdict (source page) ---------- */
 function drawFirst() {
   const v = store.get('guess'), tx = (store.get('guessText') || '').trim();
-  const f = $('#firstAns'); if (f) f.textContent = 'Your first guess: ' + (v == null ? 'none' : GUESS[v]) + (tx ? ` \u00b7 \u201c${tx}\u201d` : '');
+  const f = $('#firstAns'); if (f) f.textContent = 'Your first guess: ' + (v == null ? 'none' : GUESS[v]) + (tx ? ` · “${tx}”` : '');
 }
 drawFirst();
 (function () { const f = $('#firstAns'), st = f && f.closest('.step'); if (st) new MutationObserver(drawFirst).observe(st, { attributes: true, attributeFilter: ['class'] }); })();
@@ -1648,16 +1736,19 @@ function drawVirt() {
 }
 drawVirt();
 const VQ = ["Herodotus gives one explanation for why Athens grew strong after the tyrants. State it in your own words. Then, using what you have learned, explain which changes made by Cleisthenes could have produced the eagerness Herodotus describes.", "Herodotus praises equality of speech, yet what you have learned reminds us that women, slaves, and foreigners living in Athens had no voice in the Assembly. Explain how both things can be true. Does the second fact weaken what Herodotus claims? Give your reasons."];
-const BIG = "Was Solon's compromise justice, or only a deal that left both sides angry?";
+const BIG = "How did Athens move from rule by a few rich families toward rule by its citizens?";
 function nbExtra() {
   const g = k => (store.get(k) || '').trim() || 'No answer yet.';
   const out = [];
+  const r = wsRows(); if (r.length) out.push(['My Writing', r]);
   VQ.forEach((q, i) => out.push(['Question ' + (i + 1), [[q, g('v' + (i + 1))]]]));
   out.push(['The Big Question', [[BIG, g('veq')]]]);
   const vi = store.get('virtue');
   out.push(['Which Virtue?', [[vi == null ? 'No virtue picked' : VIRT[vi], g('vwhy')]]]);
   return out;
 }
+
+
 
 /* ---------- voice: off until the student turns it on ---------- */
 let voiceOn = !!store.get('voice');
@@ -2206,5 +2297,844 @@ $$('[data-mini]').forEach(miniLesson);
 go(store.get('step') || 0, false);
 bootReader();
 </script>
+<!-- pt: page tools (kit/pagetools) -->
+<style id="pt-css">
+/* pt: page tools (read-aloud bar, full screen, name + still-to-do list on My Notebook) */
+#optima-read-aloud{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;width:min(1180px,calc(100vw - 40px));margin:10px auto 0;padding:8px 12px;background:var(--card,#FFFDF8);border:1px solid var(--line,#E3D6C0);border-radius:12px;font:600 14px/1.2 system-ui,"Segoe UI",sans-serif;color:var(--ink,#1F1A15);box-sizing:border-box}
+#optima-read-aloud .ora-k{font:700 12px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d,#8F6516)}
+#optima-read-aloud button{font:600 14px/1 system-ui,"Segoe UI",sans-serif;border-radius:999px;padding:8px 14px;min-height:36px;border:1.5px solid var(--navy,#14254F);background:#fff;color:var(--navy,#14254F);cursor:pointer}
+#optima-read-aloud #ora-play{background:var(--navy,#14254F);color:#fff}
+#optima-read-aloud button:disabled{opacity:.45;cursor:default}
+#optima-read-aloud label{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--ink2,#5B5148)}
+#optima-read-aloud select{font:600 14px/1 system-ui,sans-serif;padding:6px 8px;border-radius:8px;border:1.5px solid var(--line,#E3D6C0);background:#fff;color:var(--ink,#1F1A15)}
+#ora-status{font-weight:600;color:var(--ink2,#5B5148);min-width:0}
+#pt-full{margin-left:auto}
+#pt-full[aria-pressed="true"]{background:var(--navy,#14254F);color:#fff}
+#askDrawer header h3{flex:0 1 auto}
+#askDrawer header .pt-ai{flex:1;font:700 11.5px/1.2 system-ui,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--navy,#14254F);background:#E8EDF7;border:1px solid #C5D0E6;border-radius:999px;padding:5px 9px;max-width:max-content}
+.pt-reading{background:#FDF3D7!important;box-shadow:inset 4px 0 0 var(--gold,#C7922C);border-radius:4px}
+#flow .prose.pt-reading{box-shadow:none}
+body.reading-open #optima-read-aloud{position:fixed;z-index:56;left:50%;bottom:8px;transform:translateX(-50%);margin:0;width:auto;max-width:calc(100vw - 16px);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+body.reading-open #optima-read-aloud .ora-k,body.reading-open #optima-read-aloud label,body.reading-open #pt-full{display:none}
+body.reading-open #optima-read-aloud:not(.pt-on){display:none}
+.pt-name{display:flex;align-items:center;gap:10px;margin:12px 0 4px;flex-wrap:wrap}
+.pt-name label{font:700 12px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d,#8F6516)}
+.pt-name input{flex:1 1 220px;max-width:420px;font:17px/1.4 Georgia,serif;padding:8px 10px;border:1.5px solid var(--line,#E3D6C0);border-radius:8px;background:#fff;color:var(--ink,#1F1A15)}
+.pt-todo{list-style:none;margin:10px 0 14px;padding:0;display:grid;gap:4px;max-width:520px}
+.pt-todo li{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:8px;font:600 15px/1.3 system-ui,"Segoe UI",sans-serif;padding:6px 10px;border-radius:8px;background:#fff;border:1px solid var(--line,#E3D6C0)}
+.pt-todo li i{font-style:normal;text-align:center}
+.pt-todo li.ok i{color:#2E7D4F}.pt-todo li.no{border-color:var(--terra,#A3431E)}.pt-todo li.no i,.pt-todo li.no b{color:var(--terra-d,#7C3115)}
+.pt-todo li b{font-weight:700;font-variant-numeric:tabular-nums}
+@media (max-width:560px){#optima-read-aloud{width:calc(100vw - 20px);padding:8px}#pt-full span{display:none}#pt-full::after{content:"\26F6"}}
+@media print{#optima-read-aloud{display:none}}
+/* one-page screens (under 860 px): inside the book the Ask tab leaves the page edge, where it sat on the last lines of text and on
+   the feedback of an interactive, and docks in the strip under the page. It steps aside for the read-aloud bar and the sticker panel,
+   which use the same strip. */
+@media (max-width:859px){
+  body.reading-open .asktab{top:calc(56px + 4px + var(--bookH, 600px) + 5px);bottom:auto;right:auto;left:calc(50% - 52px);width:104px;height:46px;box-sizing:border-box;padding:3px 10px 3px 4px;
+    display:flex;align-items:center;gap:7px;border:1.5px solid var(--navy);border-radius:999px}
+  body.reading-open .asktab img{width:36px;height:36px;border-width:2px;flex:none}
+  body.reading-open .asktab .at-bub{position:static;box-shadow:none;font-size:12.5px;padding:6px 8px;border-radius:12px}
+  body.reading-open .asktab .at-bub::after{display:none}
+  body.reading-open .asktab .at-n{display:none}
+  body.reading-open:has(#optima-read-aloud.pt-on) .asktab,body.reading-open.psr-arming-on .asktab{display:none}
+  body.reading-open.voice-on .asktab{top:calc(56px + 4px + var(--bookH, 600px) + 2px);height:40px;padding:2px 9px 2px 3px}   /* voice on: the strip between the page and the voice panel is narrow */
+  body.reading-open.voice-on .asktab img{width:32px;height:32px}
+}
+/* the route bar sticks to the top of the window: what the browser scrolls to (a focused button, a card) stops below it */
+[data-mini],.arrive2 .card{scroll-margin-top:64px}
+[data-mini] button,.arrive2 button,.arrive2 textarea,.arrive2 input{scroll-margin-top:76px}
+/* an interactive that runs past the page: a note under the text on the page it leaves and on the page it lands on */
+.pt-cont{position:absolute;z-index:6;bottom:31px;display:none;pointer-events:none;font:700 12px/1.2 system-ui,"Segoe UI",sans-serif;letter-spacing:.02em;color:var(--terra-d);background:var(--terra-f,#F6E3D8);border-radius:999px;padding:2px 9px}
+.pt-cont.on{display:block}
+.pt-cont.more{right:var(--M)}
+.pt-cont.from{left:var(--M)}
+</style>
+<script id="pt-cfg">window.PT_CFG = {"file": "W20-PS2-Herodotus-Histories-Book-5-My-Notebook"};</script>
+<script id="pt-js">
+/* pt: page tools every lesson page carries (runs after the page's own script; the core is not changed).
+   1 whole-lesson read-aloud (browser speech) on the bar with id="optima-read-aloud" under the header
+   2 full-screen button on the same bar
+   3 a step that is not the book opens at the top (scrollIntoView moves the page that frames the lesson, not only this frame)
+   4 My Notebook as the page's one result file: name field, a list of what is still unanswered, and a PDF that holds
+     everything the student did (guess, read-for answers, written responses, quiz result, every mark as a quoted passage). */
+(function () {
+  if (window.PT || typeof LESSON === 'undefined') return;
+  const CFG = window.PT_CFG || {}, FILE = CFG.file || LESSON.nbFile;
+  const bar = document.getElementById('optima-read-aloud');
+  const q = (s, r) => (r || document).querySelector(s), qa = (s, r) => [...(r || document).querySelectorAll(s)];
+  const txt = e => { let n = e; if (e.querySelector && e.querySelector('sup.fnmark')) { n = e.cloneNode(true); n.querySelectorAll('sup.fnmark').forEach(x => x.remove()); }   // note marks are not read aloud
+    return (n.textContent || '').replace(/▶/g, '').replace(/\s+/g, ' ').trim(); };
+
+  /* ---------- 1 read-aloud ---------- */
+  const playB = q('#ora-play'), stopB = q('#ora-stop'), rateS = q('#ora-rate'), stat = q('#ora-status');
+  const synth = window.speechSynthesis;
+  let queue = [], qi = 0, on = false, paused = false, halting = false, cur = null, hold = null;
+  function blocks() {          // the whole lesson in reading order: opening step, the book chapter by chapter, the last step
+    const out = [], add = (e, where) => { const t = txt(e); if (t) out.push({ e, t, where }); };
+    add(q('.mhead h1'), 'Title');
+    const s0 = q('.step[data-step="0"]');
+    if (s0) {
+      qa('.ml-head h3', s0).forEach(e => add(e, 'Mini-lesson'));
+      Object.values(LESSON.minis || {}).forEach(lines => lines.forEach(t => out.push({ e: q('.ml-cap'), t, where: 'Mini-lesson' })));
+      qa('.card', s0).forEach(c => { if (c.closest('.ml')) return; qa('.label, .focusq, p, li, summary', c).forEach(e => { if (!e.closest('button, textarea')) add(e, 'Opening'); }); });
+    }
+    qa('#flow .partpg, #flow .ch').forEach(sec => {
+      if (sec.classList.contains('partpg')) { add(q('h2', sec), 'Part ' + sec.dataset.pt); return; }
+      const where = txt(q('.chk', sec));
+      qa('h3, .readfor, .doccite, .prose, .magnote p, figcaption, .spot p, .spot .label', sec).forEach(e => { if (!e.closest('.plate')) add(e, where); });
+    });
+    const last = q('.step[data-step="' + (LESSON.parts.length + 1) + '"]');
+    if (last) qa('.parthead h2, .instr, .card .label, .card p, .card h4', last).forEach(e => { if (!e.closest('#nbCard, #quiz')) add(e, LESSON.stops[LESSON.stops.length - 1]); });
+    const sent = [];
+    out.forEach(b => (b.t.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [b.t]).forEach(s => { s = s.trim(); if (s) sent.push({ e: b.e, t: s, where: b.where }); }));
+    return sent;
+  }
+  function mark(e) {
+    if (cur) cur.classList.remove('pt-reading'); cur = e || null; if (!cur) return;
+    cur.classList.add('pt-reading');
+    try {
+      if (cur.closest('#flow')) { if (typeof R !== 'undefined' && R.open) { const w = q('.w', cur) || cur; const c = colOfEl(w); if (c < R.col || c >= R.col + R.per) show(c, 0); } }
+      else if (cur.getClientRects().length) cur.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } catch (x) {}
+  }
+  function voice() { const v = synth.getVoices().filter(x => /^en/i.test(x.lang)); return v.find(x => /natural/i.test(x.name)) || v.find(x => /google us english/i.test(x.name)) || v.find(x => x.default) || v[0] || null; }
+  function say() {
+    if (qi >= queue.length) return end('Finished');
+    const it = queue[qi]; mark(it.e);
+    const u = new SpeechSynthesisUtterance(it.t); u.rate = parseFloat(rateS.value) || 1; const v = voice(); if (v) u.voice = v;
+    u.onend = () => { if (!halting) { qi++; say(); } };
+    u.onerror = x => { if (halting || x.error === 'canceled' || x.error === 'interrupted') return; qi++; say(); };
+    hold = u; synth.speak(u); bar.classList.add('pt-on'); stat.textContent = (qi + 1) + ' / ' + queue.length + ' · ' + it.where;
+  }
+  function end(msg) { bar.classList.remove('pt-on'); on = false; paused = false; mark(null); playB.textContent = '▶ Listen'; stopB.disabled = true; stat.textContent = msg || ''; hold = null; }
+  if (bar && playB) {
+    if (!synth || !('SpeechSynthesisUtterance' in window)) { playB.disabled = true; rateS.disabled = true; stat.textContent = 'Not available in this browser'; }
+    else {
+      playB.onclick = () => {
+        if (on && !paused) { synth.pause(); paused = true; playB.textContent = '▶ Resume'; return; }
+        if (on && paused) { synth.resume(); paused = false; playB.textContent = '❚❚ Pause'; return; }
+        if (typeof A !== 'undefined') { try { A.pause(); } catch (x) {} }
+        queue = blocks(); if (!queue.length) return;
+        qi = 0; halting = false; on = true; paused = false; synth.cancel(); playB.textContent = '❚❚ Pause'; stopB.disabled = false; say();
+      };
+      stopB.onclick = () => { halting = true; synth.cancel(); end(''); };
+      rateS.onchange = () => { if (!on || paused) return; halting = true; synth.cancel(); setTimeout(() => { halting = false; say(); }, 60); };
+      addEventListener('pagehide', () => synth.cancel());
+    }
+  }
+
+  /* ---------- the Ask panel says what answers there ---------- */
+  (function () { const h = q('#askDrawer header h3'); if (!h || q('#askDrawer .pt-ai')) return; const s = document.createElement('span'); s.className = 'pt-ai'; s.textContent = 'AI-generated character'; h.after(s); })();
+
+  /* ---------- 2 full screen ---------- */
+  const fsB = q('#pt-full');
+  if (fsB) {
+    const el = document.documentElement, can = document.fullscreenEnabled || document.webkitFullscreenEnabled;
+    if (!can) fsB.hidden = true;
+    else {
+      const isFs = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
+      const draw = () => { fsB.setAttribute('aria-pressed', isFs()); q('span', fsB).textContent = isFs() ? 'Exit full screen' : 'Full screen'; };
+      fsB.onclick = () => { try { isFs() ? (document.exitFullscreen || document.webkitExitFullscreen).call(document) : (el.requestFullscreen || el.webkitRequestFullscreen).call(el); } catch (x) {} };
+      document.addEventListener('fullscreenchange', draw); document.addEventListener('webkitfullscreenchange', draw);
+    }
+  }
+
+  /* ---------- 3 steps open at the top ---------- */
+  if (typeof go === 'function') {
+    const coreGo = go;
+    go = function (n, auto) {
+      coreGo(n, auto === undefined ? true : auto);
+      if (auto !== false && (n === 0 || n > LESSON.parts.length)) { const top = q('#optima-read-aloud') || q('.route'); if (top) setTimeout(() => top.scrollIntoView(), 30); }
+    };
+  }
+
+  /* ---------- an interactive that is taller than a page: both pages say so ----------
+     An interactive starts on its own page. Once its feedback opens it can grow past the page (on a phone above all), and its last
+     rows, its feedback or its Reset button are then on the next page. The page it leaves says "Continues on the next page" and the
+     page it lands on says "Continued", in the strip under the text. (A left page that runs onto its facing right page needs no note.) */
+  (function () {
+    const bookEl = q('#book'), fl = q('#flow'); if (!bookEl || !fl || typeof show !== 'function' || typeof R === 'undefined') return;
+    const mk = (cls, t) => { const e = document.createElement('div'); e.className = 'pt-cont ' + cls; e.setAttribute('aria-hidden', 'true'); e.textContent = t; bookEl.appendChild(e); return e; };
+    const more = mk('more', 'Continues on the next page ›'), from = mk('from', '‹ Continued');
+    function cont() {
+      let a = false, b = false;
+      if (R.open && R.P) {
+        const left = fl.getBoundingClientRect().left, first = R.col, last = R.col + R.per - 1;
+        qa('#flow .plate').forEach(p => {
+          const cs = [...p.getClientRects()].filter(r => r.height > 1).map(r => Math.floor((r.left - left + 2) / R.P)); if (cs.length < 2) return;
+          const lo = Math.min(...cs), hi = Math.max(...cs);
+          if (lo <= last && hi > last) a = true;
+          if (lo < first && hi >= first) b = true;
+        });
+      }
+      more.classList.toggle('on', a); from.classList.toggle('on', b);
+    }
+    const coreShow = show;
+    show = function (c, dir) { const out = coreShow(c, dir); try { cont(); } catch (x) {} return out; };
+    document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#flow .plate')) [60, 450, 900].forEach(ms => setTimeout(cont, ms)); });
+    window.PT_cont = cont;
+  })();
+
+  /* ---------- 4 My Notebook: name, what is left, one PDF ---------- */
+  const NAMEKEY = 'optima-student-name';
+  const getName = () => { let n = store.get('name'); if (!n) { try { n = localStorage.getItem(NAMEKEY) || ''; } catch (x) { n = ''; } } return n || ''; };
+  const card = q('#nbCard');
+  let todoEl = null;
+  if (card) {
+    const row = document.createElement('div'); row.className = 'pt-name';
+    row.innerHTML = '<label for="ptName">Name</label><input id="ptName" type="text" autocomplete="name" placeholder="First and last name">';
+    todoEl = document.createElement('ul'); todoEl.className = 'pt-todo'; todoEl.id = 'ptTodo'; todoEl.setAttribute('aria-label', 'Still to do');
+    const stats = q('#nbStats', card); stats.after(row); row.after(todoEl);
+    const inp = q('#ptName'); inp.value = getName();
+    inp.oninput = () => { store.set('name', inp.value); try { localStorage.setItem(NAMEKEY, inp.value); } catch (x) {} todo(); };
+  }
+  function gaps() {      // [label, done, total] for everything the page asks for
+    const out = [], full = v => (v || '').toString().trim() !== '';
+    out.push(['Name', full(getName()) ? 1 : 0, 1]);
+    if (q('#guess')) out.push([txt(q('#guess').closest('.card').querySelector('.label')) || 'Quick Check-in', store.get('guess') == null ? 0 : 1, 1]);
+    const slots = Object.keys(LESSON.slots || {}); if (slots.length && q('#flow .ansbox')) out.push(['Read-for answers', slots.filter(k => full(ans[k])).length, slots.length]);
+    const ws = qa('[data-ans^="w_"]'); if (ws.length) out.push(['Writing in the book', ws.filter(t => full(ans[t.dataset.ans])).length, ws.length]);
+    const QZn = (LESSON.quiz || []).length; if (QZn) out.push([LESSON.quizTitle || 'Quiz', Object.values(qState).filter(s => s && s.right).length, QZn]);
+    const last = q('.step[data-step="' + (LESSON.parts.length + 1) + '"]');
+    if (last) {
+      const ta = qa('textarea', last); if (ta.length) out.push(['Written answers', ta.filter(t => full(t.value)).length, ta.length]);
+      if (q('#virtues', last)) out.push(['Which Virtue?', store.get('virtue') == null ? 0 : 1, 1]);
+    }
+    return out;
+  }
+  function todo() {
+    if (!todoEl) return;
+    const g = gaps(), left = g.filter(x => x[1] < x[2]);
+    todoEl.innerHTML = g.map(([l, a, b]) => `<li class="${a >= b ? 'ok' : 'no'}"><i aria-hidden="true">${a >= b ? '✓' : '○'}</i><span>${esc(l)}</span><b>${a} of ${b}</b></li>`).join('');
+    todoEl.dataset.left = left.length;
+  }
+  const coreNb = updateNb; updateNb = function () { coreNb(); todo(); };
+  document.addEventListener('input', () => setTimeout(todo, 0)); document.addEventListener('click', () => setTimeout(todo, 0));
+
+  // a marked passage prints in quotation marks; where it begins or ends with its own quotation mark, no second one is added
+  const quoted = t => { t = String(t == null ? '' : t); return (/^\s*[“"«]/.test(t) ? '' : '“') + t + (/[”"»]\s*$/.test(t) ? '' : '”'); };
+  function rows() {       // the notebook as plain rows, used by the PDF and by the fallback page
+    const d = nbData(), out = [], none = 'No answer yet.';
+    out.push(['h0', LESSON.title]); out.push(['meta', LESSON.courseText + ' · Optima Academy Online · ' + new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' })]);
+    out.push(['name', 'Name: ' + (getName().trim() || '____________________')]);
+    out.push(['lab', LESSON.guess.nbLabel]); out.push(['p', d.guess || 'No guess made.']);
+    d.slots.forEach(s => {
+      out.push(['h', s.title]); out.push(['lab', 'Read for']); out.push(['q', s.q]);
+      if (q('#flow .ansbox')) { out.push(['lab', 'My answer']); out.push([s.a ? 'p' : 'gap', s.a || none]); }
+      if (s.marks.length) { out.push(['lab', 'My marks']); s.marks.forEach(h => { out.push(['tag', LBL[h.l] || 'Mark']); out.push(['quote', quoted(h.text)]); if (h.note) out.push(['note', 'Note: ' + h.note]); }); }
+    });
+    d.extra.forEach(([h, rs]) => { out.push(['h', h]); rs.forEach(([a, b]) => { out.push(['b', a]); if (b) out.push([/^No (answer yet|virtue picked)/.test(b) ? 'gap' : 'p', b]); }); });
+    if (d.words.length) { out.push(['h', 'My Words']); d.words.forEach(([w, t]) => { out.push(['b', w]); out.push(['small', t]); }); }
+    if (d.quiz.length) { out.push(['h', LESSON.quizTitle]); d.quiz.forEach(([qq, a, st], i) => { out.push(['b', (i + 1) + '. ' + qq]); if (a) out.push(['p', a]); out.push(['small', st]); }); }
+    if (d.keep) { out.push(['lab', 'Keep This in Mind']); out.push(['q', d.keep]); }
+    return out;
+  }
+  notebook = async function () {
+    const note = q('#nbNote'); note.textContent = 'Making your notebook…';
+    try { await loadPdfLib(); } catch (e) { return htmlNotebook(); }
+    const pdf = new window.jspdf.jsPDF({ unit: 'pt', format: 'letter' }), L = 64, W = 612 - 128, BOT = 736;
+    const TERRA = [124, 49, 21], INK = [31, 26, 21], GREY = [91, 81, 72], GOLD = [143, 101, 22];
+    const clean = t => String(t).replace(/[^\x20-\x7E\xA0-\xFF‘’“”–—…•]/g, '').replace(/\s+/g, ' ').trim();
+    /* Two passes. First every row becomes drawing steps (one per printed line); a step marked keep may not start a page:
+       it stays with the step before it. Then the steps are placed, and last they are drawn.
+       Kept together: a heading with what follows it; a label with the first line under it; a bold item with its lines
+       (a quiz question with its answer and its result line, a word with its meaning, a question with a short answer);
+       a mark's tag with its quote. A last page that would hold fewer than three lines takes the block before it as well. */
+    const TOP = 70, steps = [];
+    const write = (t, { size = 11, font = 'times', style = 'normal', color = INK, indent = 0, gap = 4, lh = 1.4 } = {}, keep) => {
+      pdf.setFont(font, style); pdf.setFontSize(size);
+      const lines = pdf.splitTextToSize(clean(t), W - indent);
+      lines.forEach((ln, i) => steps.push({ k: 'text', ln, x: L + indent, size, font, style, color, adv: size * lh, gap: i === lines.length - 1 ? gap : 0, keep: i === 0 && !!keep }));
+    };
+    const rule = (c = [227, 214, 192], keep) => steps.push({ k: 'rule', c, keep: !!keep });
+    write('MY NOTEBOOK', { size: 9, font: 'helvetica', style: 'bold', color: TERRA, gap: 14 });
+    let prev = '', item = -1, itemLines = 1;                     // item: index of the first step of the bold item being written
+    const endItem = () => {
+      if (item < 0) return; const a = item, b = steps.length - 1; item = -1; if (b <= a) return;
+      const tall = steps.slice(a, b + 1).reduce((s, o) => s + o.adv + o.gap, 0);
+      if (tall <= 240) for (let i = a + 1; i <= b; i++) steps[i].keep = true;          // short item: whole
+      else { for (let i = a + 1; i <= Math.min(b, a + itemLines); i++) steps[i].keep = true; steps[b].keep = true; }   // long answer: the question keeps its first line, and the last line is not left alone
+    };
+    rows().forEach(([k, t]) => {
+      const kp = prev === 'lab' || prev === 'tag' || prev === 'h';        // the row before must not be left at the foot of a page
+      if (k !== 'p' && k !== 'gap' && k !== 'small') endItem();
+      if (k === 'h0') write(t, { size: 24, gap: 2, lh: 1.25 });
+      else if (k === 'meta') write(t, { size: 9, font: 'helvetica', color: GREY, gap: 8 });
+      else if (k === 'name') { write(t, { size: 13, style: 'bold', gap: 8 }); rule([163, 67, 30], true); }
+      else if (k === 'h') { steps.push({ k: 'head', keep: false }); write(t, { size: 15, color: TERRA, gap: 4 }, true); }
+      else if (k === 'lab') write(t.toUpperCase(), { size: 8.5, font: 'helvetica', style: 'bold', color: GOLD, gap: 1 }, kp);
+      else if (k === 'q') write(t, { size: 11.5, style: 'italic', gap: 6 }, kp);
+      else if (k === 'gap') write(t, { size: 11.5, color: GREY, gap: 8 }, kp);
+      else if (k === 'tag') write(t.toUpperCase(), { size: 7.5, font: 'helvetica', style: 'bold', color: TERRA, indent: 12, gap: 1 }, kp);
+      else if (k === 'quote') write(t, { size: 11, style: 'italic', indent: 12, gap: 3 }, kp);
+      else if (k === 'note') write(t, { size: 10, font: 'helvetica', color: [90, 67, 32], indent: 12, gap: 6 }, prev === 'quote');
+      else if (k === 'b') { item = steps.length; write(t, { size: 11, style: 'bold', gap: 1 }, kp); itemLines = steps.length - item; }
+      else if (k === 'small') write(t, { size: 9.5, font: 'helvetica', color: GREY, indent: 14, gap: 6 }, kp);
+      else write(t, { size: 11.5, indent: k === 'p' ? 0 : 14, gap: 8 }, kp);
+      prev = k;
+    });
+    endItem();
+    const put = (o, y) => {                        // where a step lands from y: {brk: it needs a new page, at: its own y, rule: y of a rule drawn first, y: where the next step starts}
+      if (o.k === 'rule') return { brk: y + 12 > BOT, at: y, y: y + 16 };
+      if (o.k === 'head') { if (y + 60 > BOT) return { brk: true }; const r = y > 190 ? y : null; return { brk: false, rule: r, y: (r === null ? y : y + 16) + 4 }; }
+      return { brk: y + o.adv > BOT, at: y, y: y + o.adv + o.gap };
+    };
+    const layout = force => {
+      const at = []; let page = 1, y = TOP;
+      for (let i = 0; i < steps.length; i++) {
+        if (i === force && y > TOP) { page++; y = TOP; }
+        else if (!steps[i].keep && y > TOP) {       // a run that must stay together starts here: if it does not fit below, it starts the next page
+          let j = i, yy = y, ok = true; while (j + 1 < steps.length && steps[j + 1].keep) j++;
+          for (let k = i; k <= j && ok && j > i; k++) { const r = put(steps[k], yy); ok = !r.brk; yy = r.y; }
+          if (!ok) { page++; y = TOP; }
+        }
+        let r = put(steps[i], y); if (r.brk) { page++; y = TOP; r = put(steps[i], y); }
+        at.push({ page, at: r.at, rule: r.rule == null ? null : r.rule }); y = r.y;
+      }
+      const last = at.filter((a, i) => a.page === page && steps[i].k === 'text').length;
+      return { at, pages: page, last, torn: at.filter((a, i) => i && steps[i].keep && a.page !== at[i - 1].page).length };
+    };
+    let lay = layout(-1);
+    if (lay.pages > 1 && lay.last < 3) {            // a stray line or two on the last page: break one block earlier
+      const first = lay.at.findIndex(a => a.page === lay.pages);
+      for (let i = first - 1, tries = 0; i > 0 && lay.at[i].page === lay.pages - 1 && tries < 4; i--) {
+        if (steps[i].keep) continue; tries++;
+        const alt = layout(i); if (alt.pages === lay.pages && alt.last >= 3) { lay = alt; break; }
+      }
+    }
+    const line = (y, c) => { pdf.setDrawColor(...c); pdf.setLineWidth(.8); pdf.line(L, y, L + W, y); };
+    steps.forEach((o, i) => {
+      const a = lay.at[i]; while (pdf.getNumberOfPages() < a.page) pdf.addPage(); pdf.setPage(a.page);
+      if (a.rule !== null) line(a.rule, [227, 214, 192]);
+      if (o.k === 'rule') line(a.at, o.c);
+      else if (o.k === 'text') { pdf.setFont(o.font, o.style); pdf.setFontSize(o.size); pdf.setTextColor(...o.color); pdf.text(o.ln, o.x, a.at); }
+    });
+    window.PT.lastPdf = { pages: lay.pages, lastLines: lay.last, torn: lay.torn };
+    const n = pdf.getNumberOfPages();
+    for (let i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFont('helvetica', 'normal'); pdf.setFontSize(8); pdf.setTextColor(...GREY); pdf.text(clean(`My Notebook · ${LESSON.title} · ${getName().trim()} · page ${i} of ${n}`), L, 762); }
+    window.PT.lastRows = rows();
+    pdf.save(FILE + '.pdf'); note.textContent = 'Saved: ' + FILE + '.pdf';
+  };
+  function htmlNotebook() {
+    const tag = { h0: 'h1', h: 'h2', lab: 'h4', q: 'p', quote: 'blockquote' };
+    const html = '<!doctype html><meta charset="utf-8"><title>My Notebook</title><div style="font:16px/1.6 Georgia,serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1F1A15">' +
+      rows().map(([k, t]) => { const g = tag[k] || 'p'; return `<${g}${k === 'gap' ? ' style="color:#5B5148"' : ''}>${k === 'b' || k === 'name' ? '<b>' + esc(t) + '</b>' : esc(t)}</${g}>`; }).join('') + '</div>';
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([html], { type: 'text/html' })); a.download = FILE + '.html'; a.click();
+    q('#nbNote').textContent = 'Saved: ' + FILE + '.html';
+  }
+  const nbBtn = q('#nbBtn'); if (nbBtn) nbBtn.onclick = () => notebook();
+  qa('[data-nb]').forEach(b => { b.onclick = () => notebook(); });
+  if (!store.get('step')) { scrollTo(0, 0); addEventListener('load', () => scrollTo(0, 0)); }   // a first visit starts at the header and the read-aloud bar
+  window.PT = { blocks, gaps, rows, quote: quoted, file: FILE, lastRows: null, lastPdf: null };
+  updateNb();
+})();
+</script>
+<!-- /pt -->
+<!-- psr: source-reader tools + library shelf (kit/psreader) -->
+<style id="psr-css">
+/* psr: source-reader tools + library shelf (loads after the core styles; changes no core rule's meaning outside the reader) */
+/* stickers: a dotted underline on the exact quote, a badge in the page margin */
+.flow [class*="hs-"]{border-bottom:2.5px dotted #B07A12;padding-bottom:1px}
+.flow .hs-q{border-bottom-color:#14254F}.flow .hs-bang{border-bottom-color:#A3431E}.flow .hs-eye{border-bottom-color:#24515F}
+.flow .hs-link{border-bottom-color:#5B3A6B}.flow .hs-words{border-bottom-color:#4F5E2A}
+.psr-stk{position:absolute;pointer-events:auto;border:0;background:transparent;padding:0;width:28px;height:28px;line-height:0;border-radius:50%;filter:drop-shadow(0 2px 2px rgba(40,25,10,.3));transform:rotate(-8deg)}
+.psr-stk.L{left:calc(var(--M) - 36px)}.psr-stk.R{right:calc(var(--M) - 36px);transform:rotate(7deg)}
+.psr-stk.pop{animation:psrpop .32s ease-out}
+@keyframes psrpop{0%{transform:scale(.3) rotate(-30deg)}70%{transform:scale(1.2) rotate(4deg)}100%{transform:scale(1) rotate(-8deg)}}
+.book:not(.two) .psr-stk{width:20px;height:20px;left:1px}
+.psr-stk:focus-visible,.slip:focus-visible,.flow .prose:focus-visible,.psr-tray button:focus-visible,.psr-stkrow button:focus-visible,.psr-pk button:focus-visible{outline:3px solid #2E6FD0;outline-offset:2px}
+.flow .prose:focus{outline:none}
+.flow .prose:focus-visible{border-radius:4px}
+/* note slips: legible in the margin column; on one-page screens a pencil dot that opens the note */
+.book.two .slip{font:13px/1.35 system-ui,"Segoe UI",sans-serif;max-height:110px;border-radius:0 6px 6px 0;padding:5px 6px;box-shadow:0 2px 5px rgba(60,40,10,.14)}
+.book:not(.two) .slip{width:20px;height:20px;left:1px}
+.book:not(.two) .slip::after{content:"\270E";position:absolute;inset:0;color:#3A2508;font:13px/20px system-ui,sans-serif;text-align:center}
+/* the mark bar: stickers and the quote picker under the core buttons */
+.hlbar{flex-wrap:wrap;max-width:min(430px,calc(100vw - 16px))}
+.psr-stkrow,.psr-pickrow{flex:1 1 100%;display:flex;align-items:center;gap:2px;border-top:1px solid rgba(255,255,255,.18);margin-top:4px;padding-top:4px}
+.hlbar .psr-stkrow button{padding:5px 6px;line-height:0}
+.hlbar .psr-stkrow button[aria-pressed="true"]{background:rgba(255,255,255,.22)}
+.psr-pk{display:inline-flex;align-items:center;gap:2px;flex-wrap:wrap}
+.psr-pk i{font:700 11px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;font-style:normal;opacity:.85;margin:0 2px 0 8px}
+.psr-pk i:first-child{margin-left:4px}
+.hlbar .psr-pk i,.psr-arm .psr-pk i{color:#fff}
+.hlbar .psr-pk button,.psr-arm .psr-pk button{min-width:30px;height:30px;padding:0;justify-content:center;font:700 18px/1 system-ui,sans-serif;border-radius:8px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff}
+/* stickers from the tool bar */
+.psr-rt svg{flex:none}
+.psr-tray{position:fixed;z-index:74;display:none;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:0 12px 34px rgba(0,0,0,.3);width:min(330px,calc(100vw - 16px))}
+.psr-tray.open{display:grid}
+.psr-tray button{display:grid;justify-items:center;gap:5px;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:9px 4px 8px;font:600 13.5px/1.2 system-ui,"Segoe UI",sans-serif;color:var(--ink)}
+.psr-tray button:hover{border-color:var(--terra)}
+.psr-arm{position:fixed;z-index:73;left:50%;bottom:14px;transform:translateX(-50%);display:none;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;background:var(--ink);color:#fff;border-radius:14px;padding:8px 12px;box-shadow:0 10px 30px rgba(0,0,0,.4);max-width:calc(100vw - 16px);font:600 14px/1.2 system-ui,"Segoe UI",sans-serif}
+.psr-arm.open{display:flex}
+.psr-arm .pa-i{line-height:0}.psr-arm .pa-t{font-size:15px}.psr-arm .pa-n{opacity:.85;min-width:74px}
+.psr-arm .psr-pk{display:none}.psr-arm.has .psr-pk{display:inline-flex}
+.psr-arm .btn.ghost{color:#fff;border-color:rgba(255,255,255,.45);background:transparent}
+.psr-arm .btn[disabled]{opacity:.45}
+.reader.psr-arming .flow .w{cursor:crosshair}
+.tag[class*=" s-"]{background:#E8EDF7;color:#14254F}
+/* Focus: only the pages */
+.reader.psr-focus{background:#1B130B;backdrop-filter:none}
+.reader.psr-focus .rtitle{visibility:hidden}
+.reader.psr-focus .rt:not(#psrFocus):not(#rRuler):not(.close){display:none}
+body.reading-open.psr-focus-on .asktab,body.reading-open.psr-focus-on .voicetab{display:none!important}
+/* Night */
+.reader.psr-night .paper{background:#211C16!important;box-shadow:0 18px 50px rgba(0,0,0,.6)}
+.reader.psr-night .flow{color:#EADFCB}
+.reader.psr-night .flow .ch h3,.reader.psr-night .partpg h2,.reader.psr-night .endpg h2,.reader.psr-night .titlepg h2{color:#F2D38A}
+.reader.psr-night .hd,.reader.psr-night .fo,.reader.psr-night .flow .doccite,.reader.psr-night .titlepg .tp-k{color:#C9BCA3}
+.reader.psr-night .flow .readfor{background:#2E2820;color:#EADFCB}
+.reader.psr-night .flow .readfor b{color:#F2D38A!important}
+.reader.psr-night .w.hk,.reader.psr-night .s.hk{background:#6A5413}
+.reader.psr-night .w.he,.reader.psr-night .s.he{background:#743A22}
+.reader.psr-night .w.pre,.reader.psr-night .s.pre{background:rgba(242,211,138,.22)}
+.reader.psr-night .flow [class*="hs-"]{border-bottom-color:#F2D38A}
+.reader.psr-night .flow .term{border-bottom-color:#F0A27E}
+.reader.psr-night .flow .ansbox{background:#2E2820;border-color:#4A4033}
+.reader.psr-night .flow .ansbox span,.reader.psr-night .flow .ansbox em{color:#EADFCB}
+.reader.psr-night .flow .ansbox textarea{background:#2E2820!important;color:#EADFCB}
+body.reading-open .rset{right:112px}
+.reader.psr-night .ruler i{background:rgba(0,0,0,.45)}
+.reader.psr-night .ruler b{border-color:rgba(242,211,138,.5)}
+/* the library shelf */
+.psr-shelf{width:min(1040px,calc(100vw - 180px));margin:22px 0 8px calc(50% - min(590px,50vw - 20px));box-sizing:border-box;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 12px}
+.psr-sh-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.psr-sh-head .label{margin:0}
+.psr-sh-n{font:600 15px/1 system-ui,"Segoe UI",sans-serif;color:var(--ink2)}
+.psr-sh-row{list-style:none;margin:6px 0 0;padding:0 10px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 5px;
+  background:repeating-linear-gradient(to bottom,transparent 0 322px,#B98A4E 322px 325px,#8A5F2C 325px 332px,transparent 332px 336px)}
+.psr-sp{position:relative;box-sizing:border-box;height:276px;margin:46px 0 14px;min-width:56px;padding:32px 6px 28px;border-radius:5px 5px 2px 2px;display:flex;justify-content:center;
+  background:#14254F;color:#FBF3DF;box-shadow:inset -5px 0 8px rgba(0,0,0,.22),inset 3px 0 0 rgba(255,255,255,.14)}
+.psr-sp.c1{background:#7C3115}.psr-sp.c2{background:#E6D5AC;color:#14254F}
+.psr-sp::before{content:"";position:absolute;left:0;right:0;top:22px;height:3px;background:#C7922C}
+.psr-sp::after{content:"";position:absolute;left:0;right:0;bottom:22px;height:3px;background:#C7922C}
+.psr-sp-in{writing-mode:vertical-rl;display:block;max-height:100%;overflow:hidden;white-space:nowrap}
+.psr-sp-t{display:block;font:400 17px/1.25 var(--head,Georgia,serif);letter-spacing:.02em}
+.psr-sp-a{display:block;font:600 17px/1.25 system-ui,"Segoe UI",sans-serif;opacity:.92}
+.psr-sp.read::before{content:"\2713";top:3px;left:50%;right:auto;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#C7922C;color:#231505;font:700 12px/18px system-ui,sans-serif;text-align:center}
+.psr-sp.open::before{content:"";top:-6px;left:50%;right:auto;width:12px;height:26px;margin-left:-6px;background:#C7922C;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.psr-sp.new{background:#EFE7D6;color:#5B5148;box-shadow:inset 0 0 0 2px #CDBF9F}
+.psr-sp.new::before,.psr-sp.new::after{background:#CDBF9F}
+.psr-sp-m{position:absolute;left:50%;bottom:1px;transform:translateX(-50%);min-width:19px;height:19px;border-radius:10px;background:#FBF3DF;color:#14254F;border:1.5px solid #14254F;font:700 12px/16px system-ui,sans-serif;font-style:normal;text-align:center;padding:0 3px;box-sizing:border-box}
+.psr-sp.now{transform:translateY(-8px);box-shadow:0 0 0 3px #C7922C,0 10px 18px rgba(60,35,5,.3),inset -5px 0 8px rgba(0,0,0,.22)}
+.psr-arrow{position:absolute;left:50%;bottom:calc(100% + 5px);transform:translateX(-50%);display:grid;justify-items:center;gap:1px;white-space:nowrap;color:var(--terra-d)}
+.psr-arrow b{font:700 12px/1 system-ui,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;background:var(--card);padding:2px 4px;border-radius:4px}
+.psr-arrow i{font-style:normal;font-size:19px;line-height:.9;color:var(--terra)}
+.psr-sh-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:2px;font:600 13.5px/1 system-ui,"Segoe UI",sans-serif;color:var(--ink2)}
+.psr-sh-key span{display:inline-flex;align-items:center;gap:6px}
+.psr-sh-key .k{display:inline-block;width:18px;height:18px;border-radius:50%;background:#C7922C;color:#231505;font:700 12px/18px system-ui,sans-serif;font-style:normal;text-align:center}
+.psr-sh-key .k.open{border-radius:0;width:11px;height:20px;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.psr-sh-key .k.m{background:#FBF3DF;color:#14254F;border:1.5px solid #14254F;line-height:15px;box-sizing:border-box}
+@media (max-width:980px){.psr-shelf{width:auto;margin-left:0;margin-right:0}}
+@media (max-width:560px){
+  .psr-shelf{padding:14px 10px 10px}.psr-sh-row{padding:0 4px;gap:0 4px}
+  .psr-arm{bottom:8px;gap:6px;padding:7px 8px}.psr-arm .pa-n{min-width:0}
+  .psr-pk i{margin-left:5px}
+}
+@media print{.psr-tray,.psr-arm{display:none!important}}
+/* the sticker panel stays in the strip under the page text: one row on a two-page book, two short rows on a one-page screen */
+.psr-arm{width:max-content;box-sizing:border-box}
+@media (min-width:860px){.psr-arm{bottom:6px;flex-wrap:nowrap;padding:7px 12px}.psr-arm .psr-pk{flex-wrap:nowrap}}
+/* one-page screens: the sticker panel is two short rows in the strip under the page, so it never covers a word the student needs to tap */
+.pop .psr-markw{color:#fff}
+@media (max-width:859px){
+  .psr-arm{bottom:6px;gap:4px 6px;padding:6px 8px;border-radius:12px;width:max-content;max-width:calc(100vw - 12px);box-sizing:border-box;font-size:13px}
+  .psr-arm .pa-i svg{width:24px;height:24px}.psr-arm .pa-t{font-size:13.5px}.psr-arm .pa-n{min-width:0}
+  .psr-arm .btn.small{padding:7px 12px;font-size:13.5px;min-height:0;line-height:1.1}
+  .psr-arm.has .psr-pk{order:5;flex:1 1 100%;flex-wrap:nowrap;justify-content:center;gap:2px}
+  .psr-arm .psr-pk i{margin:0 1px 0 6px;font-size:10.5px;letter-spacing:.03em}.psr-arm .psr-pk i:first-child{margin-left:0}
+  .psr-arm .psr-pk button{min-width:28px;height:28px;font-size:17px}
+}
+</style>
+<script id="psr-cfg">window.PSR_CFG = {"shelf": [{"t": "Works and Days", "a": "Hesiod", "k": "mjwh19-l3-v1"}, {"t": "Life of Lycurgus", "a": "Plutarch", "k": "mjwh19-l4-v1"}, {"t": "Athenian Constitution", "a": "Aristotle", "k": "mjwh20-l3-v1"}, {"t": "Histories 5.78", "a": "Herodotus", "k": "mjwh20-l4-v1"}], "me": 3};</script>
+<script id="psr-js">
+/* psr: source-reader tools + library shelf. Runs after the page's own script and extends the kit reader (never replaces it).
+   Adds: stickers on an exact quote (pick a sticker, tap the first and last word, or select; Start/End nudge by a word),
+   Focus, Night, a reading line that also follows the keyboard and switches off when the book closes, sticker + note slips
+   in the page margin, stickers in My marks and in My Notebook, and the library shelf on the opening step.
+   Marks stay in the reader's own list (hls): a sticker is { l: 's-<key>', parts, text, ch, note }.
+   Ported from the MS ELA reader (msreader: stickers, Focus) and the 9th ELA reader (kit9: exact word/line pick, line off on close). */
+(function () {
+  if (window.PSR || typeof R === 'undefined' || typeof hls === 'undefined') return;
+  const CFG = window.PSR_CFG || { shelf: [], me: -1 };
+  const STK = [
+    ['star', 'Important', '#B07A12', '<path d="M12 4.4l2.3 4.7 5.1.7-3.7 3.6.9 5.1-4.6-2.4-4.6 2.4.9-5.1L4.6 9.8l5.1-.7z" fill="#fff"/>'],
+    ['q', 'Question', '#14254F', '<text x="12" y="17.4" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="15.5" fill="#fff">?</text>'],
+    ['bang', 'Surprising', '#A3431E', '<text x="12" y="17.4" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="15.5" fill="#fff">!</text>'],
+    ['eye', 'Point of view', '#24515F', '<path d="M3.6 12c2.2-3.5 5-5.2 8.4-5.2s6.2 1.7 8.4 5.2c-2.2 3.5-5 5.2-8.4 5.2S5.8 15.5 3.6 12z" fill="none" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="2.5" fill="#fff"/>'],
+    ['link', 'Connection', '#5B3A6B', '<circle cx="9.2" cy="12" r="3.9" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="14.8" cy="12" r="3.9" fill="none" stroke="#fff" stroke-width="1.9"/>'],
+    ['words', 'Strong words', '#4F5E2A', '<text x="12" y="20.6" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="21" fill="#fff">“”</text>']
+  ];
+  const SMAP = {}; STK.forEach(s => { SMAP[s[0]] = s; LBL['s-' + s[0]] = 'Sticker · ' + s[1]; });
+  const isStk = h => typeof h.l === 'string' && h.l.indexOf('s-') === 0;
+  const stkOf = h => SMAP[h.l.slice(2)] || STK[0];
+  const svg = (k, size) => { const s = SMAP[k] || STK[0]; return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11" fill="${s[2]}" stroke="#fff" stroke-width="1.6"/>${s[3]}</svg>`; };
+  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  const proseOf = c => $(`#flow .prose[data-clip="${c}"]`);
+  const nWords = c => { const p = proseOf(c); return p ? Math.max(...$$('.w', p).map(x => +x.dataset.w)) + 1 : 0; };
+  const sortMarks = () => { hls.sort((a, b) => isStk(a) - isStk(b)); };   // a tapped word finds its highlight before its sticker
+
+  /* ---------- core functions this layer extends (each keeps calling the original) ---------- */
+  const core = { renderHls, drawSlips, hideBar, tapWord, pendFromSelection, closeBook, updateCards, updateNb, nbData, makeHl };
+
+  renderHls = function () {
+    sortMarks();
+    $$('#flow [class*="hs-"]').forEach(e => { e.className = e.className.replace(/\s*\bhs-[\w-]+/g, ''); });
+    core.renderHls();
+  };
+  makeHl = function (l) {          // a highlight replaces highlights it overlaps, never a sticker
+    const old = hls.filter(h => !isStk(h) && overlaps(h, pend.parts));
+    const note = old.map(h => h.note).filter(Boolean).join(' ');
+    hls = hls.filter(h => !old.includes(h));
+    const h = { id: uid(), l, parts: pend.parts, text: pend.text, ch: pend.ch, note };
+    hls.push(h); return h;
+  };
+
+  /* margin: sticker badges and note slips share one stack on each side */
+  drawSlips = function () {
+    const box = $('#slips'); box.innerHTML = ''; if (!R.open) return;
+    const br = book.getBoundingClientRect(), vr = vp.getBoundingClientRect(), mid = vr.left + vr.width / 2;
+    const items = hls.filter(h => h.note || isStk(h)).map(h => {
+      const w = wordEl(h.parts[0][0], h.parts[0][1]); if (!w) return null;
+      const r = w.getBoundingClientRect(); if (r.right <= vr.left + 1 || r.left >= vr.right - 1) return null;
+      return { h, y: r.top - br.top - 2, right: R.two && r.left > mid };
+    }).filter(Boolean).sort((a, b) => a.y - b.y);
+    const last = { L: -1e9, R: -1e9 };
+    const put = (e, it, side) => { box.appendChild(e); const y = Math.max(it.y, last[side] + 5); e.style.top = y + 'px'; last[side] = y + e.offsetHeight; };
+    items.forEach(it => {
+      const side = it.right ? 'R' : 'L';
+      if (isStk(it.h)) {
+        const s = stkOf(it.h), b = el('button', 'psr-stk ' + side + (it.h.id === fresh ? ' pop' : ''), svg(s[0], R.two ? 28 : 20));
+        b.type = 'button'; b.dataset.m = it.h.id; b.title = s[1]; b.setAttribute('aria-label', 'Sticker: ' + s[1] + '. “' + it.h.text.slice(0, 80) + '”');
+        b.onclick = () => editMark(it.h, b.getBoundingClientRect());
+        put(b, it, side);
+      }
+      if (it.h.note) {
+        const n = el('button', 'slip ' + side); n.type = 'button'; n.textContent = it.h.note; n.title = it.h.note; n.setAttribute('aria-label', 'My note: ' + it.h.note);
+        n.onclick = () => openNote(it.h); put(n, it, side);
+      }
+    });
+    fresh = null;
+  };
+  let fresh = null;
+
+  /* ---------- the quote being picked: paint, measure, nudge ---------- */
+  function paint(parts) {
+    clearPre();
+    (parts || []).forEach(([c, a, b]) => { const p = proseOf(c); if (!p) return;
+      $$('.w', p).forEach(x => { const i = +x.dataset.w; if (i >= a && i <= b) x.classList.add('pre'); });
+      $$('.s', p).forEach(x => { const i = +x.dataset.s; if (i >= a && i < b) x.classList.add('pre'); }); });
+  }
+  function rectOf(parts) {
+    const a = wordEl(parts[0][0], parts[0][1]), last = parts[parts.length - 1], b = wordEl(last[0], last[2]);
+    const r1 = a.getBoundingClientRect(), r2 = (b || a).getBoundingClientRect();
+    if (r1.top === r2.top) return { top: r1.top, bottom: r1.bottom, left: r1.left, width: r2.right - r1.left };
+    return { top: r1.top, bottom: Math.max(r1.bottom, r2.bottom), left: r1.left, width: r1.width };
+  }
+  function sentence(c, k) {
+    const p = proseOf(c), n = nWords(c), txt = i => $$(`.w[data-w="${i}"]`, p).map(x => x.textContent).join('');
+    let a = k, b = k;
+    while (a > 0 && !ENDS.test(txt(a - 1))) a--;
+    while (b < n - 1 && !ENDS.test(txt(b))) b++;
+    return [c, a, b];
+  }
+  function moved(parts, which, d) {      // which: 'a' start, 'b' end, 's' whole sentence
+    parts = parts.map(p => p.slice());
+    if (which === 'a') { const p = parts[0]; p[1] = Math.max(0, Math.min(p[2], p[1] + d)); }
+    else if (which === 'b') { const p = parts[parts.length - 1]; p[2] = Math.max(p[1], Math.min(nWords(p[0]) - 1, p[2] + d)); }
+    else {
+      const order = bookClips(), p = d > 0 ? parts[parts.length - 1] : parts[0];
+      let c = p[0], k = d > 0 ? p[2] + 1 : p[1] - 1;
+      if (k < 0 || k >= nWords(c)) { const i = order.indexOf(c) + d; if (i < 0 || i >= order.length) return parts; c = order[i]; k = d > 0 ? 0 : nWords(c) - 1; }
+      parts = [sentence(c, k)];
+    }
+    return parts;
+  }
+  function inView(parts) { const w = wordEl(parts[0][0], parts[0][1]); if (w) ensureVisible(w); }
+  const PICK = '<span class="psr-pk" role="group" aria-label="Quote"><i>Sentence</i><button type="button" data-pk="s-" aria-label="Previous sentence">‹</button><button type="button" data-pk="s+" aria-label="Next sentence">›</button>' +
+    '<i>Start</i><button type="button" data-pk="a-" aria-label="Start one word earlier">‹</button><button type="button" data-pk="a+" aria-label="Start one word later">›</button>' +
+    '<i>End</i><button type="button" data-pk="b-" aria-label="End one word earlier">‹</button><button type="button" data-pk="b+" aria-label="End one word later">›</button></span>';
+
+  /* ---------- the mark bar: a sticker row and the quote picker ---------- */
+  const bar = $('#hlbar');
+  const row = el('div', 'psr-stkrow', STK.map(s => `<button type="button" data-st="${s[0]}" title="${s[1]}" aria-label="Sticker: ${s[1]}">${svg(s[0], 26)}</button>`).join(''));
+  row.setAttribute('role', 'group'); row.setAttribute('aria-label', 'Stickers');
+  const pick = el('div', 'psr-pickrow', PICK);
+  bar.appendChild(row); bar.appendChild(pick);
+  function reBar() { if (!pend) return; const p = pend; inView(p.parts); pend = p; paint(p.parts); showBar(rectOf(p.parts), !!p.hl); markRow(); }   // turning to the quote's page closes the bar and drops the quote: keep it
+  function markRow() { $$('[data-st]', row).forEach(b => b.setAttribute('aria-pressed', !!(pend && pend.hl && isStk(pend.hl) && pend.hl.l === 's-' + b.dataset.st))); }
+  function editMark(h, rect) { pend = { hl: h, parts: h.parts, text: h.text, ch: h.ch }; paint(h.parts); showBar(rect || rectOf(h.parts), true); markRow(); }
+  bar.addEventListener('click', e => {      // Key idea / Evidence on a stickered quote adds a highlight; the sticker stays
+    const b = e.target.closest('[data-hl]');
+    if (b && pend && pend.hl && isStk(pend.hl) && (b.dataset.hl === 'k' || b.dataset.hl === 'e')) pend = { parts: pend.parts, text: pend.text, ch: pend.ch };
+  }, true);
+  bar.addEventListener('click', e => {
+    const pk = e.target.closest('[data-pk]'), st = e.target.closest('[data-st]');
+    if (pk && pend) {
+      const parts = moved(pend.parts, pk.dataset.pk[0], pk.dataset.pk[1] === '+' ? 1 : -1), text = textOf(parts), ch = proseOf(parts[0][0]).closest('.ch').dataset.ch;
+      if (pend.hl) { Object.assign(pend.hl, { parts, text, ch }); const h = pend.hl; store.set('hls', hls); renderHls(); updateCards(); drawMarks(); pend = { hl: h, parts, text, ch }; }
+      else pend = { parts, text, ch };
+      reBar(); pk.focus(); return;
+    }
+    if (st && pend) {
+      const p = pend, l = 's-' + st.dataset.st;
+      if (p.hl && isStk(p.hl)) p.hl.l = l;
+      else { fresh = uid(); hls.push({ id: fresh, l, parts: p.parts, text: p.text, ch: p.ch, note: '' }); }
+      getSelection().removeAllRanges(); saveHls(); hideBar(); backFocus();
+    }
+  });
+  /* The reader places the bar from the first and last word of the quote. When a sentence runs over a page turn those two words sit on
+     different pages (or one is off screen), and the bar could land under the top bar or below the window. Here the bar is put beside the
+     point the student touched (or the visible end of the quote) and kept wholly inside the window. */
+  let lastPt = null;
+  vp.addEventListener('pointerup', e => { lastPt = { x: e.clientX, y: e.clientY, t: Date.now() }; }, true);
+  const coreShowBar = showBar;
+  showBar = function (rect, edit) {
+    coreShowBar(rect, edit);
+    const bw = bar.offsetWidth, bh = bar.offsetHeight, vr = vp.getBoundingClientRect();
+    let y = null, x = null;
+    if (lastPt && Date.now() - lastPt.t < 1500) { y = lastPt.y; x = lastPt.x; }
+    else if (rect) { const top = Math.max(rect.top, vr.top), bot = Math.min(rect.bottom != null ? rect.bottom : rect.top + 24, vr.bottom); y = (top + Math.max(top, bot)) / 2; x = rect.left + (rect.width || 0) / 2; }
+    if (y == null) return;
+    let top = y - bh - 22; if (top < 62) top = y + 26;
+    top = Math.max(62, Math.min(innerHeight - bh - 8, top));
+    bar.style.top = top + 'px';
+    if (x != null) bar.style.left = Math.max(8, Math.min(innerWidth - bw - 8, x - bw / 2)) + 'px';
+  };
+  let lastPara = null;
+  const backFocus = () => { if (lastPara && document.body.contains(lastPara)) { ptrAt = Date.now(); try { lastPara.focus({ preventScroll: true }); } catch (e) {} } };   // returning focus never turns the page
+
+  /* ---------- stickers from the tool bar: pick one, tap the first word and the last word (or select), Place ---------- */
+  let arm = null;   // { st, parts, anchor }
+  const tools = $('.rtools'), closeBtn = $('#rClose');
+  const mkTool = (id, label, glyph, pressed) => { const b = el('button', 'rt psr-rt', `${glyph}<span>${label}</span>`); b.type = 'button'; b.id = id; b.setAttribute('aria-label', label); if (pressed != null) b.setAttribute('aria-pressed', pressed); tools.insertBefore(b, closeBtn); return b; };
+  const stkBtn = mkTool('psrStkBtn', 'Stickers', svg('star', 18)); stkBtn.setAttribute('aria-expanded', 'false');
+  const focusBtn = mkTool('psrFocus', 'Focus', '&#9635;', 'false');
+  const tray = el('div', 'psr-tray', STK.map(s => `<button type="button" role="menuitem" data-st="${s[0]}">${svg(s[0], 30)}<span>${s[1]}</span></button>`).join(''));
+  tray.setAttribute('role', 'menu'); tray.setAttribute('aria-label', 'Stickers');
+  const armbar = el('div', 'psr-arm', '<span class="pa-i"></span><b class="pa-t"></b><span class="pa-n"></span>' + PICK +
+    '<button class="btn small" type="button" data-pa="place" disabled>Place</button><button class="btn ghost small" type="button" data-pa="cancel">Cancel</button>');
+  armbar.setAttribute('role', 'group'); armbar.setAttribute('aria-label', 'Place a sticker');
+  reader.appendChild(tray); reader.appendChild(armbar);
+  function openTray(on) {
+    tray.classList.toggle('open', on); stkBtn.setAttribute('aria-expanded', on);
+    if (on) {
+      const r = stkBtn.getBoundingClientRect(), top = r.bottom + 6, ask = $('#askTab'), ar = ask && getComputedStyle(ask).display !== 'none' && getComputedStyle(ask).visibility !== 'hidden' ? ask.getBoundingClientRect() : null;
+      let right = innerWidth - 8; if (ar && ar.width && ar.top < top + tray.offsetHeight && ar.bottom > top) right = Math.min(right, ar.left - 8);   // keep clear of the Ask tab
+      tray.style.top = top + 'px'; tray.style.left = Math.max(8, Math.min(right - tray.offsetWidth, r.left)) + 'px'; $('button', tray).focus();
+    }
+  }
+  stkBtn.onclick = () => { if (arm) return endArm(); openTray(!tray.classList.contains('open')); };
+  tray.addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (!b) return; openTray(false); startArm(b.dataset.st); });
+  function startArm(st) { core.hideBar(); getSelection().removeAllRanges(); arm = { st, parts: null, anchor: null }; reader.classList.add('psr-arming'); document.body.classList.add('psr-arming-on'); armbar.classList.add('open'); stkBtn.setAttribute('aria-pressed', 'true'); drawArm(); }
+  function drawArm() {
+    if (!arm) return;
+    const n = arm.parts ? arm.parts.reduce((t, p) => t + p[2] - p[1] + 1, 0) : 0;
+    $('.pa-i', armbar).innerHTML = svg(arm.st, 30); $('.pa-t', armbar).textContent = SMAP[arm.st][1];
+    $('.pa-n', armbar).textContent = n ? n + (n === 1 ? ' word' : ' words') : 'Tap a word';
+    $('[data-pa="place"]', armbar).disabled = !n; armbar.classList.toggle('has', !!n);
+    paint(arm.parts);
+  }
+  function armPick(w, ws) {
+    if (ws) { arm.parts = partsFrom(ws); arm.anchor = null; }
+    else {
+      const c = w.closest('.prose').dataset.clip, k = +w.dataset.w;
+      if (!arm.anchor || arm.anchor[0] !== c) { arm.anchor = [c, k]; arm.parts = [[c, k, k]]; }
+      else arm.parts = [[c, Math.min(k, arm.anchor[1]), Math.max(k, arm.anchor[1])]];
+    }
+    getSelection().removeAllRanges(); drawArm();
+  }
+  function endArm() { if (!arm) return; arm = null; reader.classList.remove('psr-arming'); document.body.classList.remove('psr-arming-on'); armbar.classList.remove('open'); stkBtn.setAttribute('aria-pressed', 'false'); clearPre(); }
+  armbar.addEventListener('pointerdown', e => { if (e.target.closest('button')) e.preventDefault(); });
+  armbar.addEventListener('click', e => {
+    if (!arm) return;
+    const pk = e.target.closest('[data-pk]'), b = e.target.closest('[data-pa]');
+    if (pk && arm.parts) { arm.parts = moved(arm.parts, pk.dataset.pk[0], pk.dataset.pk[1] === '+' ? 1 : -1); arm.anchor = null; inView(arm.parts); drawArm(); return; }
+    if (!b) return;
+    if (b.dataset.pa === 'place' && arm.parts) {
+      fresh = uid();
+      hls.push({ id: fresh, l: 's-' + arm.st, parts: arm.parts, text: textOf(arm.parts), ch: proseOf(arm.parts[0][0]).closest('.ch').dataset.ch, note: '' });
+      endArm(); saveHls(); backFocus(); return;
+    }
+    endArm();
+  });
+  tapWord = function (w) { lastPara = w.closest('.prose'); if (arm) return armPick(w); core.tapWord(w); markRow(); };
+  pendFromSelection = function () {
+    if (arm) { const ws = selWords(); if (ws && ws.length > 1) { armPick(null, ws); return true; } return false; }
+    const ok = core.pendFromSelection(); if (ok) markRow(); return ok;
+  };
+  hideBar = function () { core.hideBar(); if (arm) paint(arm.parts); };
+  /* While a sticker waits for its words, a glossed word is a word like any other: the tap or selection picks it and the gloss stays shut.
+     (The reader's own handlers step aside for glossed words, so this layer takes those taps itself.) With no tool armed a tap opens the gloss as before. */
+  vp.addEventListener('pointerup', e => {
+    if (!arm || !e.target.closest) return;
+    const t = e.target.closest('.term'); if (!t) return;
+    setTimeout(() => {
+      if (!arm) return;
+      const ws = selWords(); if (ws && ws.length > 1) { armPick(null, ws); return; }
+      // A phone sends a tap that lands near a glossed word to the glossed word (the browser aims taps at the nearest tappable thing).
+      // The sticker takes the word that is really under the finger.
+      const under = document.elementFromPoint(e.clientX, e.clientY), uw = under && under.closest && flow.contains(under) ? (under.closest('.w') || (under.closest('.s') && under.closest('.s').previousElementSibling)) : null;
+      const w = (uw && uw.classList && uw.classList.contains('w') ? uw : null) || e.target.closest('.w') || t.querySelector('.w'); if (w) { lastPara = w.closest('.prose'); armPick(w); }
+    }, 10);
+  }, true);
+  document.addEventListener('click', e => { if (arm && e.target.closest && e.target.closest('#flow .term')) { e.stopPropagation(); e.preventDefault(); const pop = $('#pop'); if (pop) pop.style.display = 'none'; } }, true);
+
+  /* Glossed words with no tool armed. The rule: a tap on a glossed word opens its gloss, and the gloss carries "Mark this sentence",
+     which opens the mark bar on the sentence (or on the mark already there). A drag across words always opens the mark bar,
+     also when it starts or ends on a glossed word, and then the gloss stays shut. */
+  const coreShowPop = showPop;
+  showPop = function (t) {
+    coreShowPop(t);
+    const p = $('#pop'), w = t.closest && t.closest('#flow .prose') && (t.querySelector('.w') || t.closest('.w'));
+    if (w && !arm) {
+      const b = el('button', 'savew psr-markw', 'Mark this sentence'); b.type = 'button';
+      b.onclick = () => { p.style.display = 'none'; lastPt = null; ensureVisible(w); tapWord(w); };
+      p.appendChild(b);
+    }
+    placePop(p, t);
+  };
+  /* The core puts the gloss under the word, wherever that is. Keep the whole gloss (and its buttons) on screen:
+     under the word when it fits, above the word when it does not, and never past an edge. */
+  function placePop(p, t) {
+    if (!p || getComputedStyle(p).display === 'none') return;
+    const M = 8, rs = t.getClientRects(), r = rs.length ? rs[rs.length - 1] : t.getBoundingClientRect();
+    const vw = document.documentElement.clientWidth || innerWidth, vh = innerHeight;
+    let q = p.getBoundingClientRect();
+    const dx = Math.max(M, Math.min(q.left, vw - M - q.width)) - q.left;       // sideways first: a narrower slot can make it taller
+    if (dx) { p.style.left = (parseFloat(p.style.left) + dx) + 'px'; q = p.getBoundingClientRect(); }
+    let top = r.bottom + M;
+    if (top + q.height > vh - M) top = r.top - M - q.height >= M ? r.top - M - q.height : Math.max(M, vh - M - q.height);
+    if (Math.abs(top - q.top) > .5) p.style.top = (parseFloat(p.style.top) + top - q.top) + 'px';
+  }
+  let dn = null, dragAt = 0;
+  vp.addEventListener('pointerdown', e => { dn = { x: e.clientX, y: e.clientY }; }, true);
+  vp.addEventListener('pointerup', e => {
+    const d = dn; dn = null; if (arm || !d || R.busy || !e.target.closest || !e.target.closest('.term')) return;
+    if (Math.hypot(e.clientX - d.x, e.clientY - d.y) < 8) return;                       // a tap: the gloss
+    const ws = selWords(); if (!ws || ws.length < 2) return;
+    dragAt = Date.now(); setTimeout(() => { const pop = $('#pop'); if (pop) pop.style.display = 'none'; pendFromSelection(); }, 10);
+  }, true);
+  document.addEventListener('click', e => { if (!arm && Date.now() - dragAt < 600 && e.target.closest && e.target.closest('#flow .term')) { e.stopPropagation(); e.preventDefault(); } }, true);
+
+  /* keyboard: a paragraph takes focus; Enter starts a quote at its first sentence, the picker moves it */
+  function focusable() { $$('#flow .prose').forEach(p => { p.tabIndex = 0; }); }
+  /* Paragraphs take focus so the keyboard can reach them. A tap or click also focuses the paragraph, and the reader turns to wherever a
+     focused element starts: on a paragraph that runs over a page that flipped the book back to the paragraph's first page under the
+     student's finger. Focus that comes from a pointer must not turn the page; focus from the keyboard still does. */
+  let ptrAt = 0;
+  reader.addEventListener('pointerdown', () => { ptrAt = Date.now(); }, true);
+  flow.addEventListener('focusin', e => { if (Date.now() - ptrAt < 700 && e.target.classList && e.target.classList.contains('prose')) e.stopPropagation(); }, true);
+  flow.addEventListener('keydown', e => {
+    if ((e.key !== 'Enter' && e.key !== ' ') || !e.target.classList || !e.target.classList.contains('prose')) return;
+    e.preventDefault(); lastPara = e.target;
+    const c = e.target.dataset.clip;
+    if (arm) { arm.parts = [sentence(c, 0)]; arm.anchor = null; drawArm(); $('[data-pk]', armbar).focus(); return; }
+    const parts = [sentence(c, 0)], h = hls.find(x => !isStk(x) && overlaps(x, parts));
+    if (h) editMark(h); else { pend = { parts, text: textOf(parts), ch: e.target.closest('.ch').dataset.ch }; reBar(); }
+    $('[data-hl]', bar).focus();
+  });
+
+  /* ---------- reading line: follows the pointer and the arrow keys, off whenever the book closes ---------- */
+  const ruler = $('#ruler'), band = () => (R.two ? SIZES[rs.size] : SIZES[rs.size] - 1) * LHS[rs.lh] * 1.15;
+  function rulerAt(y) { const h = ruler.getBoundingClientRect().height, b = band(); y = Math.max(0, Math.min(h - b, y)); ruler.children[0].style.height = y + 'px'; ruler.children[1].style.height = b + 'px'; }
+  function rulerOff() { rs.ruler = false; ruler.classList.remove('on'); $('#rRuler').setAttribute('aria-pressed', 'false'); }
+  book.addEventListener('pointerdown', e => { if (rs.ruler) rulerAt(e.clientY - ruler.getBoundingClientRect().top - band() / 2); });
+  document.addEventListener('keydown', e => {
+    if (!R.open || e.target.matches('input, textarea')) return;
+    if (rs.ruler && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) { e.preventDefault(); rulerAt(ruler.children[0].getBoundingClientRect().height + (e.key === 'ArrowDown' ? 1 : -1) * band() / 1.15); return; }
+    if (e.key === 'Escape') {
+      if (tray.classList.contains('open')) { openTray(false); stkBtn.focus(); e.stopImmediatePropagation(); return; }
+      if (arm) { endArm(); e.stopImmediatePropagation(); return; }
+      if (bar.classList.contains('open')) { core.hideBar(); backFocus(); e.stopImmediatePropagation(); return; }
+      if (reader.classList.contains('psr-focus')) { setFocus(false); e.stopImmediatePropagation(); }
+    }
+    if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && e.target.closest && e.target.closest('#hlbar, .psr-arm, .psr-tray')) e.stopImmediatePropagation();   // arrows inside a tool do not turn the page
+  }, true);
+  closeBook = function () { rulerOff(); endArm(); openTray(false); core.closeBook(); };
+  closeBtn.onclick = closeBook;
+  reader.addEventListener('pointerdown', e => { if (!e.target.closest('.psr-tray, #psrStkBtn')) openTray(false); });
+
+  /* ---------- Focus and Night ---------- */
+  function setFocus(on) {
+    reader.classList.toggle('psr-focus', on); document.body.classList.toggle('psr-focus-on', on);
+    focusBtn.setAttribute('aria-pressed', on); $('span', focusBtn).textContent = on ? 'Exit Focus' : 'Focus'; focusBtn.setAttribute('aria-label', on ? 'Exit Focus' : 'Focus');
+    store.set('focus', on ? 1 : 0);
+  }
+  focusBtn.onclick = () => setFocus(!reader.classList.contains('psr-focus'));
+  const rset = $('#rset');
+  rset.insertAdjacentHTML('beforeend', '<div class="label" style="margin-top:14px">Page</div><div class="seg" id="psrNight"><button type="button" data-v="0">Day</button><button type="button" data-v="1">Night</button></div>');
+  function setNight(on) { reader.classList.toggle('psr-night', on); $$('#psrNight button').forEach(b => b.classList.toggle('on', (+b.dataset.v === 1) === on)); store.set('night', on ? 1 : 0); }
+  $$('#psrNight button').forEach(b => b.onclick = () => setNight(b.dataset.v === '1'));
+
+  /* ---------- My marks, My Notebook, counts ---------- */
+  updateNb = function () {
+    const a = Object.values(ans).filter(v => (v || '').trim()).length, box = $('#nbStats'); if (!box) return;
+    box.innerHTML = [[a, 'answers'], [hls.filter(h => h.l === 'k' || h.l === 'e').length, 'highlights'], [hls.filter(isStk).length, 'stickers'], [hls.filter(h => h.note).length, 'notes'], [Object.keys(savedWords).length, 'words']]
+      .map(([n, l]) => `<div><b>${n}</b>${l}</div>`).join('');
+  };
+  nbData = function () {       // every mark prints: marks in a chapter no Read-for covers get their own section
+    const d = core.nbData(), covered = new Set(Object.values(SLOTS).flatMap(([chs]) => chs));
+    const rest = hls.filter(h => !covered.has(h.ch));
+    if (rest.length) d.extra.push(['My Marks', rest.map(h => [LBL[h.l] + ': ' + (window.PT && PT.quote ? PT.quote(h.text) : '“' + h.text + '”'),h.note ? 'Note: ' + h.note : ''])]);
+    return d;
+  };
+
+  /* ---------- the library shelf ---------- */
+  const SH = CFG.shelf || [], ME = CFG.me;
+  function stateOf(i) {
+    if (i === ME) return { o: store.get('opened') ? 1 : 0, d: CHAP.every(([id]) => chRead.has(id)) ? 1 : 0, m: hls.length, real: true };
+    try {
+      const raw = localStorage.getItem(SH[i].k); if (!raw) return null;
+      const s = JSON.parse(raw), r = s.shelf || {};
+      return { o: (r.o || s.opened) ? 1 : 0, d: r.d ? 1 : 0, m: r.m != null ? r.m : (s.hls || []).length, real: true };
+    } catch (e) { return null; }
+  }
+  let shelfEl = null;
+  function drawShelf() {
+    if (!SH.length) return;
+    if (!shelfEl) {
+      shelfEl = el('section', 'psr-shelf'); shelfEl.setAttribute('aria-label', 'My Library');
+      const host = $('.step[data-step="0"]'), a2 = host && $('.arrive2', host); if (!host) return;
+      a2 ? a2.after(shelfEl) : host.appendChild(shelfEl);
+    }
+    const st = SH.map((s, i) => stateOf(i)), anyReal = st.some((s, i) => s && i !== ME);
+    const rows = SH.map((s, i) => {
+      const x = st[i], me = i === ME;
+      let cls, say;
+      if (me) { cls = 'now' + (x.d ? ' read' : x.o ? ' open' : ''); say = x.d ? 'Read' : x.o ? 'Opened' : 'Assigned reading'; }
+      else if (x) { cls = x.d ? 'read' : x.o ? 'open' : 'new'; say = x.d ? 'Read' : x.o ? 'Opened' : 'Not opened'; }
+      else if (anyReal) { cls = 'new'; say = 'Not opened'; }
+      else { cls = 'read'; say = 'Read'; }                         // nothing readable from earlier pages: go by position
+      const m = x && x.m ? x.m : 0;
+      return `<li class="psr-sp c${i % 3} ${cls}" aria-label="${esc((s.a ? s.a + ', ' : '') + s.t)}. ${me && say !== 'Assigned reading' ? 'Assigned reading. ' : ''}${say}.${m ? ' ' + m + (m === 1 ? ' mark.' : ' marks.') : ''}">` +
+        (me ? '<span class="psr-arrow" aria-hidden="true"><b>Assigned reading</b><i>&#9660;</i></span>' : '') +
+        `<span class="psr-sp-in"><span class="psr-sp-t">${esc(s.t)}</span>${s.a ? `<span class="psr-sp-a">${esc(s.a)}</span>` : ''}</span>` +
+        (m ? `<i class="psr-sp-m" aria-hidden="true">${m}</i>` : '') + '</li>';
+    }).join('');
+    const nRead = SH.filter((s, i) => { const x = st[i]; return x ? x.d : (i !== ME && !anyReal); }).length;
+    shelfEl.innerHTML = `<div class="psr-sh-head"><span class="label">My Library</span><span class="psr-sh-n">${nRead} of ${SH.length} read</span></div><ol class="psr-sh-row">${rows}</ol>` +
+      '<div class="psr-sh-key" aria-hidden="true"><span><i class="k read">&#10003;</i>Read</span><span><i class="k open"></i>Opened</span><span><i class="k m">3</i>Marks</span></div>';
+  }
+  let lastRec = '';
+  function record() {      // what later pages read to draw this book's spine
+    const rec = { o: store.get('opened') ? 1 : 0, d: CHAP.every(([id]) => chRead.has(id)) ? 1 : 0, m: hls.length }, j = JSON.stringify(rec);
+    if (j !== lastRec) { lastRec = j; store.set('shelf', rec); }
+  }
+  updateCards = function () { core.updateCards(); record(); drawShelf(); };
+
+  /* ---------- boot ---------- */
+  // an edition's note mark is never part of a word: quotes, My marks and the notebook leave it out wherever the page put it
+  $$('#flow sup.fnmark').forEach(m => { const host = m.closest('.term') || m.closest('.w'); if (!host) return; if (m === host.firstChild) host.before(m); else host.after(m); });
+  sortMarks(); focusable(); renderHls(); updateCards(); drawMarks();
+  if (store.get('night')) setNight(true); else setNight(false);
+  if (store.get('focus')) setFocus(true);
+  window.PSR = { stickers: STK.map(s => s[0]), arm: () => arm, startArm, setFocus, setNight, drawShelf, state: stateOf };
+})();
+</script>
+<!-- /psr -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"2109010","tagged":"2026-11-19","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson Social Studies Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"mo2","state":"MO","label":"Missouri Learning Standards"},{"id":"mo3","state":"MO","label":"Missouri Learning Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"SS.6.W.1.3","role":"assess"},{"fw":"fl","code":"SS.6.W.3.2","role":"assess"},{"fw":"fl","code":"SS.6.W.1.5","role":"teach"},{"fw":"fl","code":"SS.6.W.1.6","role":"assess"},{"fw":"tx","code":"113.18(c)(19)(F)","role":"assess"},{"fw":"tx","code":"113.18(c)(19)(B)","role":"assess"},{"fw":"tx","code":"113.18(c)(19)(E)","role":"assess"},{"fw":"tx","code":"113.18(c)(10)(C)","role":"assess"},{"fw":"dj","code":"DJ.SS.6.4.4","role":"assess"},{"fw":"mo","code":"6-8.WH.3.GS.A","role":"assess"}],"blocks":{"mini-lesson":{"hash":"3619023b2f8c","tags":[{"fw":"fl","code":"SS.6.W.1.3","role":"teach"},{"fw":"fl","code":"SS.6.W.3.6","role":"teach"}]},"quick-check-in":{"hash":"cb240b780c8b","tags":[{"fw":"tx","code":"113.18(c)(19)(B)","role":"practice"}]},"mr-peregrin-note-this-page-is-one-writer":{"hash":"44ed7c227775","tags":[{"fw":"fl","code":"SS.6.W.1.3","role":"teach"},{"fw":"tx","code":"113.18(c)(19)(F)","role":"teach"}]},"page-quiz":{"hash":"b4d261634467","tags":[{"fw":"fl","code":"SS.6.W.1.3","role":"practice"},{"fw":"tx","code":"113.18(c)(19)(B)","role":"practice"}]},"question-1":{"hash":"4ad5174efca3","tags":[{"fw":"fl","code":"SS.6.W.3.2","role":"assess"},{"fw":"fl","code":"SS.6.W.1.3","role":"assess"},{"fw":"tx","code":"113.18(c)(19)(B)","role":"assess"}]},"question-2":{"hash":"810e8f1302db","tags":[{"fw":"fl","code":"SS.6.W.3.2","role":"assess"},{"fw":"fl","code":"SS.6.W.1.3","role":"assess"},{"fw":"tx","code":"113.18(c)(19)(F)","role":"assess"}]},"the-big-question":{"hash":"24d1c6fd1601","tags":[{"fw":"fl","code":"SS.6.W.3.2","role":"assess"},{"fw":"tx","code":"113.18(c)(19)(E)","role":"assess"},{"fw":"tx","code":"113.18(c)(10)(C)","role":"assess"},{"fw":"dj","code":"DJ.SS.6.4.4","role":"assess"},{"fw":"mo","code":"6-8.WH.3.GS.A","role":"assess"}]},"which-virtue":{"hash":"ef2a838c18c6","tags":[{"fw":"fl","code":"SS.6.W.1.6","role":"assess"}]},"chapter-1":{"hash":"be2b698589cb","tags":[{"fw":"fl","code":"SS.6.W.1.3","role":"teach"},{"fw":"fl","code":"SS.6.W.1.5","role":"teach"},{"fw":"tx","code":"113.18(c)(19)(A)","role":"teach"}]},"chapter-2":{"hash":"413e971779b2","tags":[{"fw":"fl","code":"SS.6.W.3.2","role":"teach"},{"fw":"tx","code":"113.18(c)(10)(C)","role":"teach"},{"fw":"dj","code":"DJ.SS.6.4.4","role":"teach"}]},"chapter-4":{"hash":"1dcb6c19152a","tags":[{"fw":"dj","code":"DJ.SS.6.4.4","role":"teach"}]},"read-for-1":{"hash":"c0ba16926d50","tags":[{"fw":"fl","code":"SS.6.W.1.3","role":"practice"},{"fw":"tx","code":"113.18(c)(19)(A)","role":"practice"}]},"read-for-2":{"hash":"f26281a86af1","tags":[{"fw":"fl","code":"SS.6.W.3.2","role":"practice"}]},"read-for-3":{"hash":"8e15a65d269b","tags":[{"fw":"fl","code":"SS.6.W.1.3","role":"practice"},{"fw":"tx","code":"113.18(c)(19)(B)","role":"practice"}]}}}</script>
 </body>
 </html>
