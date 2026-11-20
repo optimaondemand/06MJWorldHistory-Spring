@@ -1,0 +1,251 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "From Romulus to the Republic",
+   "week": 28,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "From Romulus to the Republic"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-italy.png",
+       "label": "Main map · Italy and the Site of Rome",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The course of the Tiber is approximate."
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "To feel proud of where they come from",
+       "short": "To feel proud of"
+      },
+      {
+       "type": "moment",
+       "text": "To explain a beginning no one remembers",
+       "short": "To explain a beginning"
+      },
+      {
+       "type": "moment",
+       "text": "To show what a good citizen is like",
+       "short": "To show what a"
+      }
+     ]
+    },
+    {
+     "name": "Legend or Evidence?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A story the Romans told"
+      },
+      {
+       "type": "sign",
+       "label": "Something diggers have found"
+      },
+      {
+       "type": "moment",
+       "text": "A Trojan prince sailed to Italy from a burning city.",
+       "short": "A Trojan prince sailed"
+      },
+      {
+       "type": "moment",
+       "text": "A small village once stood on the hills.",
+       "short": "A small village once"
+      },
+      {
+       "type": "moment",
+       "text": "Twin brothers raised by a wolf founded the city.",
+       "short": "Twin brothers raised by"
+      },
+      {
+       "type": "moment",
+       "text": "Huts on the Roman hills from about that time.",
+       "short": "Huts on the Roman"
+      }
+     ]
+    },
+    {
+     "name": "From King to Tribunes",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The Romans rise up, and the king flees (509 BC).",
+       "short": "The Romans rise up"
+      },
+      {
+       "type": "moment",
+       "text": "The plebeians march out of the city and refuse to fight or work (494 BC).",
+       "short": "The plebeians march out"
+      },
+      {
+       "type": "moment",
+       "text": "The king's son wrongs Lucretia, and Brutus swears an oath.",
+       "short": "The kings son wrongs"
+      },
+      {
+       "type": "moment",
+       "text": "The plebeians win the right to choose officials of their own, called tribunes.",
+       "short": "The plebeians win the"
+      },
+      {
+       "type": "moment",
+       "text": "Rome chooses two consuls, each to serve for one year.",
+       "short": "Rome chooses two consuls"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Taking turns"
+      },
+      {
+       "type": "sign",
+       "label": "Listening to the other side"
+      },
+      {
+       "type": "sign",
+       "label": "Obeying the law"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Consuls, Senate, and People",
+   "week": 28,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Consuls, Senate, and People"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-rome-athens-sparta.png",
+       "label": "Main map · Rome, Athens and Sparta",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "l2-map-rome-city.png",
+       "label": "The city of Rome · The hills, the Tiber and the Forum",
+       "credit": "Plan drawn for this lesson. Positions from the Pleiades gazetteer; approximate."
+      }
+     ]
+    },
+    {
+     "name": "How Rome Shared Power",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Consuls"
+      },
+      {
+       "type": "sign",
+       "label": "Dictator"
+      },
+      {
+       "type": "sign",
+       "label": "Senate"
+      },
+      {
+       "type": "sign",
+       "label": "Assemblies"
+      },
+      {
+       "type": "sign",
+       "label": "Tribunes"
+      }
+     ]
+    },
+    {
+     "name": "Who Counted?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Could vote and run for office"
+      },
+      {
+       "type": "sign",
+       "label": "Shut out of voting and office"
+      },
+      {
+       "type": "moment",
+       "text": "A foreigner who was not a citizen.",
+       "short": "A foreigner who was"
+      },
+      {
+       "type": "moment",
+       "text": "A plebeian farmer, in time.",
+       "short": "A plebeian farmer in"
+      },
+      {
+       "type": "moment",
+       "text": "A slave.",
+       "short": "A slave"
+      },
+      {
+       "type": "moment",
+       "text": "A free adult man who was a citizen.",
+       "short": "A free adult man"
+      },
+      {
+       "type": "moment",
+       "text": "A man elected consul after serving as a quaestor and a praetor.",
+       "short": "A man elected consul"
+      },
+      {
+       "type": "moment",
+       "text": "A woman who was a citizen by birth.",
+       "short": "A woman who was"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Yes, honor and habit can hold a country together",
+       "short": "Yes honor and habit"
+      },
+      {
+       "type": "moment",
+       "text": "No, the rules must be written down",
+       "short": "No the rules must"
+      },
+      {
+       "type": "moment",
+       "text": "A country needs both",
+       "short": "A country needs both"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

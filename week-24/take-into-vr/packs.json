@@ -1,0 +1,245 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "The Road to War",
+   "week": 24,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "The Road to War"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-places.png",
+       "label": "Main map · Athens, Sparta, and the Cities Between",
+       "caption": "Find Corcyra on the far west coast and Potidaea in the north. The sparks of the war landed in places far from both Athens and Sparta.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      }
+     ]
+    },
+    {
+     "name": "Sparks and the Truest Cause",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Corcyra"
+      },
+      {
+       "type": "sign",
+       "label": "Potidaea"
+      },
+      {
+       "type": "sign",
+       "label": "Megara"
+      },
+      {
+       "type": "sign",
+       "label": "The truest cause"
+      },
+      {
+       "type": "moment",
+       "text": "Athens sent a small fleet to help.",
+       "short": "Athens sent a small"
+      },
+      {
+       "type": "moment",
+       "text": "Athens answered with a siege.",
+       "short": "Athens answered with a"
+      },
+      {
+       "type": "moment",
+       "text": "Athenian power kept growing.",
+       "short": "Athenian power kept growing"
+      },
+      {
+       "type": "moment",
+       "text": "Could not use the harbors or markets of the Athenian empire.",
+       "short": "Could not use the"
+      },
+      {
+       "type": "moment",
+       "text": "Revolted in 432 BC with Corinth's help.",
+       "short": "Revolted in BC with"
+      },
+      {
+       "type": "moment",
+       "text": "Sparta felt afraid, even though no one had attacked it.",
+       "short": "Sparta felt afraid even"
+      },
+      {
+       "type": "moment",
+       "text": "Asked Athens for help against Corinth in 433 BC.",
+       "short": "Asked Athens for help"
+      },
+      {
+       "type": "moment",
+       "text": "The Megarians called this a cruel hardship.",
+       "short": "The Megarians called this"
+      }
+     ]
+    },
+    {
+     "name": "From Quarrel to Peace",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Potidaea revolts and Corinth helps it",
+       "short": "Potidaea revolts and Corinth"
+      },
+      {
+       "type": "moment",
+       "text": "Corcyra asks Athens for help against Corinth",
+       "short": "Corcyra asks Athens for"
+      },
+      {
+       "type": "moment",
+       "text": "The Peloponnesian War begins",
+       "short": "The Peloponnesian War begins"
+      },
+      {
+       "type": "moment",
+       "text": "Nicias helps to make a peace meant to last fifty years",
+       "short": "Nicias helps to make"
+      },
+      {
+       "type": "moment",
+       "text": "A plague strikes crowded Athens",
+       "short": "A plague strikes crowded"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "How Athens Lost the War",
+   "week": 24,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "How Athens Lost the War"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-places.png",
+       "label": "Main map · From Melos to the Hellespont",
+       "caption": "The island of Melos lies south of Athens. The last battle was fought far to the northeast, on the Hellespont, the narrow water that leads toward the Black Sea.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The sail route is approximate."
+      }
+     ]
+    },
+    {
+     "name": "Two Athenian Leaders",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Alcibiades"
+      },
+      {
+       "type": "sign",
+       "label": "Nicias"
+      }
+     ]
+    },
+    {
+     "name": "From Melos to Persian Gold",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Many of Athens' allies rebel.",
+       "short": "Many of Athens allies"
+      },
+      {
+       "type": "moment",
+       "text": "Persia offers Sparta money for ships.",
+       "short": "Persia offers Sparta money"
+      },
+      {
+       "type": "moment",
+       "text": "The great expedition sails for Sicily (415 BC).",
+       "short": "The great expedition sails"
+      },
+      {
+       "type": "moment",
+       "text": "Athens takes Melos after a siege (416 BC).",
+       "short": "Athens takes Melos after"
+      },
+      {
+       "type": "moment",
+       "text": "Alcibiades runs away to Sparta and gives advice.",
+       "short": "Alcibiades runs away to"
+      },
+      {
+       "type": "moment",
+       "text": "The Athenian fleet is destroyed at Syracuse (413 BC).",
+       "short": "The Athenian fleet is"
+      }
+     ]
+    },
+    {
+     "name": "Why Athens Lost",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Spartan skill"
+      },
+      {
+       "type": "sign",
+       "label": "Persian money"
+      },
+      {
+       "type": "sign",
+       "label": "Athenian choices"
+      },
+      {
+       "type": "moment",
+       "text": "Lysander sailed over while the Athenian crews were scattered on the shore.",
+       "short": "Lysander sailed over while"
+      },
+      {
+       "type": "moment",
+       "text": "The governor at Sardis offered Sparta money for ships.",
+       "short": "The governor at Sardis"
+      },
+      {
+       "type": "moment",
+       "text": "Sparta sent a commander to Syracuse and set up a fort inside the land of Athens.",
+       "short": "Sparta sent a commander"
+      },
+      {
+       "type": "moment",
+       "text": "Lysander made friends with a Persian prince and got more money.",
+       "short": "Lysander made friends with"
+      },
+      {
+       "type": "moment",
+       "text": "Athens sent a great fleet on a long sail to Sicily, a gamble with the whole fleet.",
+       "short": "Athens sent a great"
+      },
+      {
+       "type": "moment",
+       "text": "The Athenian crews ignored the warning to move to a safer place.",
+       "short": "The Athenian crews ignored"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 34,
+   "lesson": 1,
+   "title": "Octavian, Antony, and the Second Triumvirate",
+   "folder": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate",
+   "combined": {
+    "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Lesson 1 - all cards.pdf",
+    "bytes": 1575069
+   },
+   "files": [
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Maps and Pictures/01 - Main map Where the Story Happens.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Maps and Pictures/01 - Main map Where the Story Happens.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Where the Story Happens",
+     "bytes": 1559929
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/01 - Moment 1 - The armies fight at.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/01 - Moment 1 - The armies fight at.jpg",
+     "activity": "The Triumvirs",
+     "label": "The armies fight at Philippi",
+     "bytes": 19590
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/02 - Moment 2 - Octavian Antony and Lepidus.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/02 - Moment 2 - Octavian Antony and Lepidus.jpg",
+     "activity": "The Triumvirs",
+     "label": "Octavian, Antony, and Lepidus meet on an island in a river",
+     "bytes": 20497
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/03 - Moment 3 - The three publish lists.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/03 - Moment 3 - The three publish lists.jpg",
+     "activity": "The Triumvirs",
+     "label": "The three publish lists of men to be killed",
+     "bytes": 19629
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/04 - Moment 4 - Caesars will names Octavian.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/04 - Moment 4 - Caesars will names Octavian.jpg",
+     "activity": "The Triumvirs",
+     "label": "Caesar's will names Octavian as his heir",
+     "bytes": 20619
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/05 - Moment 5 - Antony meets Cleopatra at.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/05 - Moment 5 - Antony meets Cleopatra at.jpg",
+     "activity": "The Triumvirs",
+     "label": "Antony meets Cleopatra at Tarsus",
+     "bytes": 20181
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/06 - Moment 6 - Cicero is caught and.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/The Triumvirs/06 - Moment 6 - Cicero is caught and.jpg",
+     "activity": "The Triumvirs",
+     "label": "Cicero is caught and killed",
+     "bytes": 19556
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/01 - Sign - Antony's share.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/01 - Sign - Antony's share.jpg",
+     "activity": "Two Halves of the World",
+     "label": "Antony's share",
+     "bytes": 19024
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/02 - Sign - Octavian's share.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/02 - Sign - Octavian's share.jpg",
+     "activity": "Two Halves of the World",
+     "label": "Octavian's share",
+     "bytes": 19597
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/03 - Moment 1 - Took land from Italian.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/03 - Moment 1 - Took land from Italian.jpg",
+     "activity": "Two Halves of the World",
+     "label": "Took land from Italian farmers, who lost their homes.",
+     "bytes": 20338
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/04 - Moment 2 - Had the harder task.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/04 - Moment 2 - Had the harder task.jpg",
+     "activity": "Two Halves of the World",
+     "label": "Had the harder task of settling veterans in Italy.",
+     "bytes": 19715
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/05 - Moment 3 - Met Cleopatra at Tarsus.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/05 - Moment 3 - Met Cleopatra at Tarsus.jpg",
+     "activity": "Two Halves of the World",
+     "label": "Met Cleopatra at Tarsus in 41 BC.",
+     "bytes": 19499
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/06 - Moment 4 - Took the West as.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/06 - Moment 4 - Took the West as.jpg",
+     "activity": "Two Halves of the World",
+     "label": "Took the West as his share.",
+     "bytes": 18658
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/07 - Moment 5 - Took the rich East.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/Two Halves of the World/07 - Moment 5 - Took the rich East.jpg",
+     "activity": "Two Halves of the World",
+     "label": "Took the rich East, with Greece and Asia.",
+     "bytes": 20310
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/QUICK CHECK-IN/01 - Moment 1 - Courage to hide someone.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/QUICK CHECK-IN/01 - Moment 1 - Courage to hide someone.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Courage to hide someone in danger",
+     "bytes": 19409
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/QUICK CHECK-IN/02 - Moment 2 - Courage to speak out.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/QUICK CHECK-IN/02 - Moment 2 - Courage to speak out.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Courage to speak out",
+     "bytes": 18903
+    },
+    {
+     "path": "Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/QUICK CHECK-IN/03 - Moment 3 - Knowing the cost and.pdf",
+     "thumb": "thumbs/Week 34/Lesson 1 - Octavian, Antony, and the Second Triumvirate/QUICK CHECK-IN/03 - Moment 3 - Knowing the cost and.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Knowing the cost and choosing anyway",
+     "bytes": 19437
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 34,
+   "lesson": 2,
+   "title": "Actium and the First Emperor",
+   "folder": "Week 34/Lesson 2 - Actium and the First Emperor",
+   "combined": {
+    "path": "Week 34/Lesson 2 - Actium and the First Emperor/Lesson 2 - all cards.pdf",
+    "bytes": 1571951
+   },
+   "files": [
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/Maps and Pictures/01 - Main map Rome, Actium, and Egypt.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/Maps and Pictures/01 - Main map Rome, Actium, and Egypt.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Rome, Actium, and Egypt",
+     "bytes": 1556650
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/From Alexandria to the First Emperor/01 - Moment 1 - Antony names Cleopatras children.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/From Alexandria to the First Emperor/01 - Moment 1 - Antony names Cleopatras children.jpg",
+     "activity": "From Alexandria to the First Emperor",
+     "label": "Antony names Cleopatra's children rulers of eastern lands (34 BC).",
+     "bytes": 21468
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/From Alexandria to the First Emperor/02 - Moment 2 - Octavian marches into Alexandria.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/From Alexandria to the First Emperor/02 - Moment 2 - Octavian marches into Alexandria.jpg",
+     "activity": "From Alexandria to the First Emperor",
+     "label": "Octavian marches into Alexandria (30 BC).",
+     "bytes": 21460
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/From Alexandria to the First Emperor/03 - Moment 3 - Octavian gives up his.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/From Alexandria to the First Emperor/03 - Moment 3 - Octavian gives up his.jpg",
+     "activity": "From Alexandria to the First Emperor",
+     "label": "Octavian gives up his special powers and is named Augustus (27 BC).",
+     "bytes": 21862
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/From Alexandria to the First Emperor/04 - Moment 4 - The two fleets meet.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/From Alexandria to the First Emperor/04 - Moment 4 - The two fleets meet.jpg",
+     "activity": "From Alexandria to the First Emperor",
+     "label": "The two fleets meet off Actium (31 BC).",
+     "bytes": 21367
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/01 - Sign - Kept for show.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/01 - Sign - Kept for show.jpg",
+     "activity": "What Augustus Kept and What He Held",
+     "label": "Kept for show",
+     "bytes": 19812
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/02 - Sign - Real power.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/02 - Sign - Real power.jpg",
+     "activity": "What Augustus Kept and What He Held",
+     "label": "Real power",
+     "bytes": 19978
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/03 - Moment 1 - The old offices.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/03 - Moment 1 - The old offices.jpg",
+     "activity": "What Augustus Kept and What He Held",
+     "label": "The old offices.",
+     "bytes": 18634
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/04 - Moment 2 - Command of the armies.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/04 - Moment 2 - Command of the armies.jpg",
+     "activity": "What Augustus Kept and What He Held",
+     "label": "Command of the armies.",
+     "bytes": 19377
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/05 - Moment 3 - The old names and.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/05 - Moment 3 - The old names and.jpg",
+     "activity": "What Augustus Kept and What He Held",
+     "label": "The old names and costumes.",
+     "bytes": 19424
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/06 - Moment 4 - The power of a.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Kept and What He Held/06 - Moment 4 - The power of a.jpg",
+     "activity": "What Augustus Kept and What He Held",
+     "label": "The power of a tribune for life.",
+     "bytes": 19799
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Gave Rome/01 - Sign - The army.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Gave Rome/01 - Sign - The army.jpg",
+     "activity": "What Augustus Gave Rome",
+     "label": "The army",
+     "bytes": 19892
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Gave Rome/02 - Sign - The city.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Gave Rome/02 - Sign - The city.jpg",
+     "activity": "What Augustus Gave Rome",
+     "label": "The city",
+     "bytes": 19292
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Gave Rome/03 - Sign - The peace.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/What Augustus Gave Rome/03 - Sign - The peace.jpg",
+     "activity": "What Augustus Gave Rome",
+     "label": "The peace",
+     "bytes": 19706
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/QUICK CHECK-IN/01 - Sign - A safe life.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/QUICK CHECK-IN/01 - Sign - A safe life.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "A safe life",
+     "bytes": 19195
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/QUICK CHECK-IN/02 - Sign - A life with a voice.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/QUICK CHECK-IN/02 - Sign - A life with a voice.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "A life with a voice",
+     "bytes": 20573
+    },
+    {
+     "path": "Week 34/Lesson 2 - Actium and the First Emperor/QUICK CHECK-IN/03 - Sign - It is hard to separate them.pdf",
+     "thumb": "thumbs/Week 34/Lesson 2 - Actium and the First Emperor/QUICK CHECK-IN/03 - Sign - It is hard to separate them.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "It is hard to separate them",
+     "bytes": 19335
+    }
+   ]
+  }
+ ]
+}

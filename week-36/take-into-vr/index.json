@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 36,
+   "lesson": 1,
+   "title": "Christianity in the Roman World",
+   "folder": "Week 36/Lesson 1 - Christianity in the Roman World",
+   "combined": {
+    "path": "Week 36/Lesson 1 - Christianity in the Roman World/Lesson 1 - all cards.pdf",
+    "bytes": 1138543
+   },
+   "files": [
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Maps and Pictures/01 - Main map Where the Story Happens.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Maps and Pictures/01 - Main map Where the Story Happens.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Where the Story Happens",
+     "bytes": 956034
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Maps and Pictures/02 - The Good Shepherd.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Maps and Pictures/02 - The Good Shepherd.jpg",
+     "activity": "Maps and Pictures",
+     "label": "The Good Shepherd",
+     "bytes": 191562
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/The Movement Begins/01 - Moment 1 - His followers say he.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/The Movement Begins/01 - Moment 1 - His followers say he.jpg",
+     "activity": "The Movement Begins",
+     "label": "His followers say he has risen from the dead",
+     "bytes": 19844
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/The Movement Begins/02 - Moment 2 - The movement spreads to.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/The Movement Begins/02 - Moment 2 - The movement spreads to.jpg",
+     "activity": "The Movement Begins",
+     "label": "The movement spreads to other towns",
+     "bytes": 20085
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/The Movement Begins/03 - Moment 3 - Jesus teaches in Galilee.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/The Movement Begins/03 - Moment 3 - Jesus teaches in Galilee.jpg",
+     "activity": "The Movement Begins",
+     "label": "Jesus teaches in Galilee and crowds follow him",
+     "bytes": 21181
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/The Movement Begins/04 - Moment 4 - The apostles begin to.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/The Movement Begins/04 - Moment 4 - The apostles begin to.jpg",
+     "activity": "The Movement Begins",
+     "label": "The apostles begin to teach in Jerusalem",
+     "bytes": 20338
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Paul's Choice/01 - Moment 1 - Yes They must follow.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Paul's Choice/01 - Moment 1 - Yes They must follow.jpg",
+     "activity": "Paul's Choice",
+     "label": "Yes. They must follow all the Jewish laws.",
+     "bytes": 20932
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Paul's Choice/02 - Moment 2 - No They can join.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Paul's Choice/02 - Moment 2 - No They can join.jpg",
+     "activity": "Paul's Choice",
+     "label": "No. They can join without following all of them.",
+     "bytes": 20822
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/01 - Sign - Why Rome distrusted Christians.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/01 - Sign - Why Rome distrusted Christians.jpg",
+     "activity": "Fear and Growth",
+     "label": "Why Rome distrusted Christians",
+     "bytes": 20497
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/02 - Sign - Why the faith kept growing.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/02 - Sign - Why the faith kept growing.jpg",
+     "activity": "Fear and Growth",
+     "label": "Why the faith kept growing",
+     "bytes": 20118
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/03 - Moment 1 - They would not offer.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/03 - Moment 1 - They would not offer.jpg",
+     "activity": "Fear and Growth",
+     "label": "They would not offer a sacrifice to the emperor's spirit.",
+     "bytes": 20441
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/04 - Moment 2 - Many chose to die.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/04 - Moment 2 - Many chose to die.jpg",
+     "activity": "Fear and Growth",
+     "label": "Many chose to die as martyrs, and crowds noticed.",
+     "bytes": 20025
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/05 - Moment 3 - They welcomed slaves and.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/05 - Moment 3 - They welcomed slaves and.jpg",
+     "activity": "Fear and Growth",
+     "label": "They welcomed slaves and free people, women and men, poor and rich.",
+     "bytes": 20370
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/06 - Moment 4 - They would not worship.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/06 - Moment 4 - They would not worship.jpg",
+     "activity": "Fear and Growth",
+     "label": "They would not worship the old gods.",
+     "bytes": 19029
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/07 - Moment 5 - They looked after the.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/07 - Moment 5 - They looked after the.jpg",
+     "activity": "Fear and Growth",
+     "label": "They looked after the sick and the poor when others ran away.",
+     "bytes": 19863
+    },
+    {
+     "path": "Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/08 - Moment 6 - They met in private.pdf",
+     "thumb": "thumbs/Week 36/Lesson 1 - Christianity in the Roman World/Fear and Growth/08 - Moment 6 - They met in private.jpg",
+     "activity": "Fear and Growth",
+     "label": "They met in private houses, and rumors spread.",
+     "bytes": 19629
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 36,
+   "lesson": 2,
+   "title": "Constantine and the Christian Empire",
+   "folder": "Week 36/Lesson 2 - Constantine and the Christian Empire",
+   "combined": {
+    "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/Lesson 2 - all cards.pdf",
+    "bytes": 2484700
+   },
+   "files": [
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/Maps and Pictures/01 - Main map The Empire and Beyond.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/Maps and Pictures/01 - Main map The Empire and Beyond.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · The Empire and Beyond",
+     "bytes": 1862906
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/Maps and Pictures/02 - Constantine.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/Maps and Pictures/02 - Constantine.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Constantine",
+     "bytes": 631566
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/01 - Sign - He did this.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/01 - Sign - He did this.jpg",
+     "activity": "What Constantine Did and Did Not Do",
+     "label": "He did this",
+     "bytes": 18552
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/02 - Sign - He did not do this.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/02 - Sign - He did not do this.jpg",
+     "activity": "What Constantine Did and Did Not Do",
+     "label": "He did not do this",
+     "bytes": 18559
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/03 - Moment 1 - Made Sunday a day.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/03 - Moment 1 - Made Sunday a day.jpg",
+     "activity": "What Constantine Did and Did Not Do",
+     "label": "Made Sunday a day of rest.",
+     "bytes": 19403
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/04 - Moment 2 - Closed the old temples.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/04 - Moment 2 - Closed the old temples.jpg",
+     "activity": "What Constantine Did and Did Not Do",
+     "label": "Closed the old temples.",
+     "bytes": 19177
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/05 - Moment 3 - Excused Christian leaders from.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/05 - Moment 3 - Excused Christian leaders from.jpg",
+     "activity": "What Constantine Did and Did Not Do",
+     "label": "Excused Christian leaders from certain taxes.",
+     "bytes": 21086
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/06 - Moment 4 - Made everyone become Christian.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/06 - Moment 4 - Made everyone become Christian.jpg",
+     "activity": "What Constantine Did and Did Not Do",
+     "label": "Made everyone become Christian.",
+     "bytes": 20751
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/07 - Moment 5 - Gave money to build.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/What Constantine Did and Did Not Do/07 - Moment 5 - Gave money to build.jpg",
+     "activity": "What Constantine Did and Did Not Do",
+     "label": "Gave money to build great churches.",
+     "bytes": 20930
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/01 - Moment 1 - Constantine and Licinius agree.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/01 - Moment 1 - Constantine and Licinius agree.jpg",
+     "activity": "From Diocletian to Constantine",
+     "label": "Constantine and Licinius agree to end the persecution",
+     "bytes": 19826
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/02 - Moment 2 - The Great Persecution begins.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/02 - Moment 2 - The Great Persecution begins.jpg",
+     "activity": "From Diocletian to Constantine",
+     "label": "The Great Persecution begins",
+     "bytes": 20230
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/03 - Moment 3 - Constantine dedicates a new.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/03 - Moment 3 - Constantine dedicates a new.jpg",
+     "activity": "From Diocletian to Constantine",
+     "label": "Constantine dedicates a new capital",
+     "bytes": 19443
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/04 - Moment 4 - Constantine calls the bishops.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/04 - Moment 4 - Constantine calls the bishops.jpg",
+     "activity": "From Diocletian to Constantine",
+     "label": "Constantine calls the bishops to a council",
+     "bytes": 20160
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/05 - Moment 5 - Constantine wins at the.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/05 - Moment 5 - Constantine wins at the.jpg",
+     "activity": "From Diocletian to Constantine",
+     "label": "Constantine wins at the bridge",
+     "bytes": 20170
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/06 - Moment 6 - Soldiers in Britain declare.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/06 - Moment 6 - Soldiers in Britain declare.jpg",
+     "activity": "From Diocletian to Constantine",
+     "label": "Soldiers in Britain declare Constantine emperor",
+     "bytes": 19815
+    },
+    {
+     "path": "Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/07 - Moment 7 - Diocletian becomes emperor.pdf",
+     "thumb": "thumbs/Week 36/Lesson 2 - Constantine and the Christian Empire/From Diocletian to Constantine/07 - Moment 7 - Diocletian becomes emperor.jpg",
+     "activity": "From Diocletian to Constantine",
+     "label": "Diocletian becomes emperor",
+     "bytes": 19721
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Hannibal Crosses the Alps",
+   "week": 30,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Hannibal Crosses the Alps"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · Hannibal's March",
+       "credit": "Map drawn for this page. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The line of march is approximate."
+      }
+     ]
+    },
+    {
+     "name": "Hannibal in Italy",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The Romans are trapped at the Trebia River",
+       "short": "The Romans are trapped"
+      },
+      {
+       "type": "moment",
+       "text": "The army crosses the Alps",
+       "short": "The army crosses the"
+      },
+      {
+       "type": "moment",
+       "text": "Hannibal attacks from the hills at Lake Trasimene",
+       "short": "Hannibal attacks from the"
+      },
+      {
+       "type": "moment",
+       "text": "Hannibal leaves Spain with his army",
+       "short": "Hannibal leaves Spain with"
+      },
+      {
+       "type": "moment",
+       "text": "The Romans are caught in a pocket at Cannae",
+       "short": "The Romans are caught"
+      }
+     ]
+    },
+    {
+     "name": "The Trap at Cannae",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Rome's strongest troops, in the center",
+       "short": "Romes strongest troops in"
+      },
+      {
+       "type": "moment",
+       "text": "Hannibal's weaker troops, in the center",
+       "short": "Hannibals weaker troops in"
+      },
+      {
+       "type": "moment",
+       "text": "Hannibal's best infantry, on the sides",
+       "short": "Hannibals best infantry on"
+      },
+      {
+       "type": "moment",
+       "text": "Hannibal's cavalry",
+       "short": "Hannibals cavalry"
+      },
+      {
+       "type": "moment",
+       "text": "The pocket",
+       "short": "The pocket"
+      }
+     ]
+    },
+    {
+     "name": "After Cannae",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "March on Rome at once"
+      },
+      {
+       "type": "sign",
+       "label": "Hold back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Fabius, Scipio, and Zama",
+   "week": 30,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Fabius, Scipio, and Zama"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-route.png",
+       "label": "Main map · How Rome Won",
+       "credit": "Map drawn for this page. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The routes are approximate."
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "It sounds cowardly"
+      },
+      {
+       "type": "sign",
+       "label": "It sounds wise"
+      },
+      {
+       "type": "sign",
+       "label": "I am not sure"
+      }
+     ]
+    },
+    {
+     "name": "Two Roman Leaders",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Fabius"
+      },
+      {
+       "type": "sign",
+       "label": "Scipio"
+      },
+      {
+       "type": "moment",
+       "text": "Was given a nickname that meant \"the Delayer.\"",
+       "short": "Was given a nickname"
+      },
+      {
+       "type": "moment",
+       "text": "Landed an army in North Africa.",
+       "short": "Landed an army in"
+      },
+      {
+       "type": "moment",
+       "text": "Avoided big battles and wore Hannibal down.",
+       "short": "Avoided big battles and"
+      },
+      {
+       "type": "moment",
+       "text": "Captured the Carthaginian capital in Spain in a single day.",
+       "short": "Captured the Carthaginian capital"
+      }
+     ]
+    },
+    {
+     "name": "From Spain to Zama",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Hannibal is called home and meets Scipio at Zama.",
+       "short": "Hannibal is called home"
+      },
+      {
+       "type": "moment",
+       "text": "Roman forces destroy Hannibal's brother at the Metaurus River.",
+       "short": "Roman forces destroy Hannibals"
+      },
+      {
+       "type": "moment",
+       "text": "Scipio lands his army in North Africa.",
+       "short": "Scipio lands his army"
+      },
+      {
+       "type": "moment",
+       "text": "Scipio captures the Carthaginian capital in Spain in a single day.",
+       "short": "Scipio captures the Carthaginian"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Patience, like Fabius"
+      },
+      {
+       "type": "sign",
+       "label": "Boldness, like Scipio"
+      },
+      {
+       "type": "sign",
+       "label": "Both, one after the other"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

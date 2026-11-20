@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 25,
+   "lesson": 1,
+   "title": "Socrates on Trial",
+   "folder": "Week 25/Lesson 1 - Socrates on Trial",
+   "combined": {
+    "path": "Week 25/Lesson 1 - Socrates on Trial/Lesson 1 - all cards.pdf",
+    "bytes": 2140922
+   },
+   "files": [
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/Maps and Pictures/01 - Main map Athens After the War.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/Maps and Pictures/01 - Main map Athens After the War.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Athens After the War",
+     "bytes": 1719355
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/Maps and Pictures/02 - The Death of Socrates.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/Maps and Pictures/02 - The Death of Socrates.jpg",
+     "activity": "Maps and Pictures",
+     "label": "The Death of Socrates",
+     "bytes": 428338
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/After the War/01 - Moment 1 - Democracy returns and an.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/After the War/01 - Moment 1 - Democracy returns and an.jpg",
+     "activity": "After the War",
+     "label": "Democracy returns and an amnesty is passed",
+     "bytes": 19658
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/After the War/02 - Moment 2 - Thrasybulus seizes the harbor.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/After the War/02 - Moment 2 - Thrasybulus seizes the harbor.jpg",
+     "activity": "After the War",
+     "label": "Thrasybulus seizes the harbor at Piraeus",
+     "bytes": 19742
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/After the War/03 - Moment 3 - Thirty rich Athenians take.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/After the War/03 - Moment 3 - Thirty rich Athenians take.jpg",
+     "activity": "After the War",
+     "label": "Thirty rich Athenians take power",
+     "bytes": 20006
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/After the War/04 - Moment 4 - Socrates is brought to.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/After the War/04 - Moment 4 - Socrates is brought to.jpg",
+     "activity": "After the War",
+     "label": "Socrates is brought to court",
+     "bytes": 19470
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/01 - Sign - Socrates.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/01 - Sign - Socrates.jpg",
+     "activity": "What Did They Believe?",
+     "label": "Socrates",
+     "bytes": 19268
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/02 - Sign - Some of the sophists.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/02 - Sign - Some of the sophists.jpg",
+     "activity": "What Did They Believe?",
+     "label": "Some of the sophists",
+     "bytes": 19583
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/03 - Moment 1 - A good soul matters.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/03 - Moment 1 - A good soul matters.jpg",
+     "activity": "What Did They Believe?",
+     "label": "A good soul matters more than money or fame.",
+     "bytes": 19992
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/04 - Moment 2 - The strong should rule.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/04 - Moment 2 - The strong should rule.jpg",
+     "activity": "What Did They Believe?",
+     "label": "The strong should rule.",
+     "bytes": 18453
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/05 - Moment 3 - Justice is only an.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/05 - Moment 3 - Justice is only an.jpg",
+     "activity": "What Did They Believe?",
+     "label": "Justice is only an agreement between people.",
+     "bytes": 20892
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/06 - Moment 4 - There is a real.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/What Did They Believe/06 - Moment 4 - There is a real.jpg",
+     "activity": "What Did They Believe?",
+     "label": "There is a real justice a person can look for.",
+     "bytes": 19720
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/01 - Sign - Toward guilty.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/01 - Sign - Toward guilty.jpg",
+     "activity": "Weighing the Evidence",
+     "label": "Toward guilty",
+     "bytes": 19417
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/02 - Sign - Toward not guilty.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/02 - Sign - Toward not guilty.jpg",
+     "activity": "Weighing the Evidence",
+     "label": "Toward not guilty",
+     "bytes": 19420
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/03 - Moment 1 - Socrates had been a.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/03 - Moment 1 - Socrates had been a.jpg",
+     "activity": "Weighing the Evidence",
+     "label": "Socrates had been a companion of Critias and Alcibiades, who had hurt Athens.",
+     "bytes": 21592
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/04 - Moment 2 - Socrates had refused an.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/04 - Moment 2 - Socrates had refused an.jpg",
+     "activity": "Weighing the Evidence",
+     "label": "Socrates had refused an order from the Thirty to help arrest an innocent man.",
+     "bytes": 19958
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/05 - Moment 3 - Socrates doubted some democratic.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/05 - Moment 3 - Socrates doubted some democratic.jpg",
+     "activity": "Weighing the Evidence",
+     "label": "Socrates doubted some democratic customs, such as choosing officials by lot.",
+     "bytes": 20869
+    },
+    {
+     "path": "Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/06 - Moment 4 - The poet Aristophanes had.pdf",
+     "thumb": "thumbs/Week 25/Lesson 1 - Socrates on Trial/Weighing the Evidence/06 - Moment 4 - The poet Aristophanes had.jpg",
+     "activity": "Weighing the Evidence",
+     "label": "The poet Aristophanes had made Socrates look foolish and dangerous years before.",
+     "bytes": 20677
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 25,
+   "lesson": 2,
+   "title": "Sparta's Empire and Thebes's Moment",
+   "folder": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment",
+   "combined": {
+    "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Lesson 2 - all cards.pdf",
+    "bytes": 1911268
+   },
+   "files": [
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Maps and Pictures/01 - Main map Sparta, Thebes, and the Persian Coast.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Maps and Pictures/01 - Main map Sparta, Thebes, and the Persian Coast.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Sparta, Thebes, and the Persian Coast",
+     "bytes": 1305535
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Maps and Pictures/02 - The Deathbed of Epaminondas.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Maps and Pictures/02 - The Deathbed of Epaminondas.jpg",
+     "activity": "Maps and Pictures",
+     "label": "The Deathbed of Epaminondas",
+     "bytes": 613549
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/01 - Sign - What Greeks hoped for.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/01 - Sign - What Greeks hoped for.jpg",
+     "activity": "What Greeks Hoped For, and What They Got",
+     "label": "What Greeks hoped for",
+     "bytes": 20578
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/02 - Sign - What they got.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/02 - Sign - What they got.jpg",
+     "activity": "What Greeks Hoped For, and What They Got",
+     "label": "What they got",
+     "bytes": 20263
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/03 - Moment 1 - Friendly oligarchs put in.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/03 - Moment 1 - Friendly oligarchs put in.jpg",
+     "activity": "What Greeks Hoped For, and What They Got",
+     "label": "Friendly oligarchs put in power",
+     "bytes": 19637
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/04 - Moment 2 - Freedom from Athens.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/04 - Moment 2 - Freedom from Athens.jpg",
+     "activity": "What Greeks Hoped For, and What They Got",
+     "label": "Freedom from Athens",
+     "bytes": 18945
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/05 - Moment 3 - Spartan officers giving orders.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/05 - Moment 3 - Spartan officers giving orders.jpg",
+     "activity": "What Greeks Hoped For, and What They Got",
+     "label": "Spartan officers giving orders",
+     "bytes": 19258
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/06 - Moment 4 - Cities left to govern.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/What Greeks Hoped For, and What They Got/06 - Moment 4 - Cities left to govern.jpg",
+     "activity": "What Greeks Hoped For, and What They Got",
+     "label": "Cities left to govern themselves",
+     "bytes": 19199
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/01 - Moment 1 - Sparta beats Athens and.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/01 - Moment 1 - Sparta beats Athens and.jpg",
+     "activity": "Sparta on Top",
+     "label": "Sparta beats Athens and takes over its empire (404 BC).",
+     "bytes": 21269
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/02 - Moment 2 - Thebes Corinth Argos and.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/02 - Moment 2 - Thebes Corinth Argos and.jpg",
+     "activity": "Sparta on Top",
+     "label": "Thebes, Corinth, Argos, and Athens go to war against Sparta.",
+     "bytes": 19732
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/03 - Moment 3 - Sparta seizes the high.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/03 - Moment 3 - Sparta seizes the high.jpg",
+     "activity": "Sparta on Top",
+     "label": "Sparta seizes the high fort of Thebes by trick (382 BC).",
+     "bytes": 21209
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/04 - Moment 4 - The Thebans rise up.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/04 - Moment 4 - The Thebans rise up.jpg",
+     "activity": "Sparta on Top",
+     "label": "The Thebans rise up and throw out the garrison.",
+     "bytes": 19526
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/05 - Moment 5 - The Persian kings terms.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Sparta on Top/05 - Moment 5 - The Persian kings terms.jpg",
+     "activity": "Sparta on Top",
+     "label": "The Persian king's terms end the war (387 BC).",
+     "bytes": 21598
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Your View/01 - Sign - The promise comes first.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Your View/01 - Sign - The promise comes first.jpg",
+     "activity": "Your View",
+     "label": "The promise comes first",
+     "bytes": 19223
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Your View/02 - Sign - Power makes promises hard to keep.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Your View/02 - Sign - Power makes promises hard to keep.jpg",
+     "activity": "Your View",
+     "label": "Power makes promises hard to keep",
+     "bytes": 19591
+    },
+    {
+     "path": "Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Your View/03 - Sign - The strong will break them anyway.pdf",
+     "thumb": "thumbs/Week 25/Lesson 2 - Sparta's Empire and Thebes's Moment/Your View/03 - Sign - The strong will break them anyway.jpg",
+     "activity": "Your View",
+     "label": "The strong will break them anyway",
+     "bytes": 19945
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Crossing the Rubicon",
+   "week": 33,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Crossing the Rubicon"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · The Civil War, 49 to 45 BC",
+       "caption": "Where Caesar crossed the Rubicon and where the battles were fought.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The line to the Rubicon is approximate."
+      }
+     ]
+    },
+    {
+     "name": "The Senate's Order",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Obey, and go home without the army"
+      },
+      {
+       "type": "sign",
+       "label": "Lead a legion over the Rubicon"
+      }
+     ]
+    },
+    {
+     "name": "Two Tellings of the Same Crossing",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Caesar's own book"
+      },
+      {
+       "type": "sign",
+       "label": "Plutarch"
+      },
+      {
+       "type": "moment",
+       "text": "Says he acted for his own honor and for the tribunes.",
+       "short": "Says he acted for"
+      },
+      {
+       "type": "moment",
+       "text": "Wrote about 150 years later.",
+       "short": "Wrote about years later"
+      },
+      {
+       "type": "moment",
+       "text": "Tells it as a risky throw of the dice.",
+       "short": "Tells it as a"
+      },
+      {
+       "type": "moment",
+       "text": "Was written by the man who made the crossing.",
+       "short": "Was written by the"
+      },
+      {
+       "type": "moment",
+       "text": "Shows Caesar hesitating for a long time before he crossed.",
+       "short": "Shows Caesar hesitating for"
+      }
+     ]
+    },
+    {
+     "name": "From the Rubicon to Munda",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Caesar puts Cleopatra on the throne of Egypt.",
+       "short": "Caesar puts Cleopatra on"
+      },
+      {
+       "type": "moment",
+       "text": "Caesar crosses the Rubicon with one legion.",
+       "short": "Caesar crosses the Rubicon"
+      },
+      {
+       "type": "moment",
+       "text": "Caesar beats the Pompeian army at Thapsus.",
+       "short": "Caesar beats the Pompeian"
+      },
+      {
+       "type": "moment",
+       "text": "Caesar beats Pompey at Pharsalus.",
+       "short": "Caesar beats Pompey at"
+      },
+      {
+       "type": "moment",
+       "text": "Caesar crushes the last Pompeian army at Munda.",
+       "short": "Caesar crushes the last"
+      },
+      {
+       "type": "moment",
+       "text": "The Senate orders Caesar to give up his army.",
+       "short": "The Senate orders Caesar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Dictator for Life and the Ides of March",
+   "week": 33,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Dictator for Life and the Ides of March"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l3-map-places.png",
+       "label": "Main map · Caesar's World",
+       "caption": "Gaul, which Caesar had conquered; Rome, where he ruled and was killed; and Alexandria, where his calendar adviser lived.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "l3-rome-inset.png",
+       "label": "The Forum",
+       "caption": "The Forum, the open square at the heart of Rome where citizens met and the Senate house stood. To the west is the theater of Pompey; the Senate met in a hall near it on the Ides of March. Positions are approximate.",
+       "credit": "Plan drawn for this lesson from positions in Pleiades (pleiades.stoa.org); approximate."
+      }
+     ]
+    },
+    {
+     "name": "Mercy and Power",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Caesar's mercy and reforms"
+      },
+      {
+       "type": "sign",
+       "label": "Caesar's grasp for power"
+      },
+      {
+       "type": "moment",
+       "text": "Was named dictator for life.",
+       "short": "Was named dictator for"
+      },
+      {
+       "type": "moment",
+       "text": "Reformed the calendar to 365 days.",
+       "short": "Reformed the calendar to"
+      },
+      {
+       "type": "moment",
+       "text": "Was honored with statues, a golden seat, and a purple robe of his own.",
+       "short": "Was honored with statues"
+      },
+      {
+       "type": "moment",
+       "text": "The Senate voted a temple to his mercy.",
+       "short": "The Senate voted a"
+      },
+      {
+       "type": "moment",
+       "text": "Forgave nearly all who had fought against him.",
+       "short": "Forgave nearly all who"
+      }
+     ]
+    },
+    {
+     "name": "Helpful or Worrying?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Helped Rome"
+      },
+      {
+       "type": "sign",
+       "label": "Mixed"
+      },
+      {
+       "type": "sign",
+       "label": "Worried old Romans"
+      },
+      {
+       "type": "moment",
+       "text": "A new calendar with 365 days and an extra day every fourth year.",
+       "short": "A new calendar with"
+      },
+      {
+       "type": "moment",
+       "text": "A golden chair, statues, and a purple robe.",
+       "short": "A golden chair statues"
+      },
+      {
+       "type": "moment",
+       "text": "A much larger Senate, with leading men from Gaul and the provinces.",
+       "short": "A much larger Senate"
+      },
+      {
+       "type": "moment",
+       "text": "Becoming dictator for life.",
+       "short": "Becoming dictator for life"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

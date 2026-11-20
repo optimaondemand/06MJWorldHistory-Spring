@@ -1,0 +1,278 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 31,
+   "lesson": 1,
+   "title": "Carthage Destroyed, Greece Conquered",
+   "folder": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered",
+   "combined": {
+    "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Lesson 1 - all cards.pdf",
+    "bytes": 1344619
+   },
+   "files": [
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Maps and Pictures/01 - Main map Rome, Carthage and Greece.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Maps and Pictures/01 - Main map Rome, Carthage and Greece.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Rome, Carthage and Greece",
+     "bytes": 1328237
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/01 - Sign - No threat.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/01 - Sign - No threat.jpg",
+     "activity": "Was Carthage a Threat?",
+     "label": "No threat",
+     "bytes": 18710
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/02 - Sign - Mixed.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/02 - Sign - Mixed.jpg",
+     "activity": "Was Carthage a Threat?",
+     "label": "Mixed",
+     "bytes": 18547
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/03 - Sign - A reason to fear it.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/03 - Sign - A reason to fear it.jpg",
+     "activity": "Was Carthage a Threat?",
+     "label": "A reason to fear it",
+     "bytes": 18420
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/04 - Moment 1 - Carthages farms and markets.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/04 - Moment 1 - Carthages farms and markets.jpg",
+     "activity": "Was Carthage a Threat?",
+     "label": "Carthage's farms and markets were thriving again.",
+     "bytes": 20015
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/05 - Moment 2 - Romans still remembered Hannibal.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/05 - Moment 2 - Romans still remembered Hannibal.jpg",
+     "activity": "Was Carthage a Threat?",
+     "label": "Romans still remembered Hannibal.",
+     "bytes": 19145
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/06 - Moment 3 - Carthage had no fleet.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Was Carthage a Threat/06 - Moment 3 - Carthage had no fleet.jpg",
+     "activity": "Was Carthage a Threat?",
+     "label": "Carthage had no fleet and no empire.",
+     "bytes": 19091
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/01 - Sign - Gained from the wars.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/01 - Sign - Gained from the wars.jpg",
+     "activity": "Gainers and Losers",
+     "label": "Gained from the wars",
+     "bytes": 19916
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/02 - Sign - Lost from the wars.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/02 - Sign - Lost from the wars.jpg",
+     "activity": "Gainers and Losers",
+     "label": "Lost from the wars",
+     "bytes": 19904
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/03 - Moment 1 - Rich Romans who bought.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/03 - Moment 1 - Rich Romans who bought.jpg",
+     "activity": "Gainers and Losers",
+     "label": "Rich Romans who bought up farmland.",
+     "bytes": 20952
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/04 - Moment 2 - Families who drifted to.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/04 - Moment 2 - Families who drifted to.jpg",
+     "activity": "Gainers and Losers",
+     "label": "Families who drifted to Rome and found little work.",
+     "bytes": 20624
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/05 - Moment 3 - The city of Rome.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/05 - Moment 3 - The city of Rome.jpg",
+     "activity": "Gainers and Losers",
+     "label": "The city of Rome, as the wealth of the world flowed in.",
+     "bytes": 20426
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/06 - Moment 4 - Governors who squeezed the.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/06 - Moment 4 - Governors who squeezed the.jpg",
+     "activity": "Gainers and Losers",
+     "label": "Governors who squeezed the people they ruled.",
+     "bytes": 20330
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/07 - Moment 5 - Free farmers who sold.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/07 - Moment 5 - Free farmers who sold.jpg",
+     "activity": "Gainers and Losers",
+     "label": "Free farmers who sold their land.",
+     "bytes": 20016
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/08 - Moment 6 - A farmer who was.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Gainers and Losers/08 - Moment 6 - A farmer who was.jpg",
+     "activity": "Gainers and Losers",
+     "label": "A farmer who was away across the sea for years.",
+     "bytes": 20260
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Your View/01 - Sign - The Carthaginians and Greeks.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Your View/01 - Sign - The Carthaginians and Greeks.jpg",
+     "activity": "Your View",
+     "label": "The Carthaginians and Greeks",
+     "bytes": 19252
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Your View/02 - Sign - The Roman poor.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Your View/02 - Sign - The Roman poor.jpg",
+     "activity": "Your View",
+     "label": "The Roman poor",
+     "bytes": 19032
+    },
+    {
+     "path": "Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Your View/03 - Sign - Everyone, Rome included.pdf",
+     "thumb": "thumbs/Week 31/Lesson 1 - Carthage Destroyed, Greece Conquered/Your View/03 - Sign - Everyone, Rome included.jpg",
+     "activity": "Your View",
+     "label": "Everyone, Rome included",
+     "bytes": 19170
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 31,
+   "lesson": 2,
+   "title": "Marius and the Army of the Poor",
+   "folder": "Week 31/Lesson 2 - Marius and the Army of the Poor",
+   "combined": {
+    "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/Lesson 2 - all cards.pdf",
+    "bytes": 1718776
+   },
+   "files": [
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/Maps and Pictures/01 - Main map Numidia, Italy and Gaul.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/Maps and Pictures/01 - Main map Numidia, Italy and Gaul.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Numidia, Italy and Gaul",
+     "bytes": 1703550
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/QUICK CHECK-IN/01 - Moment 1 - Someone who will not.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/QUICK CHECK-IN/01 - Moment 1 - Someone who will not.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Someone who will not take bribes",
+     "bytes": 19554
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/QUICK CHECK-IN/02 - Moment 2 - Someone who will end.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/QUICK CHECK-IN/02 - Moment 2 - Someone who will end.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Someone who will end the war",
+     "bytes": 19217
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/QUICK CHECK-IN/03 - Moment 3 - Someone who knows how.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/QUICK CHECK-IN/03 - Moment 3 - Someone who knows how.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Someone who knows how the Senate works",
+     "bytes": 19228
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/01 - Sign - Before Marius.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/01 - Sign - Before Marius.jpg",
+     "activity": "The Army Changes",
+     "label": "Before Marius",
+     "bytes": 20199
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/02 - Sign - After Marius.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/02 - Sign - After Marius.jpg",
+     "activity": "The Army Changes",
+     "label": "After Marius",
+     "bytes": 19783
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/03 - Moment 1 - Soldiers saw themselves as.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/03 - Moment 1 - Soldiers saw themselves as.jpg",
+     "activity": "The Army Changes",
+     "label": "Soldiers saw themselves as citizens who served Rome.",
+     "bytes": 20810
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/04 - Moment 2 - Only men who owned.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/04 - Moment 2 - Only men who owned.jpg",
+     "activity": "The Army Changes",
+     "label": "Only men who owned some land could join.",
+     "bytes": 20525
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/05 - Moment 3 - The state gave soldiers.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/05 - Moment 3 - The state gave soldiers.jpg",
+     "activity": "The Army Changes",
+     "label": "The state gave soldiers their weapons and armor.",
+     "bytes": 19869
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/06 - Moment 4 - A soldier could go.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/06 - Moment 4 - A soldier could go.jpg",
+     "activity": "The Army Changes",
+     "label": "A soldier could go back to his own farm when his service ended.",
+     "bytes": 21736
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/07 - Moment 5 - Men with no property.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/07 - Moment 5 - Men with no property.jpg",
+     "activity": "The Army Changes",
+     "label": "Men with no property could join.",
+     "bytes": 19993
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/08 - Moment 6 - A veteran with no.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/The Army Changes/08 - Moment 6 - A veteran with no.jpg",
+     "activity": "The Army Changes",
+     "label": "A veteran with no land needed his general to help him.",
+     "bytes": 20238
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/01 - Moment 1 - Sulla leads his army.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/01 - Moment 1 - Sulla leads his army.jpg",
+     "activity": "Emergency After Emergency",
+     "label": "Sulla leads his army into Rome.",
+     "bytes": 19866
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/02 - Moment 2 - Marius is elected consul.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/02 - Moment 2 - Marius is elected consul.jpg",
+     "activity": "Emergency After Emergency",
+     "label": "Marius is elected consul and ends the war.",
+     "bytes": 19845
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/03 - Moment 3 - The Italian allies revolt.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/03 - Moment 3 - The Italian allies revolt.jpg",
+     "activity": "Emergency After Emergency",
+     "label": "The Italian allies revolt in the Social War.",
+     "bytes": 19502
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/04 - Moment 4 - Marius defeats the Cimbri.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/04 - Moment 4 - Marius defeats the Cimbri.jpg",
+     "activity": "Emergency After Emergency",
+     "label": "Marius defeats the Cimbri and the Teutones.",
+     "bytes": 20729
+    },
+    {
+     "path": "Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/05 - Moment 5 - Jugurtha bribes Roman officials.pdf",
+     "thumb": "thumbs/Week 31/Lesson 2 - Marius and the Army of the Poor/Emergency After Emergency/05 - Moment 5 - Jugurtha bribes Roman officials.jpg",
+     "activity": "Emergency After Emergency",
+     "label": "Jugurtha bribes Roman officials in Numidia.",
+     "bytes": 21090
+    }
+   ]
+  }
+ ]
+}

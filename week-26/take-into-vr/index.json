@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 26,
+   "lesson": 1,
+   "title": "Philip II and the Macedonian Machine",
+   "folder": "Week 26/Lesson 1 - Philip II and the Macedonian Machine",
+   "combined": {
+    "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/Lesson 1 - all cards.pdf",
+    "bytes": 2140549
+   },
+   "files": [
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/Maps and Pictures/01 - Main map Macedonia and the Greek Cities.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/Maps and Pictures/01 - Main map Macedonia and the Greek Cities.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Macedonia and the Greek Cities",
+     "bytes": 2126208
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/01 - Sign - Army.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/01 - Sign - Army.jpg",
+     "activity": "How Philip Grew",
+     "label": "Army",
+     "bytes": 18167
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/02 - Sign - Gold.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/02 - Sign - Gold.jpg",
+     "activity": "How Philip Grew",
+     "label": "Gold",
+     "bytes": 17367
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/03 - Sign - Diplomacy.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/03 - Sign - Diplomacy.jpg",
+     "activity": "How Philip Grew",
+     "label": "Diplomacy",
+     "bytes": 18880
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/04 - Moment 1 - He married into other.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/04 - Moment 1 - He married into other.jpg",
+     "activity": "How Philip Grew",
+     "label": "He married into other royal families.",
+     "bytes": 19386
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/05 - Moment 2 - The mines paid for.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/05 - Moment 2 - The mines paid for.jpg",
+     "activity": "How Philip Grew",
+     "label": "The mines paid for coins and wages.",
+     "bytes": 20163
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/06 - Moment 3 - Farmers called out when.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/06 - Moment 3 - Farmers called out when.jpg",
+     "activity": "How Philip Grew",
+     "label": "Farmers called out when needed became soldiers who trained all year and got paid.",
+     "bytes": 21062
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/07 - Moment 4 - It was said he.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/07 - Moment 4 - It was said he.jpg",
+     "activity": "How Philip Grew",
+     "label": "It was said he paid bribes to win cities.",
+     "bytes": 20188
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/08 - Moment 5 - The foot soldiers carried.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/08 - Moment 5 - The foot soldiers carried.jpg",
+     "activity": "How Philip Grew",
+     "label": "The foot soldiers carried a spear more than twelve feet long.",
+     "bytes": 20918
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/09 - Moment 6 - He captured a city.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/09 - Moment 6 - He captured a city.jpg",
+     "activity": "How Philip Grew",
+     "label": "He captured a city that stood near gold mines.",
+     "bytes": 19754
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/10 - Moment 7 - Sons of nobles rode.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/10 - Moment 7 - Sons of nobles rode.jpg",
+     "activity": "How Philip Grew",
+     "label": "Sons of nobles rode beside the pike line to strike the weak spot.",
+     "bytes": 19980
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/11 - Moment 8 - He made treaties with.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/How Philip Grew/11 - Moment 8 - He made treaties with.jpg",
+     "activity": "How Philip Grew",
+     "label": "He made treaties with other rulers.",
+     "bytes": 19965
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/01 - Moment 1 - A bodyguard kills Philip.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/01 - Moment 1 - A bodyguard kills Philip.jpg",
+     "activity": "Philip's Rise",
+     "label": "A bodyguard kills Philip",
+     "bytes": 19905
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/02 - Moment 2 - Philip takes charge of.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/02 - Moment 2 - Philip takes charge of.jpg",
+     "activity": "Philip's Rise",
+     "label": "Philip takes charge of Macedonia",
+     "bytes": 19407
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/03 - Moment 3 - The Greek states meet.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/03 - Moment 3 - The Greek states meet.jpg",
+     "activity": "Philip's Rise",
+     "label": "The Greek states meet at Corinth and agree to follow Philip",
+     "bytes": 21239
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/04 - Moment 4 - The armies meet at.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/04 - Moment 4 - The armies meet at.jpg",
+     "activity": "Philip's Rise",
+     "label": "The armies meet at Chaeronea",
+     "bytes": 19595
+    },
+    {
+     "path": "Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/05 - Moment 5 - Demosthenes gives the First.pdf",
+     "thumb": "thumbs/Week 26/Lesson 1 - Philip II and the Macedonian Machine/Philip's Rise/05 - Moment 5 - Demosthenes gives the First.jpg",
+     "activity": "Philip's Rise",
+     "label": "Demosthenes gives the First Philippic",
+     "bytes": 19763
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 26,
+   "lesson": 2,
+   "title": "Alexander Invades Persia",
+   "folder": "Week 26/Lesson 2 - Alexander Invades Persia",
+   "combined": {
+    "path": "Week 26/Lesson 2 - Alexander Invades Persia/Lesson 2 - all cards.pdf",
+    "bytes": 1315312
+   },
+   "files": [
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Maps and Pictures/01 - Main map Alexander's Road Through the Persian Empire.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Maps and Pictures/01 - Main map Alexander's Road Through the Persian Empire.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Alexander's Road Through the Persian Empire",
+     "bytes": 1301200
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/01 - Moment 1 - Alexander leads about forty.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/01 - Moment 1 - Alexander leads about forty.jpg",
+     "activity": "The First Steps",
+     "label": "Alexander leads about forty thousand men across the Hellespont (334 BC).",
+     "bytes": 22848
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/02 - Moment 2 - Philip dies and Alexander.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/02 - Moment 2 - Philip dies and Alexander.jpg",
+     "activity": "The First Steps",
+     "label": "Philip dies, and Alexander becomes king (336 BC).",
+     "bytes": 22162
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/03 - Moment 3 - Thebes revolts and Alexander.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/03 - Moment 3 - Thebes revolts and Alexander.jpg",
+     "activity": "The First Steps",
+     "label": "Thebes revolts, and Alexander destroys the city (335 BC).",
+     "bytes": 21746
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/04 - Moment 4 - At the Granicus River.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/04 - Moment 4 - At the Granicus River.jpg",
+     "activity": "The First Steps",
+     "label": "At the Granicus River, Alexander charges across and the Persians break and run.",
+     "bytes": 21888
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/05 - Moment 5 - The Greek cities of.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/The First Steps/05 - Moment 5 - The Greek cities of.jpg",
+     "activity": "The First Steps",
+     "label": "The Greek cities of Ionia are freed, and Sardis opens its gates.",
+     "bytes": 19727
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/After Issus/01 - Moment 1 - Chase Darius at once.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/After Issus/01 - Moment 1 - Chase Darius at once.jpg",
+     "activity": "After Issus",
+     "label": "Chase Darius at once",
+     "bytes": 19439
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/After Issus/02 - Moment 2 - Go south along the.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/After Issus/02 - Moment 2 - Go south along the.jpg",
+     "activity": "After Issus",
+     "label": "Go south along the coast and take the port cities",
+     "bytes": 18989
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/01 - Sign - Granicus.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/01 - Sign - Granicus.jpg",
+     "activity": "Three Battles",
+     "label": "Granicus",
+     "bytes": 18535
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/02 - Sign - Issus.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/02 - Sign - Issus.jpg",
+     "activity": "Three Battles",
+     "label": "Issus",
+     "bytes": 17669
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/03 - Sign - Gaugamela.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/03 - Sign - Gaugamela.jpg",
+     "activity": "Three Battles",
+     "label": "Gaugamela",
+     "bytes": 18719
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/04 - Moment 1 - Alexander led his horsemen.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/04 - Moment 1 - Alexander led his horsemen.jpg",
+     "activity": "Three Battles",
+     "label": "Alexander led his horsemen in a wedge.",
+     "bytes": 19954
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/05 - Moment 2 - Alexander charged straight across.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/05 - Moment 2 - Alexander charged straight across.jpg",
+     "activity": "Three Battles",
+     "label": "Alexander charged straight across a river.",
+     "bytes": 19386
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/06 - Moment 3 - Their large army had.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/06 - Moment 3 - Their large army had.jpg",
+     "activity": "Three Battles",
+     "label": "Their large army had no room to spread out.",
+     "bytes": 19280
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/07 - Moment 4 - Darius chose a wide.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/07 - Moment 4 - Darius chose a wide.jpg",
+     "activity": "Three Battles",
+     "label": "Darius chose a wide, flat plain.",
+     "bytes": 20115
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/08 - Moment 5 - Darius came out with.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/08 - Moment 5 - Darius came out with.jpg",
+     "activity": "Three Battles",
+     "label": "Darius came out with a huge army to meet him.",
+     "bytes": 20378
+    },
+    {
+     "path": "Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/09 - Moment 6 - The Greek cities of.pdf",
+     "thumb": "thumbs/Week 26/Lesson 2 - Alexander Invades Persia/Three Battles/09 - Moment 6 - The Greek cities of.jpg",
+     "activity": "Three Battles",
+     "label": "The Greek cities of Ionia were freed soon after.",
+     "bytes": 19641
+    }
+   ]
+  }
+ ]
+}

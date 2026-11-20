@@ -1,0 +1,241 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "The 300 Spartans at Thermopylae",
+   "week": 22,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "The 300 Spartans at Thermopylae"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · Xerxes' Route into Greece",
+       "caption": "Trace the route from the Hellespont in the northeast, along the northern coast past Mount Athos, then south through Thessaly toward Euboea, Athens, and the Peloponnese. Thermopylae lay on this road, between Phocis and the sea.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The line of march is approximate."
+      },
+      {
+       "type": "picture",
+       "img": "l1-thermopylae-coast.jpg",
+       "label": "Thermopylae today",
+       "caption": "The mountain still rises steeply on one side of the old road.",
+       "credit": "Photo: Fkerasar, Wikimedia Commons, CC BY-SA 3.0."
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Food and water every single day",
+       "short": "Food and water every"
+      },
+      {
+       "type": "moment",
+       "text": "Roads and bridges",
+       "short": "Roads and bridges"
+      },
+      {
+       "type": "moment",
+       "text": "Ships to carry supplies along the coast",
+       "short": "Ships to carry supplies"
+      }
+     ]
+    },
+    {
+     "name": "Victory, Defeat, or Both?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A defeat"
+      },
+      {
+       "type": "sign",
+       "label": "Mixed"
+      },
+      {
+       "type": "sign",
+       "label": "A victory"
+      },
+      {
+       "type": "moment",
+       "text": "The Greeks held the pass to the end.",
+       "short": "The Greeks held the"
+      },
+      {
+       "type": "moment",
+       "text": "The stand gave time to evacuate Athens and prepare the fleet.",
+       "short": "The stand gave time"
+      },
+      {
+       "type": "moment",
+       "text": "The sea battle at Artemisium.",
+       "short": "The sea battle at"
+      },
+      {
+       "type": "moment",
+       "text": "The story later Greeks told to inspire courage.",
+       "short": "The story later Greeks"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The same: both chose to die for lasting fame",
+       "short": "The same both chose"
+      },
+      {
+       "type": "moment",
+       "text": "Different: Leonidas stayed for others",
+       "short": "Different Leonidas stayed for"
+      },
+      {
+       "type": "moment",
+       "text": "A bit of both",
+       "short": "A bit of both"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Salamis and Plataea: The Greek Victory",
+   "week": 22,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Salamis and Plataea: The Greek Victory"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-main.png",
+       "label": "Main map · Salamis and Plataea",
+       "caption": "Find the island of Salamis just off the coast of Athens. The strait between the island and the mainland was narrow. Thebes and the plain of Boeotia, where Plataea lies, are to the north.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Mycale lies far to the east, beyond the edge of the map."
+      }
+     ]
+    },
+    {
+     "name": "Athens Burns to Plataea",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Themistocles sends Xerxes a secret message.",
+       "short": "Themistocles sends Xerxes a"
+      },
+      {
+       "type": "moment",
+       "text": "The Greek hoplites break the Persian line at Plataea (479 BC).",
+       "short": "The Greek hoplites break"
+      },
+      {
+       "type": "moment",
+       "text": "Xerxes goes home and leaves a strong army behind.",
+       "short": "Xerxes goes home and"
+      },
+      {
+       "type": "moment",
+       "text": "The Athenians leave their city, and the Persians burn the Acropolis.",
+       "short": "The Athenians leave their"
+      },
+      {
+       "type": "moment",
+       "text": "Persian ships move into the strait during the night.",
+       "short": "Persian ships move into"
+      },
+      {
+       "type": "moment",
+       "text": "The Greeks attack in the morning (September 480 BC).",
+       "short": "The Greeks attack in"
+      }
+     ]
+    },
+    {
+     "name": "What Helped and What Hurt",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Helped the Greeks win"
+      },
+      {
+       "type": "sign",
+       "label": "Held the Greeks back"
+      },
+      {
+       "type": "moment",
+       "text": "A few good leaders",
+       "short": "A few good leaders"
+      },
+      {
+       "type": "moment",
+       "text": "Cities that stayed out of the fight",
+       "short": "Cities that stayed out"
+      },
+      {
+       "type": "moment",
+       "text": "Fear of a common enemy",
+       "short": "Fear of a common"
+      },
+      {
+       "type": "moment",
+       "text": "Many cities sided with Persia",
+       "short": "Many cities sided with"
+      },
+      {
+       "type": "moment",
+       "text": "Quarrels that never stopped",
+       "short": "Quarrels that never stopped"
+      },
+      {
+       "type": "moment",
+       "text": "Athens, with the largest fleet",
+       "short": "Athens with the largest"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Wise: safety matters more",
+       "short": "Wise safety matters more"
+      },
+      {
+       "type": "moment",
+       "text": "Hard to say: people wanted their share",
+       "short": "Hard to say people"
+      },
+      {
+       "type": "moment",
+       "text": "It depends on how real the danger is",
+       "short": "It depends on how"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

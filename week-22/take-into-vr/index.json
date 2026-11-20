@@ -1,0 +1,264 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 22,
+   "lesson": 1,
+   "title": "The 300 Spartans at Thermopylae",
+   "folder": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae",
+   "combined": {
+    "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Lesson 1 - all cards.pdf",
+    "bytes": 2910434
+   },
+   "files": [
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Maps and Pictures/01 - Main map Xerxes' Route into Greece.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Maps and Pictures/01 - Main map Xerxes' Route into Greece.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Xerxes' Route into Greece",
+     "bytes": 2096649
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Maps and Pictures/02 - Thermopylae today.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Maps and Pictures/02 - Thermopylae today.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Thermopylae today",
+     "bytes": 823419
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/QUICK CHECK-IN/01 - Moment 1 - Food and water every.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/QUICK CHECK-IN/01 - Moment 1 - Food and water every.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Food and water every single day",
+     "bytes": 18752
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/QUICK CHECK-IN/02 - Moment 2 - Roads and bridges.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/QUICK CHECK-IN/02 - Moment 2 - Roads and bridges.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Roads and bridges",
+     "bytes": 18662
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/QUICK CHECK-IN/03 - Moment 3 - Ships to carry supplies.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/QUICK CHECK-IN/03 - Moment 3 - Ships to carry supplies.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Ships to carry supplies along the coast",
+     "bytes": 18909
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/01 - Sign - A defeat.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/01 - Sign - A defeat.jpg",
+     "activity": "Victory, Defeat, or Both?",
+     "label": "A defeat",
+     "bytes": 20227
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/02 - Sign - Mixed.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/02 - Sign - Mixed.jpg",
+     "activity": "Victory, Defeat, or Both?",
+     "label": "Mixed",
+     "bytes": 20413
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/03 - Sign - A victory.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/03 - Sign - A victory.jpg",
+     "activity": "Victory, Defeat, or Both?",
+     "label": "A victory",
+     "bytes": 20075
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/04 - Moment 1 - The Greeks held the.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/04 - Moment 1 - The Greeks held the.jpg",
+     "activity": "Victory, Defeat, or Both?",
+     "label": "The Greeks held the pass to the end.",
+     "bytes": 18468
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/05 - Moment 2 - The stand gave time.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/05 - Moment 2 - The stand gave time.jpg",
+     "activity": "Victory, Defeat, or Both?",
+     "label": "The stand gave time to evacuate Athens and prepare the fleet.",
+     "bytes": 20182
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/06 - Moment 3 - The sea battle at.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/06 - Moment 3 - The sea battle at.jpg",
+     "activity": "Victory, Defeat, or Both?",
+     "label": "The sea battle at Artemisium.",
+     "bytes": 20038
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/07 - Moment 4 - The story later Greeks.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Victory, Defeat, or Both/07 - Moment 4 - The story later Greeks.jpg",
+     "activity": "Victory, Defeat, or Both?",
+     "label": "The story later Greeks told to inspire courage.",
+     "bytes": 19129
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Your View/01 - Moment 1 - The same both chose.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Your View/01 - Moment 1 - The same both chose.jpg",
+     "activity": "Your View",
+     "label": "The same: both chose to die for lasting fame",
+     "bytes": 19770
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Your View/02 - Moment 2 - Different Leonidas stayed for.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Your View/02 - Moment 2 - Different Leonidas stayed for.jpg",
+     "activity": "Your View",
+     "label": "Different: Leonidas stayed for others",
+     "bytes": 18995
+    },
+    {
+     "path": "Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Your View/03 - Moment 3 - A bit of both.pdf",
+     "thumb": "thumbs/Week 22/Lesson 1 - The 300 Spartans at Thermopylae/Your View/03 - Moment 3 - A bit of both.jpg",
+     "activity": "Your View",
+     "label": "A bit of both",
+     "bytes": 18797
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 22,
+   "lesson": 2,
+   "title": "Salamis and Plataea: The Greek Victory",
+   "folder": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory",
+   "combined": {
+    "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Lesson 2 - all cards.pdf",
+    "bytes": 1434542
+   },
+   "files": [
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Maps and Pictures/01 - Main map Salamis and Plataea.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Maps and Pictures/01 - Main map Salamis and Plataea.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Salamis and Plataea",
+     "bytes": 1416999
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/01 - Moment 1 - Themistocles sends Xerxes a.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/01 - Moment 1 - Themistocles sends Xerxes a.jpg",
+     "activity": "Athens Burns to Plataea",
+     "label": "Themistocles sends Xerxes a secret message.",
+     "bytes": 19932
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/02 - Moment 2 - The Greek hoplites break.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/02 - Moment 2 - The Greek hoplites break.jpg",
+     "activity": "Athens Burns to Plataea",
+     "label": "The Greek hoplites break the Persian line at Plataea (479 BC).",
+     "bytes": 20870
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/03 - Moment 3 - Xerxes goes home and.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/03 - Moment 3 - Xerxes goes home and.jpg",
+     "activity": "Athens Burns to Plataea",
+     "label": "Xerxes goes home and leaves a strong army behind.",
+     "bytes": 20546
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/04 - Moment 4 - The Athenians leave their.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/04 - Moment 4 - The Athenians leave their.jpg",
+     "activity": "Athens Burns to Plataea",
+     "label": "The Athenians leave their city, and the Persians burn the Acropolis.",
+     "bytes": 20278
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/05 - Moment 5 - Persian ships move into.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/05 - Moment 5 - Persian ships move into.jpg",
+     "activity": "Athens Burns to Plataea",
+     "label": "Persian ships move into the strait during the night.",
+     "bytes": 19797
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/06 - Moment 6 - The Greeks attack in.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Athens Burns to Plataea/06 - Moment 6 - The Greeks attack in.jpg",
+     "activity": "Athens Burns to Plataea",
+     "label": "The Greeks attack in the morning (September 480 BC).",
+     "bytes": 21399
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/01 - Sign - Helped the Greeks win.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/01 - Sign - Helped the Greeks win.jpg",
+     "activity": "What Helped and What Hurt",
+     "label": "Helped the Greeks win",
+     "bytes": 18757
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/02 - Sign - Held the Greeks back.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/02 - Sign - Held the Greeks back.jpg",
+     "activity": "What Helped and What Hurt",
+     "label": "Held the Greeks back",
+     "bytes": 19305
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/03 - Moment 1 - A few good leaders.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/03 - Moment 1 - A few good leaders.jpg",
+     "activity": "What Helped and What Hurt",
+     "label": "A few good leaders",
+     "bytes": 19019
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/04 - Moment 2 - Cities that stayed out.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/04 - Moment 2 - Cities that stayed out.jpg",
+     "activity": "What Helped and What Hurt",
+     "label": "Cities that stayed out of the fight",
+     "bytes": 18956
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/05 - Moment 3 - Fear of a common.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/05 - Moment 3 - Fear of a common.jpg",
+     "activity": "What Helped and What Hurt",
+     "label": "Fear of a common enemy",
+     "bytes": 19142
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/06 - Moment 4 - Many cities sided with.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/06 - Moment 4 - Many cities sided with.jpg",
+     "activity": "What Helped and What Hurt",
+     "label": "Many cities sided with Persia",
+     "bytes": 19244
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/07 - Moment 5 - Quarrels that never stopped.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/07 - Moment 5 - Quarrels that never stopped.jpg",
+     "activity": "What Helped and What Hurt",
+     "label": "Quarrels that never stopped",
+     "bytes": 19307
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/08 - Moment 6 - Athens with the largest.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/What Helped and What Hurt/08 - Moment 6 - Athens with the largest.jpg",
+     "activity": "What Helped and What Hurt",
+     "label": "Athens, with the largest fleet",
+     "bytes": 19255
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Your View/01 - Moment 1 - Wise safety matters more.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Your View/01 - Moment 1 - Wise safety matters more.jpg",
+     "activity": "Your View",
+     "label": "Wise: safety matters more",
+     "bytes": 18847
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Your View/02 - Moment 2 - Hard to say people.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Your View/02 - Moment 2 - Hard to say people.jpg",
+     "activity": "Your View",
+     "label": "Hard to say: people wanted their share",
+     "bytes": 18710
+    },
+    {
+     "path": "Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Your View/03 - Moment 3 - It depends on how.pdf",
+     "thumb": "thumbs/Week 22/Lesson 2 - Salamis and Plataea The Greek Victory/Your View/03 - Moment 3 - It depends on how.jpg",
+     "activity": "Your View",
+     "label": "It depends on how real the danger is",
+     "bytes": 18794
+    }
+   ]
+  }
+ ]
+}

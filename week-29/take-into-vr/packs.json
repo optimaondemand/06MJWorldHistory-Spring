@@ -1,0 +1,245 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "The Legion and the Conquest of Italy",
+   "week": 29,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "The Legion and the Conquest of Italy"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · Rome and Italy",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Places and roads are approximate."
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Go home to my farm",
+       "short": "Go home to my"
+      },
+      {
+       "type": "moment",
+       "text": "Keep the power a little longer, to be safe",
+       "short": "Keep the power a"
+      },
+      {
+       "type": "moment",
+       "text": "Ask the Senate what it wants",
+       "short": "Ask the Senate what"
+      }
+     ]
+    },
+    {
+     "name": "Inside the Legion",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The farmer-soldier"
+      },
+      {
+       "type": "sign",
+       "label": "Heavy javelins"
+      },
+      {
+       "type": "sign",
+       "label": "Short sword"
+      },
+      {
+       "type": "sign",
+       "label": "Maniples"
+      },
+      {
+       "type": "sign",
+       "label": "Camp ditch and wall"
+      }
+     ]
+    },
+    {
+     "name": "After the Victory",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Destroy their city and rule them harshly",
+       "short": "Destroy their city and"
+      },
+      {
+       "type": "moment",
+       "text": "Make them allies, who keep their government but send soldiers to Rome",
+       "short": "Make them allies who"
+      }
+     ]
+    },
+    {
+     "name": "Rome Grows in Italy",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Pyrrhus crosses the sea with elephants",
+       "short": "Pyrrhus crosses the sea"
+      },
+      {
+       "type": "moment",
+       "text": "The Gauls burn much of Rome",
+       "short": "The Gauls burn much"
+      },
+      {
+       "type": "moment",
+       "text": "The Appian Way is begun",
+       "short": "The Appian Way is"
+      },
+      {
+       "type": "moment",
+       "text": "A farmer is called from his plow to lead Rome",
+       "short": "A farmer is called"
+      },
+      {
+       "type": "moment",
+       "text": "Nothing in Italy can stand against Rome",
+       "short": "Nothing in Italy can"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Rome and Carthage: The First Punic War",
+   "week": 29,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Rome and Carthage: The First Punic War"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-route.png",
+       "label": "Main map · Rome and Carthage",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Places are approximate."
+      }
+     ]
+    },
+    {
+     "name": "Two Powers at the Start",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Carthage"
+      },
+      {
+       "type": "sign",
+       "label": "Rome"
+      },
+      {
+       "type": "moment",
+       "text": "Most of its soldiers were hired from many lands.",
+       "short": "Most of its soldiers"
+      },
+      {
+       "type": "moment",
+       "text": "A stubborn people who did not like to give up.",
+       "short": "A stubborn people who"
+      },
+      {
+       "type": "moment",
+       "text": "Almost no ships.",
+       "short": "Almost no ships"
+      },
+      {
+       "type": "moment",
+       "text": "A big army that fought on land.",
+       "short": "A big army that"
+      },
+      {
+       "type": "moment",
+       "text": "The best navy in the western Mediterranean.",
+       "short": "The best navy in"
+      },
+      {
+       "type": "moment",
+       "text": "Plenty of gold.",
+       "short": "Plenty of gold"
+      }
+     ]
+    },
+    {
+     "name": "Twenty-Three Years",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The Romans copy a captured warship and build about a hundred ships.",
+       "short": "The Romans copy a"
+      },
+      {
+       "type": "moment",
+       "text": "Rome votes to help Messana, and the war begins (264 BC).",
+       "short": "Rome votes to help"
+      },
+      {
+       "type": "moment",
+       "text": "Rome wins its first naval victory at Mylae (260 BC).",
+       "short": "Rome wins its first"
+      },
+      {
+       "type": "moment",
+       "text": "Regulus lands in Africa and is beaten (256 BC).",
+       "short": "Regulus lands in Africa"
+      },
+      {
+       "type": "moment",
+       "text": "The new fleet crushes Carthage at the Aegates Islands (241 BC).",
+       "short": "The new fleet crushes"
+      },
+      {
+       "type": "moment",
+       "text": "Rich Romans lend money for a new fleet.",
+       "short": "Rich Romans lend money"
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "It was unfair, because Carthage had fought honorably",
+       "short": "It was unfair because"
+      },
+      {
+       "type": "moment",
+       "text": "It was smart for Rome, even if it was not fair",
+       "short": "It was smart for"
+      },
+      {
+       "type": "moment",
+       "text": "I am torn",
+       "short": "I am torn"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

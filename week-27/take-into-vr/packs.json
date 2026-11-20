@@ -1,0 +1,225 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "The Conqueror and His Limits",
+   "week": 27,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "The Conqueror and His Limits"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · From Persepolis to the Indus",
+       "caption": "Follow the red line east from Babylon. Alexander marched over three thousand miles from home before his army would go no farther.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The line of march is approximate."
+      }
+     ]
+    },
+    {
+     "name": "Persian Lands, Persian Rulers",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Darius"
+      },
+      {
+       "type": "sign",
+       "label": "Bessus"
+      },
+      {
+       "type": "sign",
+       "label": "Roxana"
+      }
+     ]
+    },
+    {
+     "name": "Bow to the King?",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Bow low, as the Persians do",
+       "short": "Bow low as the"
+      },
+      {
+       "type": "moment",
+       "text": "Refuse, because a bow like that is for gods",
+       "short": "Refuse because a bow"
+      }
+     ]
+    },
+    {
+     "name": "The End of a Conquest",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The palace at Persepolis is burned",
+       "short": "The palace at Persepolis"
+      },
+      {
+       "type": "moment",
+       "text": "Alexander defeats King Porus at the Indus River",
+       "short": "Alexander defeats King Porus"
+      },
+      {
+       "type": "moment",
+       "text": "Alexander dies in Babylon",
+       "short": "Alexander dies in Babylon"
+      },
+      {
+       "type": "moment",
+       "text": "Alexander kills Cleitus at a drinking party",
+       "short": "Alexander kills Cleitus at"
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Yes, they were right"
+      },
+      {
+       "type": "sign",
+       "label": "No, they owed him their loyalty"
+      },
+      {
+       "type": "sign",
+       "label": "Each side had reached a limit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "The Hellenistic World: Greek Cities in Asia",
+   "week": 27,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "The Hellenistic World: Greek Cities in Asia"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-shepherd-diadochi.jpg",
+       "label": "Main map · The Kingdoms of the Successors",
+       "caption": "The map on the left shows the successor kingdoms soon after 301 BC. The map on the right shows the same lands about a hundred years later. Compare the borders. Which kingdoms grew, and which shrank?",
+       "credit": "Map: William R. Shepherd, The Historical Atlas, 1911, pp. 18-19, lower maps; courtesy of the University of Texas Libraries (Perry-Castañeda Library Map Collection). Wikimedia Commons, commons.wikimedia.org/wiki/File:Shepherd-c-018-019.jpg, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "l2-map-places.png",
+       "label": "Where the places are",
+       "caption": "The lands and cities named in this lesson.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      }
+     ]
+    },
+    {
+     "name": "Greek or Local?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Stayed Greek"
+      },
+      {
+       "type": "sign",
+       "label": "Stayed local"
+      },
+      {
+       "type": "moment",
+       "text": "The laws most people lived by.",
+       "short": "The laws most people"
+      },
+      {
+       "type": "moment",
+       "text": "The languages most people spoke at home.",
+       "short": "The languages most people"
+      },
+      {
+       "type": "moment",
+       "text": "The gods most people prayed to.",
+       "short": "The gods most people"
+      },
+      {
+       "type": "moment",
+       "text": "The kings who ruled.",
+       "short": "The kings who ruled"
+      },
+      {
+       "type": "moment",
+       "text": "The language of government.",
+       "short": "The language of government"
+      },
+      {
+       "type": "moment",
+       "text": "The cities where Greek settlers lived.",
+       "short": "The cities where Greek"
+      }
+     ]
+    },
+    {
+     "name": "How Greek Spread",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A merchant can do business in Greek from Egypt to Bactria",
+       "short": "A merchant can do"
+      },
+      {
+       "type": "moment",
+       "text": "Greek becomes the common language of trade",
+       "short": "Greek becomes the common"
+      },
+      {
+       "type": "moment",
+       "text": "Greek soldiers and settlers move into the new cities",
+       "short": "Greek soldiers and settlers"
+      },
+      {
+       "type": "moment",
+       "text": "They build theaters, marketplaces, and gymnasiums",
+       "short": "They build theaters marketplaces"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A gift"
+      },
+      {
+       "type": "sign",
+       "label": "A conquest"
+      },
+      {
+       "type": "sign",
+       "label": "Both"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

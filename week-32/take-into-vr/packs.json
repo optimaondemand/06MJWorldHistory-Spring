@@ -1,0 +1,245 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Spartacus, Pompey, and the First Triumvirate",
+   "week": 32,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Spartacus, Pompey, and the First Triumvirate"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-places.png",
+       "label": "Main map · Italy and the East",
+       "caption": "The upper map shows Syria and Jerusalem at the eastern end of the Mediterranean Sea. The lower map is a closer view of western Italy, with Rome, Capua and Mount Vesuvius.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Afraid"
+      },
+      {
+       "type": "sign",
+       "label": "Sure that Rome will crush them"
+      },
+      {
+       "type": "sign",
+       "label": "Curious about what they want"
+      }
+     ]
+    },
+    {
+     "name": "Two Generals",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Crassus"
+      },
+      {
+       "type": "sign",
+       "label": "Pompey"
+      },
+      {
+       "type": "moment",
+       "text": "Cleared the pirates from the seas in roughly a quarter of a year.",
+       "short": "Cleared the pirates from"
+      },
+      {
+       "type": "moment",
+       "text": "Said to be the richest man in Rome.",
+       "short": "Said to be the"
+      },
+      {
+       "type": "moment",
+       "text": "Was called \"the Great.\"",
+       "short": "Was called the Great"
+      },
+      {
+       "type": "moment",
+       "text": "Took eight legions to trap the rebels.",
+       "short": "Took eight legions to"
+      }
+     ]
+    },
+    {
+     "name": "From Slave Revolt to Secret Pact",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Crassus takes command and ends the revolt",
+       "short": "Crassus takes command and"
+      },
+      {
+       "type": "moment",
+       "text": "Three men make a private pact",
+       "short": "Three men make a"
+      },
+      {
+       "type": "moment",
+       "text": "Pirates are swept from the sea",
+       "short": "Pirates are swept from"
+      },
+      {
+       "type": "moment",
+       "text": "Gladiators break out of a school at Capua",
+       "short": "Gladiators break out of"
+      },
+      {
+       "type": "moment",
+       "text": "Cicero exposes a plot to seize Rome",
+       "short": "Cicero exposes a plot"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Yes, they wanted their freedom",
+       "short": "Yes they wanted their"
+      },
+      {
+       "type": "moment",
+       "text": "It was understandable but dangerous",
+       "short": "It was understandable but"
+      },
+      {
+       "type": "moment",
+       "text": "It is hard to judge from Roman writers",
+       "short": "It is hard to"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Caesar in Gaul",
+   "week": 32,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Caesar in Gaul"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-places.png",
+       "label": "Main map · Gaul, Britain, and the East",
+       "caption": "Gaul, the Rhine, Britain and Alesia are in the northwest. Carrhae and Parthia lie far to the east, in the lower right corner.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData. Rhine: Natural Earth. Both public domain."
+      }
+     ]
+    },
+    {
+     "name": "Caesar's Gamble",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Take the governorship of Gaul"
+      },
+      {
+       "type": "sign",
+       "label": "Stay in Rome"
+      }
+     ]
+    },
+    {
+     "name": "Caesar in Gaul",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Caesar surrounds the hill fortress of Alesia",
+       "short": "Caesar surrounds the hill"
+      },
+      {
+       "type": "moment",
+       "text": "Gaul is conquered",
+       "short": "Gaul is conquered"
+      },
+      {
+       "type": "moment",
+       "text": "His engineers bridge the Rhine in ten days",
+       "short": "His engineers bridge the"
+      },
+      {
+       "type": "moment",
+       "text": "Vercingetorix unites many tribes",
+       "short": "Vercingetorix unites many tribes"
+      },
+      {
+       "type": "moment",
+       "text": "Caesar stops the Helvetii",
+       "short": "Caesar stops the Helvetii"
+      }
+     ]
+    },
+    {
+     "name": "Two Roads to Different Ends",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What Gaul became"
+      },
+      {
+       "type": "sign",
+       "label": "What Crassus met"
+      },
+      {
+       "type": "moment",
+       "text": "The general was killed.",
+       "short": "The general was killed"
+      },
+      {
+       "type": "moment",
+       "text": "Roads and towns were built.",
+       "short": "Roads and towns were"
+      },
+      {
+       "type": "moment",
+       "text": "The people took up Latin.",
+       "short": "The people took up"
+      },
+      {
+       "type": "moment",
+       "text": "In time, it became a Roman land.",
+       "short": "In time it became"
+      },
+      {
+       "type": "moment",
+       "text": "An army was destroyed in the desert.",
+       "short": "An army was destroyed"
+      },
+      {
+       "type": "moment",
+       "text": "Horse archers rode circles around the foot soldiers.",
+       "short": "Horse archers rode circles"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

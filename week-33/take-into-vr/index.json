@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 33,
+   "lesson": 1,
+   "title": "Crossing the Rubicon",
+   "folder": "Week 33/Lesson 1 - Crossing the Rubicon",
+   "combined": {
+    "path": "Week 33/Lesson 1 - Crossing the Rubicon/Lesson 1 - all cards.pdf",
+    "bytes": 1431383
+   },
+   "files": [
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/Maps and Pictures/01 - Main map The Civil War, 49 to 45 BC.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/Maps and Pictures/01 - Main map The Civil War, 49 to 45 BC.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · The Civil War, 49 to 45 BC",
+     "bytes": 1418014
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/The Senate's Order/01 - Sign - Obey, and go home without the army.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/The Senate's Order/01 - Sign - Obey, and go home without the army.jpg",
+     "activity": "The Senate's Order",
+     "label": "Obey, and go home without the army",
+     "bytes": 20372
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/The Senate's Order/02 - Sign - Lead a legion over the Rubicon.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/The Senate's Order/02 - Sign - Lead a legion over the Rubicon.jpg",
+     "activity": "The Senate's Order",
+     "label": "Lead a legion over the Rubicon",
+     "bytes": 19764
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/01 - Sign - Caesar's own book.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/01 - Sign - Caesar's own book.jpg",
+     "activity": "Two Tellings of the Same Crossing",
+     "label": "Caesar's own book",
+     "bytes": 20313
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/02 - Sign - Plutarch.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/02 - Sign - Plutarch.jpg",
+     "activity": "Two Tellings of the Same Crossing",
+     "label": "Plutarch",
+     "bytes": 20513
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/03 - Moment 1 - Says he acted for.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/03 - Moment 1 - Says he acted for.jpg",
+     "activity": "Two Tellings of the Same Crossing",
+     "label": "Says he acted for his own honor and for the tribunes.",
+     "bytes": 20210
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/04 - Moment 2 - Wrote about years later.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/04 - Moment 2 - Wrote about years later.jpg",
+     "activity": "Two Tellings of the Same Crossing",
+     "label": "Wrote about 150 years later.",
+     "bytes": 19349
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/05 - Moment 3 - Tells it as a.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/05 - Moment 3 - Tells it as a.jpg",
+     "activity": "Two Tellings of the Same Crossing",
+     "label": "Tells it as a risky throw of the dice.",
+     "bytes": 19508
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/06 - Moment 4 - Was written by the.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/06 - Moment 4 - Was written by the.jpg",
+     "activity": "Two Tellings of the Same Crossing",
+     "label": "Was written by the man who made the crossing.",
+     "bytes": 20246
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/07 - Moment 5 - Shows Caesar hesitating for.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/Two Tellings of the Same Crossing/07 - Moment 5 - Shows Caesar hesitating for.jpg",
+     "activity": "Two Tellings of the Same Crossing",
+     "label": "Shows Caesar hesitating for a long time before he crossed.",
+     "bytes": 20665
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/01 - Moment 1 - Caesar puts Cleopatra on.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/01 - Moment 1 - Caesar puts Cleopatra on.jpg",
+     "activity": "From the Rubicon to Munda",
+     "label": "Caesar puts Cleopatra on the throne of Egypt.",
+     "bytes": 19371
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/02 - Moment 2 - Caesar crosses the Rubicon.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/02 - Moment 2 - Caesar crosses the Rubicon.jpg",
+     "activity": "From the Rubicon to Munda",
+     "label": "Caesar crosses the Rubicon with one legion.",
+     "bytes": 20801
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/03 - Moment 3 - Caesar beats the Pompeian.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/03 - Moment 3 - Caesar beats the Pompeian.jpg",
+     "activity": "From the Rubicon to Munda",
+     "label": "Caesar beats the Pompeian army at Thapsus.",
+     "bytes": 20154
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/04 - Moment 4 - Caesar beats Pompey at.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/04 - Moment 4 - Caesar beats Pompey at.jpg",
+     "activity": "From the Rubicon to Munda",
+     "label": "Caesar beats Pompey at Pharsalus.",
+     "bytes": 20378
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/05 - Moment 5 - Caesar crushes the last.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/05 - Moment 5 - Caesar crushes the last.jpg",
+     "activity": "From the Rubicon to Munda",
+     "label": "Caesar crushes the last Pompeian army at Munda.",
+     "bytes": 20498
+    },
+    {
+     "path": "Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/06 - Moment 6 - The Senate orders Caesar.pdf",
+     "thumb": "thumbs/Week 33/Lesson 1 - Crossing the Rubicon/From the Rubicon to Munda/06 - Moment 6 - The Senate orders Caesar.jpg",
+     "activity": "From the Rubicon to Munda",
+     "label": "The Senate orders Caesar to give up his army.",
+     "bytes": 19807
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 33,
+   "lesson": 2,
+   "title": "Dictator for Life and the Ides of March",
+   "folder": "Week 33/Lesson 2 - Dictator for Life and the Ides of March",
+   "combined": {
+    "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Lesson 2 - all cards.pdf",
+    "bytes": 1564821
+   },
+   "files": [
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Maps and Pictures/01 - Main map Caesar's World.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Maps and Pictures/01 - Main map Caesar's World.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Caesar's World",
+     "bytes": 1447408
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Maps and Pictures/02 - The Forum.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Maps and Pictures/02 - The Forum.jpg",
+     "activity": "Maps and Pictures",
+     "label": "The Forum",
+     "bytes": 126737
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/01 - Sign - Caesar's mercy and reforms.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/01 - Sign - Caesar's mercy and reforms.jpg",
+     "activity": "Mercy and Power",
+     "label": "Caesar's mercy and reforms",
+     "bytes": 20330
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/02 - Sign - Caesar's grasp for power.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/02 - Sign - Caesar's grasp for power.jpg",
+     "activity": "Mercy and Power",
+     "label": "Caesar's grasp for power",
+     "bytes": 20072
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/03 - Moment 1 - Was named dictator for.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/03 - Moment 1 - Was named dictator for.jpg",
+     "activity": "Mercy and Power",
+     "label": "Was named dictator for life.",
+     "bytes": 19435
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/04 - Moment 2 - Reformed the calendar to.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/04 - Moment 2 - Reformed the calendar to.jpg",
+     "activity": "Mercy and Power",
+     "label": "Reformed the calendar to 365 days.",
+     "bytes": 20196
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/05 - Moment 3 - Was honored with statues.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/05 - Moment 3 - Was honored with statues.jpg",
+     "activity": "Mercy and Power",
+     "label": "Was honored with statues, a golden seat, and a purple robe of his own.",
+     "bytes": 20178
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/06 - Moment 4 - The Senate voted a.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/06 - Moment 4 - The Senate voted a.jpg",
+     "activity": "Mercy and Power",
+     "label": "The Senate voted a temple to his mercy.",
+     "bytes": 19758
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/07 - Moment 5 - Forgave nearly all who.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Mercy and Power/07 - Moment 5 - Forgave nearly all who.jpg",
+     "activity": "Mercy and Power",
+     "label": "Forgave nearly all who had fought against him.",
+     "bytes": 20415
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/01 - Sign - Helped Rome.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/01 - Sign - Helped Rome.jpg",
+     "activity": "Helpful or Worrying?",
+     "label": "Helped Rome",
+     "bytes": 19394
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/02 - Sign - Mixed.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/02 - Sign - Mixed.jpg",
+     "activity": "Helpful or Worrying?",
+     "label": "Mixed",
+     "bytes": 19778
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/03 - Sign - Worried old Romans.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/03 - Sign - Worried old Romans.jpg",
+     "activity": "Helpful or Worrying?",
+     "label": "Worried old Romans",
+     "bytes": 19825
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/04 - Moment 1 - A new calendar with.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/04 - Moment 1 - A new calendar with.jpg",
+     "activity": "Helpful or Worrying?",
+     "label": "A new calendar with 365 days and an extra day every fourth year.",
+     "bytes": 21774
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/05 - Moment 2 - A golden chair statues.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/05 - Moment 2 - A golden chair statues.jpg",
+     "activity": "Helpful or Worrying?",
+     "label": "A golden chair, statues, and a purple robe.",
+     "bytes": 19816
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/06 - Moment 3 - A much larger Senate.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/06 - Moment 3 - A much larger Senate.jpg",
+     "activity": "Helpful or Worrying?",
+     "label": "A much larger Senate, with leading men from Gaul and the provinces.",
+     "bytes": 21403
+    },
+    {
+     "path": "Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/07 - Moment 4 - Becoming dictator for life.pdf",
+     "thumb": "thumbs/Week 33/Lesson 2 - Dictator for Life and the Ides of March/Helpful or Worrying/07 - Moment 4 - Becoming dictator for life.jpg",
+     "activity": "Helpful or Worrying?",
+     "label": "Becoming dictator for life.",
+     "bytes": 19473
+    }
+   ]
+  }
+ ]
+}

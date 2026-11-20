@@ -1,0 +1,238 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Philip II and the Macedonian Machine",
+   "week": 26,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Philip II and the Macedonian Machine"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · Macedonia and the Greek Cities",
+       "caption": "Macedonia lay north of the Greek cities. Philip moved south one step at a time: east to Amphipolis, then Thessaly, and last Boeotia, where he beat Athens and Thebes.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      }
+     ]
+    },
+    {
+     "name": "How Philip Grew",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Army"
+      },
+      {
+       "type": "sign",
+       "label": "Gold"
+      },
+      {
+       "type": "sign",
+       "label": "Diplomacy"
+      },
+      {
+       "type": "moment",
+       "text": "He married into other royal families.",
+       "short": "He married into other"
+      },
+      {
+       "type": "moment",
+       "text": "The mines paid for coins and wages.",
+       "short": "The mines paid for"
+      },
+      {
+       "type": "moment",
+       "text": "Farmers called out when needed became soldiers who trained all year and got paid.",
+       "short": "Farmers called out when"
+      },
+      {
+       "type": "moment",
+       "text": "It was said he paid bribes to win cities.",
+       "short": "It was said he"
+      },
+      {
+       "type": "moment",
+       "text": "The foot soldiers carried a spear more than twelve feet long.",
+       "short": "The foot soldiers carried"
+      },
+      {
+       "type": "moment",
+       "text": "He captured a city that stood near gold mines.",
+       "short": "He captured a city"
+      },
+      {
+       "type": "moment",
+       "text": "Sons of nobles rode beside the pike line to strike the weak spot.",
+       "short": "Sons of nobles rode"
+      },
+      {
+       "type": "moment",
+       "text": "He made treaties with other rulers.",
+       "short": "He made treaties with"
+      }
+     ]
+    },
+    {
+     "name": "Philip's Rise",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A bodyguard kills Philip",
+       "short": "A bodyguard kills Philip"
+      },
+      {
+       "type": "moment",
+       "text": "Philip takes charge of Macedonia",
+       "short": "Philip takes charge of"
+      },
+      {
+       "type": "moment",
+       "text": "The Greek states meet at Corinth and agree to follow Philip",
+       "short": "The Greek states meet"
+      },
+      {
+       "type": "moment",
+       "text": "The armies meet at Chaeronea",
+       "short": "The armies meet at"
+      },
+      {
+       "type": "moment",
+       "text": "Demosthenes gives the First Philippic",
+       "short": "Demosthenes gives the First"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Alexander Invades Persia",
+   "week": 26,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Alexander Invades Persia"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-route.png",
+       "label": "Main map · Alexander's Road Through the Persian Empire",
+       "caption": "The red line shows Alexander's route. Follow it from Asia Minor down the coast to Egypt, then east to Babylon.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The route is approximate."
+      }
+     ]
+    },
+    {
+     "name": "The First Steps",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Alexander leads about forty thousand men across the Hellespont (334 BC).",
+       "short": "Alexander leads about forty"
+      },
+      {
+       "type": "moment",
+       "text": "Philip dies, and Alexander becomes king (336 BC).",
+       "short": "Philip dies and Alexander"
+      },
+      {
+       "type": "moment",
+       "text": "Thebes revolts, and Alexander destroys the city (335 BC).",
+       "short": "Thebes revolts and Alexander"
+      },
+      {
+       "type": "moment",
+       "text": "At the Granicus River, Alexander charges across and the Persians break and run.",
+       "short": "At the Granicus River"
+      },
+      {
+       "type": "moment",
+       "text": "The Greek cities of Ionia are freed, and Sardis opens its gates.",
+       "short": "The Greek cities of"
+      }
+     ]
+    },
+    {
+     "name": "After Issus",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Chase Darius at once",
+       "short": "Chase Darius at once"
+      },
+      {
+       "type": "moment",
+       "text": "Go south along the coast and take the port cities",
+       "short": "Go south along the"
+      }
+     ]
+    },
+    {
+     "name": "Three Battles",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Granicus"
+      },
+      {
+       "type": "sign",
+       "label": "Issus"
+      },
+      {
+       "type": "sign",
+       "label": "Gaugamela"
+      },
+      {
+       "type": "moment",
+       "text": "Alexander led his horsemen in a wedge.",
+       "short": "Alexander led his horsemen"
+      },
+      {
+       "type": "moment",
+       "text": "Alexander charged straight across a river.",
+       "short": "Alexander charged straight across"
+      },
+      {
+       "type": "moment",
+       "text": "Their large army had no room to spread out.",
+       "short": "Their large army had"
+      },
+      {
+       "type": "moment",
+       "text": "Darius chose a wide, flat plain.",
+       "short": "Darius chose a wide"
+      },
+      {
+       "type": "moment",
+       "text": "Darius came out with a huge army to meet him.",
+       "short": "Darius came out with"
+      },
+      {
+       "type": "moment",
+       "text": "The Greek cities of Ionia were freed soon after.",
+       "short": "The Greek cities of"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

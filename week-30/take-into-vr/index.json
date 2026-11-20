@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 30,
+   "lesson": 1,
+   "title": "Hannibal Crosses the Alps",
+   "folder": "Week 30/Lesson 1 - Hannibal Crosses the Alps",
+   "combined": {
+    "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/Lesson 1 - all cards.pdf",
+    "bytes": 1493747
+   },
+   "files": [
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/Maps and Pictures/01 - Main map Hannibal's March.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/Maps and Pictures/01 - Main map Hannibal's March.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Hannibal's March",
+     "bytes": 1483338
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/01 - Moment 1 - The Romans are trapped.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/01 - Moment 1 - The Romans are trapped.jpg",
+     "activity": "Hannibal in Italy",
+     "label": "The Romans are trapped at the Trebia River",
+     "bytes": 20083
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/02 - Moment 2 - The army crosses the.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/02 - Moment 2 - The army crosses the.jpg",
+     "activity": "Hannibal in Italy",
+     "label": "The army crosses the Alps",
+     "bytes": 19966
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/03 - Moment 3 - Hannibal attacks from the.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/03 - Moment 3 - Hannibal attacks from the.jpg",
+     "activity": "Hannibal in Italy",
+     "label": "Hannibal attacks from the hills at Lake Trasimene",
+     "bytes": 20017
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/04 - Moment 4 - Hannibal leaves Spain with.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/04 - Moment 4 - Hannibal leaves Spain with.jpg",
+     "activity": "Hannibal in Italy",
+     "label": "Hannibal leaves Spain with his army",
+     "bytes": 20492
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/05 - Moment 5 - The Romans are caught.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/Hannibal in Italy/05 - Moment 5 - The Romans are caught.jpg",
+     "activity": "Hannibal in Italy",
+     "label": "The Romans are caught in a pocket at Cannae",
+     "bytes": 20450
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/01 - Moment 1 - Romes strongest troops in.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/01 - Moment 1 - Romes strongest troops in.jpg",
+     "activity": "The Trap at Cannae",
+     "label": "Rome's strongest troops, in the center",
+     "bytes": 19602
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/02 - Moment 2 - Hannibals weaker troops in.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/02 - Moment 2 - Hannibals weaker troops in.jpg",
+     "activity": "The Trap at Cannae",
+     "label": "Hannibal's weaker troops, in the center",
+     "bytes": 20289
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/03 - Moment 3 - Hannibals best infantry on.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/03 - Moment 3 - Hannibals best infantry on.jpg",
+     "activity": "The Trap at Cannae",
+     "label": "Hannibal's best infantry, on the sides",
+     "bytes": 19578
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/04 - Moment 4 - Hannibals cavalry.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/04 - Moment 4 - Hannibals cavalry.jpg",
+     "activity": "The Trap at Cannae",
+     "label": "Hannibal's cavalry",
+     "bytes": 19599
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/05 - Moment 5 - The pocket.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/The Trap at Cannae/05 - Moment 5 - The pocket.jpg",
+     "activity": "The Trap at Cannae",
+     "label": "The pocket",
+     "bytes": 18475
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/After Cannae/01 - Sign - March on Rome at once.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/After Cannae/01 - Sign - March on Rome at once.jpg",
+     "activity": "After Cannae",
+     "label": "March on Rome at once",
+     "bytes": 19700
+    },
+    {
+     "path": "Week 30/Lesson 1 - Hannibal Crosses the Alps/After Cannae/02 - Sign - Hold back.pdf",
+     "thumb": "thumbs/Week 30/Lesson 1 - Hannibal Crosses the Alps/After Cannae/02 - Sign - Hold back.jpg",
+     "activity": "After Cannae",
+     "label": "Hold back",
+     "bytes": 18901
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 30,
+   "lesson": 2,
+   "title": "Fabius, Scipio, and Zama",
+   "folder": "Week 30/Lesson 2 - Fabius, Scipio, and Zama",
+   "combined": {
+    "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Lesson 2 - all cards.pdf",
+    "bytes": 1388139
+   },
+   "files": [
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Maps and Pictures/01 - Main map How Rome Won.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Maps and Pictures/01 - Main map How Rome Won.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · How Rome Won",
+     "bytes": 1372960
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/QUICK CHECK-IN/01 - Sign - It sounds cowardly.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/QUICK CHECK-IN/01 - Sign - It sounds cowardly.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "It sounds cowardly",
+     "bytes": 19742
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/QUICK CHECK-IN/02 - Sign - It sounds wise.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/QUICK CHECK-IN/02 - Sign - It sounds wise.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "It sounds wise",
+     "bytes": 19009
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/QUICK CHECK-IN/03 - Sign - I am not sure.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/QUICK CHECK-IN/03 - Sign - I am not sure.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "I am not sure",
+     "bytes": 19416
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/01 - Sign - Fabius.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/01 - Sign - Fabius.jpg",
+     "activity": "Two Roman Leaders",
+     "label": "Fabius",
+     "bytes": 19728
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/02 - Sign - Scipio.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/02 - Sign - Scipio.jpg",
+     "activity": "Two Roman Leaders",
+     "label": "Scipio",
+     "bytes": 18591
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/03 - Moment 1 - Was given a nickname.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/03 - Moment 1 - Was given a nickname.jpg",
+     "activity": "Two Roman Leaders",
+     "label": "Was given a nickname that meant \"the Delayer.\"",
+     "bytes": 20299
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/04 - Moment 2 - Landed an army in.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/04 - Moment 2 - Landed an army in.jpg",
+     "activity": "Two Roman Leaders",
+     "label": "Landed an army in North Africa.",
+     "bytes": 19914
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/05 - Moment 3 - Avoided big battles and.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/05 - Moment 3 - Avoided big battles and.jpg",
+     "activity": "Two Roman Leaders",
+     "label": "Avoided big battles and wore Hannibal down.",
+     "bytes": 19739
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/06 - Moment 4 - Captured the Carthaginian capital.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Two Roman Leaders/06 - Moment 4 - Captured the Carthaginian capital.jpg",
+     "activity": "Two Roman Leaders",
+     "label": "Captured the Carthaginian capital in Spain in a single day.",
+     "bytes": 19543
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/From Spain to Zama/01 - Moment 1 - Hannibal is called home.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/From Spain to Zama/01 - Moment 1 - Hannibal is called home.jpg",
+     "activity": "From Spain to Zama",
+     "label": "Hannibal is called home and meets Scipio at Zama.",
+     "bytes": 20144
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/From Spain to Zama/02 - Moment 2 - Roman forces destroy Hannibals.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/From Spain to Zama/02 - Moment 2 - Roman forces destroy Hannibals.jpg",
+     "activity": "From Spain to Zama",
+     "label": "Roman forces destroy Hannibal's brother at the Metaurus River.",
+     "bytes": 21077
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/From Spain to Zama/03 - Moment 3 - Scipio lands his army.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/From Spain to Zama/03 - Moment 3 - Scipio lands his army.jpg",
+     "activity": "From Spain to Zama",
+     "label": "Scipio lands his army in North Africa.",
+     "bytes": 19931
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/From Spain to Zama/04 - Moment 4 - Scipio captures the Carthaginian.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/From Spain to Zama/04 - Moment 4 - Scipio captures the Carthaginian.jpg",
+     "activity": "From Spain to Zama",
+     "label": "Scipio captures the Carthaginian capital in Spain in a single day.",
+     "bytes": 19548
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Your View/01 - Sign - Patience, like Fabius.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Your View/01 - Sign - Patience, like Fabius.jpg",
+     "activity": "Your View",
+     "label": "Patience, like Fabius",
+     "bytes": 20045
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Your View/02 - Sign - Boldness, like Scipio.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Your View/02 - Sign - Boldness, like Scipio.jpg",
+     "activity": "Your View",
+     "label": "Boldness, like Scipio",
+     "bytes": 18770
+    },
+    {
+     "path": "Week 30/Lesson 2 - Fabius, Scipio, and Zama/Your View/03 - Sign - Both, one after the other.pdf",
+     "thumb": "thumbs/Week 30/Lesson 2 - Fabius, Scipio, and Zama/Your View/03 - Sign - Both, one after the other.jpg",
+     "activity": "Your View",
+     "label": "Both, one after the other",
+     "bytes": 19478
+    }
+   ]
+  }
+ ]
+}

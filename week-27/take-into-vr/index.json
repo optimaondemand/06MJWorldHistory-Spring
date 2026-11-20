@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 27,
+   "lesson": 1,
+   "title": "The Conqueror and His Limits",
+   "folder": "Week 27/Lesson 1 - The Conqueror and His Limits",
+   "combined": {
+    "path": "Week 27/Lesson 1 - The Conqueror and His Limits/Lesson 1 - all cards.pdf",
+    "bytes": 1073615
+   },
+   "files": [
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/Maps and Pictures/01 - Main map From Persepolis to the Indus.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/Maps and Pictures/01 - Main map From Persepolis to the Indus.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · From Persepolis to the Indus",
+     "bytes": 1062600
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/Persian Lands, Persian Rulers/01 - Sign - Darius.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/Persian Lands, Persian Rulers/01 - Sign - Darius.jpg",
+     "activity": "Persian Lands, Persian Rulers",
+     "label": "Darius",
+     "bytes": 19000
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/Persian Lands, Persian Rulers/02 - Sign - Bessus.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/Persian Lands, Persian Rulers/02 - Sign - Bessus.jpg",
+     "activity": "Persian Lands, Persian Rulers",
+     "label": "Bessus",
+     "bytes": 18965
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/Persian Lands, Persian Rulers/03 - Sign - Roxana.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/Persian Lands, Persian Rulers/03 - Sign - Roxana.jpg",
+     "activity": "Persian Lands, Persian Rulers",
+     "label": "Roxana",
+     "bytes": 19093
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/Bow to the King/01 - Moment 1 - Bow low as the.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/Bow to the King/01 - Moment 1 - Bow low as the.jpg",
+     "activity": "Bow to the King?",
+     "label": "Bow low, as the Persians do",
+     "bytes": 19438
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/Bow to the King/02 - Moment 2 - Refuse because a bow.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/Bow to the King/02 - Moment 2 - Refuse because a bow.jpg",
+     "activity": "Bow to the King?",
+     "label": "Refuse, because a bow like that is for gods",
+     "bytes": 20363
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/The End of a Conquest/01 - Moment 1 - The palace at Persepolis.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/The End of a Conquest/01 - Moment 1 - The palace at Persepolis.jpg",
+     "activity": "The End of a Conquest",
+     "label": "The palace at Persepolis is burned",
+     "bytes": 19578
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/The End of a Conquest/02 - Moment 2 - Alexander defeats King Porus.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/The End of a Conquest/02 - Moment 2 - Alexander defeats King Porus.jpg",
+     "activity": "The End of a Conquest",
+     "label": "Alexander defeats King Porus at the Indus River",
+     "bytes": 21305
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/The End of a Conquest/03 - Moment 3 - Alexander dies in Babylon.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/The End of a Conquest/03 - Moment 3 - Alexander dies in Babylon.jpg",
+     "activity": "The End of a Conquest",
+     "label": "Alexander dies in Babylon",
+     "bytes": 19996
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/The End of a Conquest/04 - Moment 4 - Alexander kills Cleitus at.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/The End of a Conquest/04 - Moment 4 - Alexander kills Cleitus at.jpg",
+     "activity": "The End of a Conquest",
+     "label": "Alexander kills Cleitus at a drinking party",
+     "bytes": 19563
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/QUICK CHECK-IN/01 - Sign - Yes, they were right.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/QUICK CHECK-IN/01 - Sign - Yes, they were right.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Yes, they were right",
+     "bytes": 19226
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/QUICK CHECK-IN/02 - Sign - No, they owed him their loyalty.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/QUICK CHECK-IN/02 - Sign - No, they owed him their loyalty.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "No, they owed him their loyalty",
+     "bytes": 19781
+    },
+    {
+     "path": "Week 27/Lesson 1 - The Conqueror and His Limits/QUICK CHECK-IN/03 - Sign - Each side had reached a limit.pdf",
+     "thumb": "thumbs/Week 27/Lesson 1 - The Conqueror and His Limits/QUICK CHECK-IN/03 - Sign - Each side had reached a limit.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Each side had reached a limit",
+     "bytes": 19430
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 27,
+   "lesson": 2,
+   "title": "The Hellenistic World: Greek Cities in Asia",
+   "folder": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia",
+   "combined": {
+    "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Lesson 2 - all cards.pdf",
+    "bytes": 1196185
+   },
+   "files": [
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Maps and Pictures/01 - Main map The Kingdoms of the Successors.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Maps and Pictures/01 - Main map The Kingdoms of the Successors.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · The Kingdoms of the Successors",
+     "bytes": 405362
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Maps and Pictures/02 - Where the places are.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Maps and Pictures/02 - Where the places are.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Where the places are",
+     "bytes": 799306
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/01 - Sign - Stayed Greek.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/01 - Sign - Stayed Greek.jpg",
+     "activity": "Greek or Local?",
+     "label": "Stayed Greek",
+     "bytes": 18354
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/02 - Sign - Stayed local.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/02 - Sign - Stayed local.jpg",
+     "activity": "Greek or Local?",
+     "label": "Stayed local",
+     "bytes": 18638
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/03 - Moment 1 - The laws most people.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/03 - Moment 1 - The laws most people.jpg",
+     "activity": "Greek or Local?",
+     "label": "The laws most people lived by.",
+     "bytes": 19999
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/04 - Moment 2 - The languages most people.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/04 - Moment 2 - The languages most people.jpg",
+     "activity": "Greek or Local?",
+     "label": "The languages most people spoke at home.",
+     "bytes": 19080
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/05 - Moment 3 - The gods most people.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/05 - Moment 3 - The gods most people.jpg",
+     "activity": "Greek or Local?",
+     "label": "The gods most people prayed to.",
+     "bytes": 19118
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/06 - Moment 4 - The kings who ruled.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/06 - Moment 4 - The kings who ruled.jpg",
+     "activity": "Greek or Local?",
+     "label": "The kings who ruled.",
+     "bytes": 18881
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/07 - Moment 5 - The language of government.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/07 - Moment 5 - The language of government.jpg",
+     "activity": "Greek or Local?",
+     "label": "The language of government.",
+     "bytes": 20015
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/08 - Moment 6 - The cities where Greek.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Greek or Local/08 - Moment 6 - The cities where Greek.jpg",
+     "activity": "Greek or Local?",
+     "label": "The cities where Greek settlers lived.",
+     "bytes": 19205
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/How Greek Spread/01 - Moment 1 - A merchant can do.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/How Greek Spread/01 - Moment 1 - A merchant can do.jpg",
+     "activity": "How Greek Spread",
+     "label": "A merchant can do business in Greek from Egypt to Bactria",
+     "bytes": 21231
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/How Greek Spread/02 - Moment 2 - Greek becomes the common.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/How Greek Spread/02 - Moment 2 - Greek becomes the common.jpg",
+     "activity": "How Greek Spread",
+     "label": "Greek becomes the common language of trade",
+     "bytes": 20223
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/How Greek Spread/03 - Moment 3 - Greek soldiers and settlers.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/How Greek Spread/03 - Moment 3 - Greek soldiers and settlers.jpg",
+     "activity": "How Greek Spread",
+     "label": "Greek soldiers and settlers move into the new cities",
+     "bytes": 20452
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/How Greek Spread/04 - Moment 4 - They build theaters marketplaces.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/How Greek Spread/04 - Moment 4 - They build theaters marketplaces.jpg",
+     "activity": "How Greek Spread",
+     "label": "They build theaters, marketplaces, and gymnasiums",
+     "bytes": 19767
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Your View/01 - Sign - A gift.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Your View/01 - Sign - A gift.jpg",
+     "activity": "Your View",
+     "label": "A gift",
+     "bytes": 18084
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Your View/02 - Sign - A conquest.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Your View/02 - Sign - A conquest.jpg",
+     "activity": "Your View",
+     "label": "A conquest",
+     "bytes": 18836
+    },
+    {
+     "path": "Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Your View/03 - Sign - Both.pdf",
+     "thumb": "thumbs/Week 27/Lesson 2 - The Hellenistic World Greek Cities in Asia/Your View/03 - Sign - Both.jpg",
+     "activity": "Your View",
+     "label": "Both",
+     "bytes": 18152
+    }
+   ]
+  }
+ ]
+}

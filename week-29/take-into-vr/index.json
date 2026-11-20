@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 29,
+   "lesson": 1,
+   "title": "The Legion and the Conquest of Italy",
+   "folder": "Week 29/Lesson 1 - The Legion and the Conquest of Italy",
+   "combined": {
+    "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Lesson 1 - all cards.pdf",
+    "bytes": 1954278
+   },
+   "files": [
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Maps and Pictures/01 - Main map Rome and Italy.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Maps and Pictures/01 - Main map Rome and Italy.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Rome and Italy",
+     "bytes": 1940273
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/QUICK CHECK-IN/01 - Moment 1 - Go home to my.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/QUICK CHECK-IN/01 - Moment 1 - Go home to my.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Go home to my farm",
+     "bytes": 19700
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/QUICK CHECK-IN/02 - Moment 2 - Keep the power a.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/QUICK CHECK-IN/02 - Moment 2 - Keep the power a.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Keep the power a little longer, to be safe",
+     "bytes": 20328
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/QUICK CHECK-IN/03 - Moment 3 - Ask the Senate what.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/QUICK CHECK-IN/03 - Moment 3 - Ask the Senate what.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Ask the Senate what it wants",
+     "bytes": 19467
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/01 - Sign - The farmer-soldier.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/01 - Sign - The farmer-soldier.jpg",
+     "activity": "Inside the Legion",
+     "label": "The farmer-soldier",
+     "bytes": 19309
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/02 - Sign - Heavy javelins.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/02 - Sign - Heavy javelins.jpg",
+     "activity": "Inside the Legion",
+     "label": "Heavy javelins",
+     "bytes": 18712
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/03 - Sign - Short sword.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/03 - Sign - Short sword.jpg",
+     "activity": "Inside the Legion",
+     "label": "Short sword",
+     "bytes": 18492
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/04 - Sign - Maniples.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/04 - Sign - Maniples.jpg",
+     "activity": "Inside the Legion",
+     "label": "Maniples",
+     "bytes": 18532
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/05 - Sign - Camp ditch and wall.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Inside the Legion/05 - Sign - Camp ditch and wall.jpg",
+     "activity": "Inside the Legion",
+     "label": "Camp ditch and wall",
+     "bytes": 19967
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/After the Victory/01 - Moment 1 - Destroy their city and.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/After the Victory/01 - Moment 1 - Destroy their city and.jpg",
+     "activity": "After the Victory",
+     "label": "Destroy their city and rule them harshly",
+     "bytes": 19626
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/After the Victory/02 - Moment 2 - Make them allies who.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/After the Victory/02 - Moment 2 - Make them allies who.jpg",
+     "activity": "After the Victory",
+     "label": "Make them allies, who keep their government but send soldiers to Rome",
+     "bytes": 20709
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/01 - Moment 1 - Pyrrhus crosses the sea.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/01 - Moment 1 - Pyrrhus crosses the sea.jpg",
+     "activity": "Rome Grows in Italy",
+     "label": "Pyrrhus crosses the sea with elephants",
+     "bytes": 20007
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/02 - Moment 2 - The Gauls burn much.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/02 - Moment 2 - The Gauls burn much.jpg",
+     "activity": "Rome Grows in Italy",
+     "label": "The Gauls burn much of Rome",
+     "bytes": 21050
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/03 - Moment 3 - The Appian Way is.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/03 - Moment 3 - The Appian Way is.jpg",
+     "activity": "Rome Grows in Italy",
+     "label": "The Appian Way is begun",
+     "bytes": 20068
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/04 - Moment 4 - A farmer is called.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/04 - Moment 4 - A farmer is called.jpg",
+     "activity": "Rome Grows in Italy",
+     "label": "A farmer is called from his plow to lead Rome",
+     "bytes": 21099
+    },
+    {
+     "path": "Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/05 - Moment 5 - Nothing in Italy can.pdf",
+     "thumb": "thumbs/Week 29/Lesson 1 - The Legion and the Conquest of Italy/Rome Grows in Italy/05 - Moment 5 - Nothing in Italy can.jpg",
+     "activity": "Rome Grows in Italy",
+     "label": "Nothing in Italy can stand against Rome",
+     "bytes": 19895
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 29,
+   "lesson": 2,
+   "title": "Rome and Carthage: The First Punic War",
+   "folder": "Week 29/Lesson 2 - Rome and Carthage The First Punic War",
+   "combined": {
+    "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Lesson 2 - all cards.pdf",
+    "bytes": 1677670
+   },
+   "files": [
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Maps and Pictures/01 - Main map Rome and Carthage.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Maps and Pictures/01 - Main map Rome and Carthage.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Rome and Carthage",
+     "bytes": 1661762
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/01 - Sign - Carthage.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/01 - Sign - Carthage.jpg",
+     "activity": "Two Powers at the Start",
+     "label": "Carthage",
+     "bytes": 18250
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/02 - Sign - Rome.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/02 - Sign - Rome.jpg",
+     "activity": "Two Powers at the Start",
+     "label": "Rome",
+     "bytes": 17684
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/03 - Moment 1 - Most of its soldiers.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/03 - Moment 1 - Most of its soldiers.jpg",
+     "activity": "Two Powers at the Start",
+     "label": "Most of its soldiers were hired from many lands.",
+     "bytes": 19765
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/04 - Moment 2 - A stubborn people who.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/04 - Moment 2 - A stubborn people who.jpg",
+     "activity": "Two Powers at the Start",
+     "label": "A stubborn people who did not like to give up.",
+     "bytes": 19692
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/05 - Moment 3 - Almost no ships.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/05 - Moment 3 - Almost no ships.jpg",
+     "activity": "Two Powers at the Start",
+     "label": "Almost no ships.",
+     "bytes": 19106
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/06 - Moment 4 - A big army that.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/06 - Moment 4 - A big army that.jpg",
+     "activity": "Two Powers at the Start",
+     "label": "A big army that fought on land.",
+     "bytes": 20379
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/07 - Moment 5 - The best navy in.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/07 - Moment 5 - The best navy in.jpg",
+     "activity": "Two Powers at the Start",
+     "label": "The best navy in the western Mediterranean.",
+     "bytes": 19837
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/08 - Moment 6 - Plenty of gold.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Two Powers at the Start/08 - Moment 6 - Plenty of gold.jpg",
+     "activity": "Two Powers at the Start",
+     "label": "Plenty of gold.",
+     "bytes": 18119
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/01 - Moment 1 - The Romans copy a.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/01 - Moment 1 - The Romans copy a.jpg",
+     "activity": "Twenty-Three Years",
+     "label": "The Romans copy a captured warship and build about a hundred ships.",
+     "bytes": 20863
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/02 - Moment 2 - Rome votes to help.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/02 - Moment 2 - Rome votes to help.jpg",
+     "activity": "Twenty-Three Years",
+     "label": "Rome votes to help Messana, and the war begins (264 BC).",
+     "bytes": 21728
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/03 - Moment 3 - Rome wins its first.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/03 - Moment 3 - Rome wins its first.jpg",
+     "activity": "Twenty-Three Years",
+     "label": "Rome wins its first naval victory at Mylae (260 BC).",
+     "bytes": 21891
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/04 - Moment 4 - Regulus lands in Africa.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/04 - Moment 4 - Regulus lands in Africa.jpg",
+     "activity": "Twenty-Three Years",
+     "label": "Regulus lands in Africa and is beaten (256 BC).",
+     "bytes": 21714
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/05 - Moment 5 - The new fleet crushes.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/05 - Moment 5 - The new fleet crushes.jpg",
+     "activity": "Twenty-Three Years",
+     "label": "The new fleet crushes Carthage at the Aegates Islands (241 BC).",
+     "bytes": 22245
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/06 - Moment 6 - Rich Romans lend money.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/Twenty-Three Years/06 - Moment 6 - Rich Romans lend money.jpg",
+     "activity": "Twenty-Three Years",
+     "label": "Rich Romans lend money for a new fleet.",
+     "bytes": 20173
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/QUICK CHECK-IN/01 - Moment 1 - It was unfair because.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/QUICK CHECK-IN/01 - Moment 1 - It was unfair because.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "It was unfair, because Carthage had fought honorably",
+     "bytes": 21147
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/QUICK CHECK-IN/02 - Moment 2 - It was smart for.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/QUICK CHECK-IN/02 - Moment 2 - It was smart for.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "It was smart for Rome, even if it was not fair",
+     "bytes": 20427
+    },
+    {
+     "path": "Week 29/Lesson 2 - Rome and Carthage The First Punic War/QUICK CHECK-IN/03 - Moment 3 - I am torn.pdf",
+     "thumb": "thumbs/Week 29/Lesson 2 - Rome and Carthage The First Punic War/QUICK CHECK-IN/03 - Moment 3 - I am torn.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "I am torn",
+     "bytes": 18809
+    }
+   ]
+  }
+ ]
+}

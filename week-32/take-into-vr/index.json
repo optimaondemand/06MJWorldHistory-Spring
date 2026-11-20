@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 32,
+   "lesson": 1,
+   "title": "Spartacus, Pompey, and the First Triumvirate",
+   "folder": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate",
+   "combined": {
+    "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Lesson 1 - all cards.pdf",
+    "bytes": 1976712
+   },
+   "files": [
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Maps and Pictures/01 - Main map Italy and the East.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Maps and Pictures/01 - Main map Italy and the East.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Italy and the East",
+     "bytes": 1959748
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/QUICK CHECK-IN/01 - Sign - Afraid.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/QUICK CHECK-IN/01 - Sign - Afraid.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Afraid",
+     "bytes": 19153
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/QUICK CHECK-IN/02 - Sign - Sure that Rome will crush them.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/QUICK CHECK-IN/02 - Sign - Sure that Rome will crush them.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Sure that Rome will crush them",
+     "bytes": 20786
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/QUICK CHECK-IN/03 - Sign - Curious about what they want.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/QUICK CHECK-IN/03 - Sign - Curious about what they want.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Curious about what they want",
+     "bytes": 20021
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/01 - Sign - Crassus.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/01 - Sign - Crassus.jpg",
+     "activity": "Two Generals",
+     "label": "Crassus",
+     "bytes": 19005
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/02 - Sign - Pompey.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/02 - Sign - Pompey.jpg",
+     "activity": "Two Generals",
+     "label": "Pompey",
+     "bytes": 18631
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/03 - Moment 1 - Cleared the pirates from.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/03 - Moment 1 - Cleared the pirates from.jpg",
+     "activity": "Two Generals",
+     "label": "Cleared the pirates from the seas in roughly a quarter of a year.",
+     "bytes": 20357
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/04 - Moment 2 - Said to be the.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/04 - Moment 2 - Said to be the.jpg",
+     "activity": "Two Generals",
+     "label": "Said to be the richest man in Rome.",
+     "bytes": 19923
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/05 - Moment 3 - Was called the Great.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/05 - Moment 3 - Was called the Great.jpg",
+     "activity": "Two Generals",
+     "label": "Was called \"the Great.\"",
+     "bytes": 19324
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/06 - Moment 4 - Took eight legions to.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Two Generals/06 - Moment 4 - Took eight legions to.jpg",
+     "activity": "Two Generals",
+     "label": "Took eight legions to trap the rebels.",
+     "bytes": 18875
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/01 - Moment 1 - Crassus takes command and.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/01 - Moment 1 - Crassus takes command and.jpg",
+     "activity": "From Slave Revolt to Secret Pact",
+     "label": "Crassus takes command and ends the revolt",
+     "bytes": 20402
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/02 - Moment 2 - Three men make a.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/02 - Moment 2 - Three men make a.jpg",
+     "activity": "From Slave Revolt to Secret Pact",
+     "label": "Three men make a private pact",
+     "bytes": 19710
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/03 - Moment 3 - Pirates are swept from.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/03 - Moment 3 - Pirates are swept from.jpg",
+     "activity": "From Slave Revolt to Secret Pact",
+     "label": "Pirates are swept from the sea",
+     "bytes": 20184
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/04 - Moment 4 - Gladiators break out of.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/04 - Moment 4 - Gladiators break out of.jpg",
+     "activity": "From Slave Revolt to Secret Pact",
+     "label": "Gladiators break out of a school at Capua",
+     "bytes": 20838
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/05 - Moment 5 - Cicero exposes a plot.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/From Slave Revolt to Secret Pact/05 - Moment 5 - Cicero exposes a plot.jpg",
+     "activity": "From Slave Revolt to Secret Pact",
+     "label": "Cicero exposes a plot to seize Rome",
+     "bytes": 20588
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Your View/01 - Moment 1 - Yes they wanted their.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Your View/01 - Moment 1 - Yes they wanted their.jpg",
+     "activity": "Your View",
+     "label": "Yes, they wanted their freedom",
+     "bytes": 20048
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Your View/02 - Moment 2 - It was understandable but.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Your View/02 - Moment 2 - It was understandable but.jpg",
+     "activity": "Your View",
+     "label": "It was understandable but dangerous",
+     "bytes": 19416
+    },
+    {
+     "path": "Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Your View/03 - Moment 3 - It is hard to.pdf",
+     "thumb": "thumbs/Week 32/Lesson 1 - Spartacus, Pompey, and the First Triumvirate/Your View/03 - Moment 3 - It is hard to.jpg",
+     "activity": "Your View",
+     "label": "It is hard to judge from Roman writers",
+     "bytes": 20724
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 32,
+   "lesson": 2,
+   "title": "Caesar in Gaul",
+   "folder": "Week 32/Lesson 2 - Caesar in Gaul",
+   "combined": {
+    "path": "Week 32/Lesson 2 - Caesar in Gaul/Lesson 2 - all cards.pdf",
+    "bytes": 1282199
+   },
+   "files": [
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Maps and Pictures/01 - Main map Gaul, Britain, and the East.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Maps and Pictures/01 - Main map Gaul, Britain, and the East.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Gaul, Britain, and the East",
+     "bytes": 1268232
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Caesar's Gamble/01 - Sign - Take the governorship of Gaul.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Caesar's Gamble/01 - Sign - Take the governorship of Gaul.jpg",
+     "activity": "Caesar's Gamble",
+     "label": "Take the governorship of Gaul",
+     "bytes": 20000
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Caesar's Gamble/02 - Sign - Stay in Rome.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Caesar's Gamble/02 - Sign - Stay in Rome.jpg",
+     "activity": "Caesar's Gamble",
+     "label": "Stay in Rome",
+     "bytes": 18960
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/01 - Moment 1 - Caesar surrounds the hill.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/01 - Moment 1 - Caesar surrounds the hill.jpg",
+     "activity": "Caesar in Gaul",
+     "label": "Caesar surrounds the hill fortress of Alesia",
+     "bytes": 19991
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/02 - Moment 2 - Gaul is conquered.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/02 - Moment 2 - Gaul is conquered.jpg",
+     "activity": "Caesar in Gaul",
+     "label": "Gaul is conquered",
+     "bytes": 19554
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/03 - Moment 3 - His engineers bridge the.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/03 - Moment 3 - His engineers bridge the.jpg",
+     "activity": "Caesar in Gaul",
+     "label": "His engineers bridge the Rhine in ten days",
+     "bytes": 19174
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/04 - Moment 4 - Vercingetorix unites many tribes.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/04 - Moment 4 - Vercingetorix unites many tribes.jpg",
+     "activity": "Caesar in Gaul",
+     "label": "Vercingetorix unites many tribes",
+     "bytes": 20659
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/05 - Moment 5 - Caesar stops the Helvetii.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Caesar in Gaul/05 - Moment 5 - Caesar stops the Helvetii.jpg",
+     "activity": "Caesar in Gaul",
+     "label": "Caesar stops the Helvetii",
+     "bytes": 19077
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/01 - Sign - What Gaul became.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/01 - Sign - What Gaul became.jpg",
+     "activity": "Two Roads to Different Ends",
+     "label": "What Gaul became",
+     "bytes": 20769
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/02 - Sign - What Crassus met.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/02 - Sign - What Crassus met.jpg",
+     "activity": "Two Roads to Different Ends",
+     "label": "What Crassus met",
+     "bytes": 20074
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/03 - Moment 1 - The general was killed.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/03 - Moment 1 - The general was killed.jpg",
+     "activity": "Two Roads to Different Ends",
+     "label": "The general was killed.",
+     "bytes": 19109
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/04 - Moment 2 - Roads and towns were.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/04 - Moment 2 - Roads and towns were.jpg",
+     "activity": "Two Roads to Different Ends",
+     "label": "Roads and towns were built.",
+     "bytes": 19693
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/05 - Moment 3 - The people took up.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/05 - Moment 3 - The people took up.jpg",
+     "activity": "Two Roads to Different Ends",
+     "label": "The people took up Latin.",
+     "bytes": 18801
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/06 - Moment 4 - In time it became.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/06 - Moment 4 - In time it became.jpg",
+     "activity": "Two Roads to Different Ends",
+     "label": "In time, it became a Roman land.",
+     "bytes": 20149
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/07 - Moment 5 - An army was destroyed.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/07 - Moment 5 - An army was destroyed.jpg",
+     "activity": "Two Roads to Different Ends",
+     "label": "An army was destroyed in the desert.",
+     "bytes": 20137
+    },
+    {
+     "path": "Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/08 - Moment 6 - Horse archers rode circles.pdf",
+     "thumb": "thumbs/Week 32/Lesson 2 - Caesar in Gaul/Two Roads to Different Ends/08 - Moment 6 - Horse archers rode circles.jpg",
+     "activity": "Two Roads to Different Ends",
+     "label": "Horse archers rode circles around the foot soldiers.",
+     "bytes": 19390
+    }
+   ]
+  }
+ ]
+}

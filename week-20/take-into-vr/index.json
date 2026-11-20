@@ -1,0 +1,278 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 20,
+   "lesson": 1,
+   "title": "Solon Weakens the Athenian Aristocracy",
+   "folder": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy",
+   "combined": {
+    "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Lesson 1 - all cards.pdf",
+    "bytes": 1657451
+   },
+   "files": [
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Maps and Pictures/01 - Main map Athens and Its Neighbors.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Maps and Pictures/01 - Main map Athens and Its Neighbors.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Athens and Its Neighbors",
+     "bytes": 1641317
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/01 - Sign - Pleased.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/01 - Sign - Pleased.jpg",
+     "activity": "Who Was Pleased?",
+     "label": "Pleased",
+     "bytes": 17722
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/02 - Sign - Upset.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/02 - Sign - Upset.jpg",
+     "activity": "Who Was Pleased?",
+     "label": "Upset",
+     "bytes": 17660
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/03 - Sign - Both pleased and upset.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/03 - Sign - Both pleased and upset.jpg",
+     "activity": "Who Was Pleased?",
+     "label": "Both pleased and upset",
+     "bytes": 18782
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/04 - Moment 1 - A rich man who.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/04 - Moment 1 - A rich man who.jpg",
+     "activity": "Who Was Pleased?",
+     "label": "A rich man who had lent money to many farmers.",
+     "bytes": 20408
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/05 - Moment 2 - An Athenian who had.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/05 - Moment 2 - An Athenian who had.jpg",
+     "activity": "Who Was Pleased?",
+     "label": "An Athenian who had been sold as a slave in a foreign land because of a debt.",
+     "bytes": 20934
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/06 - Moment 3 - A poor farmer who.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Was Pleased/06 - Moment 3 - A poor farmer who.jpg",
+     "activity": "Who Was Pleased?",
+     "label": "A poor farmer who had hoped Solon would divide the rich men's land.",
+     "bytes": 21199
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/01 - Sign - Before Solon birth decided.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/01 - Sign - Before Solon birth decided.jpg",
+     "activity": "Who Could Rule?",
+     "label": "Before Solon: birth decided",
+     "bytes": 19449
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/02 - Sign - After Solon wealth decided.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/02 - Sign - After Solon wealth decided.jpg",
+     "activity": "Who Could Rule?",
+     "label": "After Solon: wealth decided",
+     "bytes": 19968
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/03 - Moment 1 - The best land and.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/03 - Moment 1 - The best land and.jpg",
+     "activity": "Who Could Rule?",
+     "label": "The best land and the highest offices belonged to a few families.",
+     "bytes": 20285
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/04 - Moment 2 - A rich man from.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/04 - Moment 2 - A rich man from.jpg",
+     "activity": "Who Could Rule?",
+     "label": "A rich man from a family that was not noble could rise.",
+     "bytes": 21016
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/05 - Moment 3 - The nine rulers were.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/05 - Moment 3 - The nine rulers were.jpg",
+     "activity": "Who Could Rule?",
+     "label": "The nine rulers were chosen from among the aristocrats.",
+     "bytes": 20791
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/06 - Moment 4 - Citizens were sorted into.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/06 - Moment 4 - Citizens were sorted into.jpg",
+     "activity": "Who Could Rule?",
+     "label": "Citizens were sorted into four classes by the crops their land produced.",
+     "bytes": 21073
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/07 - Moment 5 - Middle farmers could hold.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/07 - Moment 5 - Middle farmers could hold.jpg",
+     "activity": "Who Could Rule?",
+     "label": "Middle farmers could hold lower offices.",
+     "bytes": 20761
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/08 - Moment 6 - The highest offices went.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Who Could Rule/08 - Moment 6 - The highest offices went.jpg",
+     "activity": "Who Could Rule?",
+     "label": "The highest offices went to the men with the biggest farms.",
+     "bytes": 20278
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Your View/01 - Moment 1 - It was justice.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Your View/01 - Moment 1 - It was justice.jpg",
+     "activity": "Your View",
+     "label": "It was justice",
+     "bytes": 19810
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Your View/02 - Moment 2 - It was only a.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Your View/02 - Moment 2 - It was only a.jpg",
+     "activity": "Your View",
+     "label": "It was only a compromise",
+     "bytes": 19652
+    },
+    {
+     "path": "Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Your View/03 - Moment 3 - Being fair and being.pdf",
+     "thumb": "thumbs/Week 20/Lesson 1 - Solon Weakens the Athenian Aristocracy/Your View/03 - Moment 3 - Being fair and being.jpg",
+     "activity": "Your View",
+     "label": "Being fair and being liked are different things",
+     "bytes": 19530
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 20,
+   "lesson": 2,
+   "title": "Cleisthenes Invents Democracy",
+   "folder": "Week 20/Lesson 2 - Cleisthenes Invents Democracy",
+   "combined": {
+    "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Lesson 2 - all cards.pdf",
+    "bytes": 1552062
+   },
+   "files": [
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Maps and Pictures/01 - Main map Athens and Attica.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Maps and Pictures/01 - Main map Athens and Attica.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Athens and Attica",
+     "bytes": 1536503
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/01 - Moment 1 - Cleisthenes returns in triumph.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/01 - Moment 1 - Cleisthenes returns in triumph.jpg",
+     "activity": "From Tyrant to the People",
+     "label": "Cleisthenes returns in triumph.",
+     "bytes": 19115
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/02 - Moment 2 - A Spartan army drives.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/02 - Moment 2 - A Spartan army drives.jpg",
+     "activity": "From Tyrant to the People",
+     "label": "A Spartan army drives Hippias out (510 BC).",
+     "bytes": 21069
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/03 - Moment 3 - Hippiass brother is killed.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/03 - Moment 3 - Hippiass brother is killed.jpg",
+     "activity": "From Tyrant to the People",
+     "label": "Hippias's brother is killed (514 BC), and Hippias turns harsh.",
+     "bytes": 21546
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/04 - Moment 4 - The people trap the.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/04 - Moment 4 - The people trap the.jpg",
+     "activity": "From Tyrant to the People",
+     "label": "The people trap the Spartans on the Acropolis.",
+     "bytes": 19089
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/05 - Moment 5 - Cleisthenes asks ordinary Athenians.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/05 - Moment 5 - Cleisthenes asks ordinary Athenians.jpg",
+     "activity": "From Tyrant to the People",
+     "label": "Cleisthenes asks ordinary Athenians for help against his rival Isagoras.",
+     "bytes": 20132
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/06 - Moment 6 - A Spartan king arrives.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/From Tyrant to the People/06 - Moment 6 - A Spartan king arrives.jpg",
+     "activity": "From Tyrant to the People",
+     "label": "A Spartan king arrives to help Isagoras.",
+     "bytes": 19086
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/01 - Sign - Could help rule.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/01 - Sign - Could help rule.jpg",
+     "activity": "Who Helped Rule?",
+     "label": "Could help rule",
+     "bytes": 18436
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/02 - Sign - Was left out.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/02 - Sign - Was left out.jpg",
+     "activity": "Who Helped Rule?",
+     "label": "Was left out",
+     "bytes": 18576
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/03 - Moment 1 - A woman born in.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/03 - Moment 1 - A woman born in.jpg",
+     "activity": "Who Helped Rule?",
+     "label": "A woman born in Athens.",
+     "bytes": 20129
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/04 - Moment 2 - The poorest free man.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/04 - Moment 2 - The poorest free man.jpg",
+     "activity": "Who Helped Rule?",
+     "label": "The poorest free man born in Athens, a laborer.",
+     "bytes": 19914
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/05 - Moment 3 - A foreigner whose family.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/05 - Moment 3 - A foreigner whose family.jpg",
+     "activity": "Who Helped Rule?",
+     "label": "A foreigner whose family had lived in Athens for years.",
+     "bytes": 20671
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/06 - Moment 4 - A free man from.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/06 - Moment 4 - A free man from.jpg",
+     "activity": "Who Helped Rule?",
+     "label": "A free man from the hills of Attica, born in Athens.",
+     "bytes": 20446
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/07 - Moment 5 - A slave who worked.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Who Helped Rule/07 - Moment 5 - A slave who worked.jpg",
+     "activity": "Who Helped Rule?",
+     "label": "A slave who worked in an Athenian home.",
+     "bytes": 19899
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Your View/01 - Moment 1 - Yes a good system.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Your View/01 - Moment 1 - Yes a good system.jpg",
+     "activity": "Your View",
+     "label": "Yes, a good system includes everyone",
+     "bytes": 20136
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Your View/02 - Moment 2 - No a first step.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Your View/02 - Moment 2 - No a first step.jpg",
+     "activity": "Your View",
+     "label": "No, a first step still counts",
+     "bytes": 19126
+    },
+    {
+     "path": "Week 20/Lesson 2 - Cleisthenes Invents Democracy/Your View/03 - Moment 3 - Both are true.pdf",
+     "thumb": "thumbs/Week 20/Lesson 2 - Cleisthenes Invents Democracy/Your View/03 - Moment 3 - Both are true.jpg",
+     "activity": "Your View",
+     "label": "Both are true",
+     "bytes": 19075
+    }
+   ]
+  }
+ ]
+}

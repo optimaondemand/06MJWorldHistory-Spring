@@ -1,0 +1,264 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 35,
+   "lesson": 1,
+   "title": "The Pax Romana: Governing an Empire",
+   "folder": "Week 35/Lesson 1 - The Pax Romana Governing an Empire",
+   "combined": {
+    "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Lesson 1 - all cards.pdf",
+    "bytes": 1094104
+   },
+   "files": [
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Maps and Pictures/01 - Main map The Roman Empire about AD 117.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Maps and Pictures/01 - Main map The Roman Empire about AD 117.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · The Roman Empire about AD 117",
+     "bytes": 1079350
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Roman Builders/01 - Sign - Roman roads.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Roman Builders/01 - Sign - Roman roads.jpg",
+     "activity": "Roman Builders",
+     "label": "Roman roads",
+     "bytes": 20005
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Roman Builders/02 - Sign - The emperor's post.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Roman Builders/02 - Sign - The emperor's post.jpg",
+     "activity": "Roman Builders",
+     "label": "The emperor's post",
+     "bytes": 20293
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Roman Builders/03 - Sign - Aqueducts.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Roman Builders/03 - Sign - Aqueducts.jpg",
+     "activity": "Roman Builders",
+     "label": "Aqueducts",
+     "bytes": 20165
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Roman Builders/04 - Sign - Roman concrete.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Roman Builders/04 - Sign - Roman concrete.jpg",
+     "activity": "Roman Builders",
+     "label": "Roman concrete",
+     "bytes": 20316
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/01 - Sign - Soldiers.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/01 - Sign - Soldiers.jpg",
+     "activity": "Three Tools of the Peace",
+     "label": "Soldiers",
+     "bytes": 18278
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/02 - Sign - Roads.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/02 - Sign - Roads.jpg",
+     "activity": "Three Tools of the Peace",
+     "label": "Roads",
+     "bytes": 18703
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/03 - Sign - Law.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/03 - Sign - Law.jpg",
+     "activity": "Three Tools of the Peace",
+     "label": "Law",
+     "bytes": 19198
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/04 - Moment 1 - Was written down and.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/04 - Moment 1 - Was written down and.jpg",
+     "activity": "Three Tools of the Peace",
+     "label": "Was written down and applied to everyone in the same way.",
+     "bytes": 20045
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/05 - Moment 2 - Brought silks spices and.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/05 - Moment 2 - Brought silks spices and.jpg",
+     "activity": "Three Tools of the Peace",
+     "label": "Brought silks, spices, and grain to the cities.",
+     "bytes": 20289
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/06 - Moment 3 - Were stationed at the.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/06 - Moment 3 - Were stationed at the.jpg",
+     "activity": "Three Tools of the Peace",
+     "label": "Were stationed at the borders, not in the cities.",
+     "bytes": 19544
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/07 - Moment 4 - Were paid in a.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/07 - Moment 4 - Were paid in a.jpg",
+     "activity": "Three Tools of the Peace",
+     "label": "Were paid in a silver coin used across the empire.",
+     "bytes": 20405
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/08 - Moment 5 - Let messengers change horses.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/08 - Moment 5 - Let messengers change horses.jpg",
+     "activity": "Three Tools of the Peace",
+     "label": "Let messengers change horses at stations.",
+     "bytes": 19512
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/09 - Moment 6 - Let a property owner.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Three Tools of the Peace/09 - Moment 6 - Let a property owner.jpg",
+     "activity": "Three Tools of the Peace",
+     "label": "Let a property owner expect the courts to protect what was theirs.",
+     "bytes": 20427
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Your View/01 - Moment 1 - Yes safety and law.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Your View/01 - Moment 1 - Yes safety and law.jpg",
+     "activity": "Your View",
+     "label": "Yes, safety and law matter to millions",
+     "bytes": 19930
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Your View/02 - Moment 2 - No people who cannot.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Your View/02 - Moment 2 - No people who cannot.jpg",
+     "activity": "Your View",
+     "label": "No, people who cannot choose are not truly free",
+     "bytes": 20288
+    },
+    {
+     "path": "Week 35/Lesson 1 - The Pax Romana Governing an Empire/Your View/03 - Moment 3 - It depends on the.pdf",
+     "thumb": "thumbs/Week 35/Lesson 1 - The Pax Romana Governing an Empire/Your View/03 - Moment 3 - It depends on the.jpg",
+     "activity": "Your View",
+     "label": "It depends on the ruler",
+     "bytes": 18581
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 35,
+   "lesson": 2,
+   "title": "Rome's Frontiers: Germans, Jews, and Persians",
+   "folder": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians",
+   "combined": {
+    "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Lesson 2 - all cards.pdf",
+    "bytes": 741462
+   },
+   "files": [
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Maps and Pictures/01 - Main map Rome's Frontiers.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Maps and Pictures/01 - Main map Rome's Frontiers.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Rome's Frontiers",
+     "bytes": 727672
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/01 - Sign - Rome held it.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/01 - Sign - Rome held it.jpg",
+     "activity": "Where Rome Held and Where It Stopped",
+     "label": "Rome held it",
+     "bytes": 19735
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/02 - Sign - Rome never took it.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/02 - Sign - Rome never took it.jpg",
+     "activity": "Where Rome Held and Where It Stopped",
+     "label": "Rome never took it",
+     "bytes": 19737
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/03 - Moment 1 - Germany as far as.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/03 - Moment 1 - Germany as far as.jpg",
+     "activity": "Where Rome Held and Where It Stopped",
+     "label": "Germany as far as the Elbe.",
+     "bytes": 20361
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/04 - Moment 2 - The far north of.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/04 - Moment 2 - The far north of.jpg",
+     "activity": "Where Rome Held and Where It Stopped",
+     "label": "The far north of Britain, where the Caledonians lived.",
+     "bytes": 20732
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/05 - Moment 3 - The Rhine and Danube.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/05 - Moment 3 - The Rhine and Danube.jpg",
+     "activity": "Where Rome Held and Where It Stopped",
+     "label": "The Rhine and Danube frontier.",
+     "bytes": 20380
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/06 - Moment 4 - Southern Britain.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Where Rome Held and Where It Stopped/06 - Moment 4 - Southern Britain.jpg",
+     "activity": "Where Rome Held and Where It Stopped",
+     "label": "Southern Britain.",
+     "bytes": 19505
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome and the Silk Road/01 - Sign - Rome.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome and the Silk Road/01 - Sign - Rome.jpg",
+     "activity": "Rome and the Silk Road",
+     "label": "Rome",
+     "bytes": 19538
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome and the Silk Road/02 - Sign - Parthia.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome and the Silk Road/02 - Sign - Parthia.jpg",
+     "activity": "Rome and the Silk Road",
+     "label": "Parthia",
+     "bytes": 20041
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome and the Silk Road/03 - Sign - Han China.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome and the Silk Road/03 - Sign - Han China.jpg",
+     "activity": "Rome and the Silk Road",
+     "label": "Han China",
+     "bytes": 20092
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome and the Silk Road/04 - Sign - The Silk Road.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome and the Silk Road/04 - Sign - The Silk Road.jpg",
+     "activity": "Rome and the Silk Road",
+     "label": "The Silk Road",
+     "bytes": 19785
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/01 - Moment 1 - Claudius sends an army.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/01 - Moment 1 - Claudius sends an army.jpg",
+     "activity": "Rome's Edges",
+     "label": "Claudius sends an army to conquer Britain",
+     "bytes": 20640
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/02 - Moment 2 - The Persian king captures.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/02 - Moment 2 - The Persian king captures.jpg",
+     "activity": "Rome's Edges",
+     "label": "The Persian king captures Emperor Valerian",
+     "bytes": 20168
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/03 - Moment 3 - Arminius destroys the Roman.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/03 - Moment 3 - Arminius destroys the Roman.jpg",
+     "activity": "Rome's Edges",
+     "label": "Arminius destroys the Roman force in Germany",
+     "bytes": 20961
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/04 - Moment 4 - Titus breaks into Jerusalem.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/04 - Moment 4 - Titus breaks into Jerusalem.jpg",
+     "activity": "Rome's Edges",
+     "label": "Titus breaks into Jerusalem",
+     "bytes": 19863
+    },
+    {
+     "path": "Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/05 - Moment 5 - Trajan takes the Parthian.pdf",
+     "thumb": "thumbs/Week 35/Lesson 2 - Rome's Frontiers Germans, Jews, and Persians/Rome's Edges/05 - Moment 5 - Trajan takes the Parthian.jpg",
+     "activity": "Rome's Edges",
+     "label": "Trajan takes the Parthian capital",
+     "bytes": 19280
+    }
+   ]
+  }
+ ]
+}

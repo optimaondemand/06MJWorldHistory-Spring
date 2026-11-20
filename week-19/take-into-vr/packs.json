@@ -1,0 +1,226 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Mountains and Sea: Why Greece Became Many Cities",
+   "week": 19,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Mountains and Sea: Why Greece Became Many Cities"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-terrain-labeled.jpg",
+       "label": "Main map · Greece and the Aegean",
+       "caption": "Find the long, broken coastline, the island-filled Aegean Sea, and the mountain-rich land between. Notice how many separate regions and cities fit into this small space. Darker, shaded ground is higher.",
+       "credit": "Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "l1-olympia-stadium.jpg",
+       "label": "Olympia",
+       "credit": "Photo: Ruins of Olympia, Greece, Stadium (Wikimedia Commons), CC BY 2.0."
+      }
+     ]
+    },
+    {
+     "name": "Mountains or Sea?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Mountains divided the Greeks"
+      },
+      {
+       "type": "sign",
+       "label": "The sea connected the Greeks"
+      },
+      {
+       "type": "moment",
+       "text": "Greeks became sailors and traders.",
+       "short": "Greeks became sailors and"
+      },
+      {
+       "type": "moment",
+       "text": "Each valley went its own way.",
+       "short": "Each valley went its"
+      },
+      {
+       "type": "moment",
+       "text": "No wide plain let a ruler march an army across the land.",
+       "short": "No wide plain let"
+      },
+      {
+       "type": "moment",
+       "text": "A traveler had to climb a steep pass to reach the next valley.",
+       "short": "A traveler had to"
+      },
+      {
+       "type": "moment",
+       "text": "Greek language, gods, and stories traveled to faraway places.",
+       "short": "Greek language gods and"
+      },
+      {
+       "type": "moment",
+       "text": "A ship could cross the Aegean faster than a farmer could cross a mountain range.",
+       "short": "A ship could cross"
+      }
+     ]
+    },
+    {
+     "name": "Polis or Not?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A polis"
+      },
+      {
+       "type": "sign",
+       "label": "Not a polis"
+      },
+      {
+       "type": "moment",
+       "text": "Sparta, with its farmland, citizens, and gods.",
+       "short": "Sparta with its farmland"
+      },
+      {
+       "type": "moment",
+       "text": "Olympia, the sacred place set aside for Zeus.",
+       "short": "Olympia the sacred place"
+      },
+      {
+       "type": "moment",
+       "text": "All of Greece, as one country with one government.",
+       "short": "All of Greece as"
+      },
+      {
+       "type": "moment",
+       "text": "Athens, a city on the coast of Attica.",
+       "short": "Athens a city on"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Sparta: A Polis Built for War",
+   "week": 19,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Sparta: A Polis Built for War"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-sparta-labeled.jpg",
+       "label": "Main map · Sparta and Its Neighbors",
+       "caption": "Look at the southern peninsula. Sparta sits in Laconia. Messenia lies to the west, on the far side of the mountains. Darker, shaded ground is higher.",
+       "credit": "Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      }
+     ]
+    },
+    {
+     "name": "Story or Fact?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Plutarch's story"
+      },
+      {
+       "type": "sign",
+       "label": "Settled fact"
+      },
+      {
+       "type": "moment",
+       "text": "Lycurgus brought home a set of rules from the oracle at Delphi.",
+       "short": "Lycurgus brought home a"
+      },
+      {
+       "type": "moment",
+       "text": "Nobody agreed on when Lycurgus lived.",
+       "short": "Nobody agreed on when"
+      },
+      {
+       "type": "moment",
+       "text": "The Spartans believed in Lycurgus.",
+       "short": "The Spartans believed in"
+      },
+      {
+       "type": "moment",
+       "text": "Lycurgus traveled to other lands and studied their laws.",
+       "short": "Lycurgus traveled to other"
+      }
+     ]
+    },
+    {
+     "name": "Three Groups in the Spartan Lands",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Spartiates"
+      },
+      {
+       "type": "sign",
+       "label": "Perioikoi"
+      },
+      {
+       "type": "sign",
+       "label": "Helots"
+      },
+      {
+       "type": "moment",
+       "text": "Ate in a common dining group and paid a share of the food.",
+       "short": "Ate in a common"
+      },
+      {
+       "type": "moment",
+       "text": "Worked the fields and gave Sparta a big share of every crop.",
+       "short": "Worked the fields and"
+      },
+      {
+       "type": "moment",
+       "text": "Could take part in the assembly.",
+       "short": "Could take part in"
+      },
+      {
+       "type": "moment",
+       "text": "Made tools and goods, traded, and fought beside the Spartans.",
+       "short": "Made tools and goods"
+      },
+      {
+       "type": "moment",
+       "text": "Free, but with no vote in the assembly.",
+       "short": "Free but with no"
+      },
+      {
+       "type": "moment",
+       "text": "Owned by the city, not by any one Spartan.",
+       "short": "Owned by the city"
+      },
+      {
+       "type": "moment",
+       "text": "Trained for war from the age of seven.",
+       "short": "Trained for war from"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

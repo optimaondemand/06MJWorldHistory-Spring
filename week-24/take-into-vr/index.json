@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 24,
+   "lesson": 1,
+   "title": "The Road to War",
+   "folder": "Week 24/Lesson 1 - The Road to War",
+   "combined": {
+    "path": "Week 24/Lesson 1 - The Road to War/Lesson 1 - all cards.pdf",
+    "bytes": 2138278
+   },
+   "files": [
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Maps and Pictures/01 - Main map Athens, Sparta, and the Cities Between.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Maps and Pictures/01 - Main map Athens, Sparta, and the Cities Between.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Athens, Sparta, and the Cities Between",
+     "bytes": 2122631
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/01 - Sign - Corcyra.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/01 - Sign - Corcyra.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Corcyra",
+     "bytes": 19485
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/02 - Sign - Potidaea.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/02 - Sign - Potidaea.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Potidaea",
+     "bytes": 19209
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/03 - Sign - Megara.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/03 - Sign - Megara.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Megara",
+     "bytes": 19579
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/04 - Sign - The truest cause.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/04 - Sign - The truest cause.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "The truest cause",
+     "bytes": 20140
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/05 - Moment 1 - Athens sent a small.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/05 - Moment 1 - Athens sent a small.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Athens sent a small fleet to help.",
+     "bytes": 19647
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/06 - Moment 2 - Athens answered with a.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/06 - Moment 2 - Athens answered with a.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Athens answered with a siege.",
+     "bytes": 19394
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/07 - Moment 3 - Athenian power kept growing.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/07 - Moment 3 - Athenian power kept growing.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Athenian power kept growing.",
+     "bytes": 19789
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/08 - Moment 4 - Could not use the.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/08 - Moment 4 - Could not use the.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Could not use the harbors or markets of the Athenian empire.",
+     "bytes": 20730
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/09 - Moment 5 - Revolted in BC with.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/09 - Moment 5 - Revolted in BC with.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Revolted in 432 BC with Corinth's help.",
+     "bytes": 20924
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/10 - Moment 6 - Sparta felt afraid even.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/10 - Moment 6 - Sparta felt afraid even.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Sparta felt afraid, even though no one had attacked it.",
+     "bytes": 20257
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/11 - Moment 7 - Asked Athens for help.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/11 - Moment 7 - Asked Athens for help.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "Asked Athens for help against Corinth in 433 BC.",
+     "bytes": 20555
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/12 - Moment 8 - The Megarians called this.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/Sparks and the Truest Cause/12 - Moment 8 - The Megarians called this.jpg",
+     "activity": "Sparks and the Truest Cause",
+     "label": "The Megarians called this a cruel hardship.",
+     "bytes": 19205
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/01 - Moment 1 - Potidaea revolts and Corinth.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/01 - Moment 1 - Potidaea revolts and Corinth.jpg",
+     "activity": "From Quarrel to Peace",
+     "label": "Potidaea revolts and Corinth helps it",
+     "bytes": 19360
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/02 - Moment 2 - Corcyra asks Athens for.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/02 - Moment 2 - Corcyra asks Athens for.jpg",
+     "activity": "From Quarrel to Peace",
+     "label": "Corcyra asks Athens for help against Corinth",
+     "bytes": 19704
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/03 - Moment 3 - The Peloponnesian War begins.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/03 - Moment 3 - The Peloponnesian War begins.jpg",
+     "activity": "From Quarrel to Peace",
+     "label": "The Peloponnesian War begins",
+     "bytes": 19491
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/04 - Moment 4 - Nicias helps to make.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/04 - Moment 4 - Nicias helps to make.jpg",
+     "activity": "From Quarrel to Peace",
+     "label": "Nicias helps to make a peace meant to last fifty years",
+     "bytes": 19536
+    },
+    {
+     "path": "Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/05 - Moment 5 - A plague strikes crowded.pdf",
+     "thumb": "thumbs/Week 24/Lesson 1 - The Road to War/From Quarrel to Peace/05 - Moment 5 - A plague strikes crowded.jpg",
+     "activity": "From Quarrel to Peace",
+     "label": "A plague strikes crowded Athens",
+     "bytes": 19985
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 24,
+   "lesson": 2,
+   "title": "How Athens Lost the War",
+   "folder": "Week 24/Lesson 2 - How Athens Lost the War",
+   "combined": {
+    "path": "Week 24/Lesson 2 - How Athens Lost the War/Lesson 2 - all cards.pdf",
+    "bytes": 1139004
+   },
+   "files": [
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Maps and Pictures/01 - Main map From Melos to the Hellespont.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Maps and Pictures/01 - Main map From Melos to the Hellespont.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · From Melos to the Hellespont",
+     "bytes": 1123573
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Two Athenian Leaders/01 - Sign - Alcibiades.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Two Athenian Leaders/01 - Sign - Alcibiades.jpg",
+     "activity": "Two Athenian Leaders",
+     "label": "Alcibiades",
+     "bytes": 18797
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Two Athenian Leaders/02 - Sign - Nicias.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Two Athenian Leaders/02 - Sign - Nicias.jpg",
+     "activity": "Two Athenian Leaders",
+     "label": "Nicias",
+     "bytes": 18451
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/01 - Moment 1 - Many of Athens allies.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/01 - Moment 1 - Many of Athens allies.jpg",
+     "activity": "From Melos to Persian Gold",
+     "label": "Many of Athens' allies rebel.",
+     "bytes": 19554
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/02 - Moment 2 - Persia offers Sparta money.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/02 - Moment 2 - Persia offers Sparta money.jpg",
+     "activity": "From Melos to Persian Gold",
+     "label": "Persia offers Sparta money for ships.",
+     "bytes": 19244
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/03 - Moment 3 - The great expedition sails.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/03 - Moment 3 - The great expedition sails.jpg",
+     "activity": "From Melos to Persian Gold",
+     "label": "The great expedition sails for Sicily (415 BC).",
+     "bytes": 21366
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/04 - Moment 4 - Athens takes Melos after.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/04 - Moment 4 - Athens takes Melos after.jpg",
+     "activity": "From Melos to Persian Gold",
+     "label": "Athens takes Melos after a siege (416 BC).",
+     "bytes": 20136
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/05 - Moment 5 - Alcibiades runs away to.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/05 - Moment 5 - Alcibiades runs away to.jpg",
+     "activity": "From Melos to Persian Gold",
+     "label": "Alcibiades runs away to Sparta and gives advice.",
+     "bytes": 20489
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/06 - Moment 6 - The Athenian fleet is.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/From Melos to Persian Gold/06 - Moment 6 - The Athenian fleet is.jpg",
+     "activity": "From Melos to Persian Gold",
+     "label": "The Athenian fleet is destroyed at Syracuse (413 BC).",
+     "bytes": 21213
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/01 - Sign - Spartan skill.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/01 - Sign - Spartan skill.jpg",
+     "activity": "Why Athens Lost",
+     "label": "Spartan skill",
+     "bytes": 17671
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/02 - Sign - Persian money.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/02 - Sign - Persian money.jpg",
+     "activity": "Why Athens Lost",
+     "label": "Persian money",
+     "bytes": 18390
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/03 - Sign - Athenian choices.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/03 - Sign - Athenian choices.jpg",
+     "activity": "Why Athens Lost",
+     "label": "Athenian choices",
+     "bytes": 18232
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/04 - Moment 1 - Lysander sailed over while.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/04 - Moment 1 - Lysander sailed over while.jpg",
+     "activity": "Why Athens Lost",
+     "label": "Lysander sailed over while the Athenian crews were scattered on the shore.",
+     "bytes": 19890
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/05 - Moment 2 - The governor at Sardis.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/05 - Moment 2 - The governor at Sardis.jpg",
+     "activity": "Why Athens Lost",
+     "label": "The governor at Sardis offered Sparta money for ships.",
+     "bytes": 19306
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/06 - Moment 3 - Sparta sent a commander.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/06 - Moment 3 - Sparta sent a commander.jpg",
+     "activity": "Why Athens Lost",
+     "label": "Sparta sent a commander to Syracuse and set up a fort inside the land of Athens.",
+     "bytes": 20472
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/07 - Moment 4 - Lysander made friends with.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/07 - Moment 4 - Lysander made friends with.jpg",
+     "activity": "Why Athens Lost",
+     "label": "Lysander made friends with a Persian prince and got more money.",
+     "bytes": 20049
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/08 - Moment 5 - Athens sent a great.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/08 - Moment 5 - Athens sent a great.jpg",
+     "activity": "Why Athens Lost",
+     "label": "Athens sent a great fleet on a long sail to Sicily, a gamble with the whole fleet.",
+     "bytes": 21054
+    },
+    {
+     "path": "Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/09 - Moment 6 - The Athenian crews ignored.pdf",
+     "thumb": "thumbs/Week 24/Lesson 2 - How Athens Lost the War/Why Athens Lost/09 - Moment 6 - The Athenian crews ignored.jpg",
+     "activity": "Why Athens Lost",
+     "label": "The Athenian crews ignored the warning to move to a safer place.",
+     "bytes": 20451
+    }
+   ]
+  }
+ ]
+}

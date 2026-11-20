@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 21,
+   "lesson": 1,
+   "title": "The Ionian Revolt Against Persia and Darius's Revenge",
+   "folder": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge",
+   "combined": {
+    "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Lesson 1 - all cards.pdf",
+    "bytes": 1258834
+   },
+   "files": [
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Maps and Pictures/01 - Main map Ionia and the Aegean Crossing.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Maps and Pictures/01 - Main map Ionia and the Aegean Crossing.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Ionia and the Aegean Crossing",
+     "bytes": 1242034
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/A Merchant of Miletus/01 - Moment 1 - Uneasy I cannot vote.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/A Merchant of Miletus/01 - Moment 1 - Uneasy I cannot vote.jpg",
+     "activity": "A Merchant of Miletus",
+     "label": "Uneasy: I cannot vote on my taxes",
+     "bytes": 20233
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/A Merchant of Miletus/02 - Moment 2 - Content trade is good.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/A Merchant of Miletus/02 - Moment 2 - Content trade is good.jpg",
+     "activity": "A Merchant of Miletus",
+     "label": "Content: trade is good for business",
+     "bytes": 19462
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/A Merchant of Miletus/03 - Moment 3 - Torn I like the.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/A Merchant of Miletus/03 - Moment 3 - Torn I like the.jpg",
+     "activity": "A Merchant of Miletus",
+     "label": "Torn: I like the money but I envy Athens",
+     "bytes": 20003
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/01 - Moment 1 - The Persian fleet wins.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/01 - Moment 1 - The Persian fleet wins.jpg",
+     "activity": "From Naxos to Eretria",
+     "label": "The Persian fleet wins near Lade (494 BC).",
+     "bytes": 20918
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/02 - Moment 2 - Athenian and Eretrian ships.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/02 - Moment 2 - Athenian and Eretrian ships.jpg",
+     "activity": "From Naxos to Eretria",
+     "label": "Athenian and Eretrian ships help the Ionians, and Sardis burns.",
+     "bytes": 19673
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/03 - Moment 3 - Aristagorass attack on Naxos.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/03 - Moment 3 - Aristagorass attack on Naxos.jpg",
+     "activity": "From Naxos to Eretria",
+     "label": "Aristagoras's attack on Naxos fails.",
+     "bytes": 19867
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/04 - Moment 4 - Persia destroys Miletus.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/04 - Moment 4 - Persia destroys Miletus.jpg",
+     "activity": "From Naxos to Eretria",
+     "label": "Persia destroys Miletus.",
+     "bytes": 18805
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/05 - Moment 5 - A Persian fleet crosses.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/05 - Moment 5 - A Persian fleet crosses.jpg",
+     "activity": "From Naxos to Eretria",
+     "label": "A Persian fleet crosses the Aegean and destroys Eretria (490 BC).",
+     "bytes": 21614
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/06 - Moment 6 - Aristagoras gives up his.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/From Naxos to Eretria/06 - Moment 6 - Aristagoras gives up his.jpg",
+     "activity": "From Naxos to Eretria",
+     "label": "Aristagoras gives up his tyranny and calls the Ionian cities to revolt (499 BC).",
+     "bytes": 21366
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/01 - Sign - The Persian view.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/01 - Sign - The Persian view.jpg",
+     "activity": "Two Ways of Seeing the War",
+     "label": "The Persian view",
+     "bytes": 20147
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/02 - Sign - The Greek view.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/02 - Sign - The Greek view.jpg",
+     "activity": "Two Ways of Seeing the War",
+     "label": "The Greek view",
+     "bytes": 19453
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/03 - Moment 1 - Athens sided with the.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/03 - Moment 1 - Athens sided with the.jpg",
+     "activity": "Two Ways of Seeing the War",
+     "label": "Athens sided with the rebels and set one of my cities on fire.",
+     "bytes": 20439
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/04 - Moment 2 - This is a matter.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/04 - Moment 2 - This is a matter.jpg",
+     "activity": "Two Ways of Seeing the War",
+     "label": "This is a matter of freedom.",
+     "bytes": 18951
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/05 - Moment 3 - We must punish the.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/05 - Moment 3 - We must punish the.jpg",
+     "activity": "Two Ways of Seeing the War",
+     "label": "We must punish the cities that burned Sardis.",
+     "bytes": 20067
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/06 - Moment 4 - This is a matter.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/06 - Moment 4 - This is a matter.jpg",
+     "activity": "Two Ways of Seeing the War",
+     "label": "This is a matter of order and punishment.",
+     "bytes": 19577
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/07 - Moment 5 - In Athens men decide.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/07 - Moment 5 - In Athens men decide.jpg",
+     "activity": "Two Ways of Seeing the War",
+     "label": "In Athens, men decide such things for themselves. We should too.",
+     "bytes": 20648
+    },
+    {
+     "path": "Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/08 - Moment 6 - No Greek city should.pdf",
+     "thumb": "thumbs/Week 21/Lesson 1 - The Ionian Revolt Against Persia and Darius's Revenge/Two Ways of Seeing the War/08 - Moment 6 - No Greek city should.jpg",
+     "activity": "Two Ways of Seeing the War",
+     "label": "No Greek city should ever again help my subjects rebel.",
+     "bytes": 20587
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 21,
+   "lesson": 2,
+   "title": "Marathon: Ten Thousand Athenians Against an Empire",
+   "folder": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire",
+   "combined": {
+    "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Lesson 2 - all cards.pdf",
+    "bytes": 2464334
+   },
+   "files": [
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Maps and Pictures/01 - Main map Attica and the Road to Athens.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Maps and Pictures/01 - Main map Attica and the Road to Athens.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Attica and the Road to Athens",
+     "bytes": 1377034
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Maps and Pictures/02 - The plain of Marathon today.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Maps and Pictures/02 - The plain of Marathon today.jpg",
+     "activity": "Maps and Pictures",
+     "label": "The plain of Marathon today",
+     "bytes": 1095705
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Road to Marathon/01 - Moment 1 - The Persians burn the.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Road to Marathon/01 - Moment 1 - The Persians burn the.jpg",
+     "activity": "The Road to Marathon",
+     "label": "The Persians burn the temples of Eretria",
+     "bytes": 19827
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Road to Marathon/02 - Moment 2 - The Persian fleet lands.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Road to Marathon/02 - Moment 2 - The Persian fleet lands.jpg",
+     "activity": "The Road to Marathon",
+     "label": "The Persian fleet lands at Marathon",
+     "bytes": 18640
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Road to Marathon/03 - Moment 3 - The Greek hoplites charge.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Road to Marathon/03 - Moment 3 - The Greek hoplites charge.jpg",
+     "activity": "The Road to Marathon",
+     "label": "The Greek hoplites charge the Persian line",
+     "bytes": 19381
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Road to Marathon/04 - Moment 4 - The Athenian generals vote.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Road to Marathon/04 - Moment 4 - The Athenian generals vote.jpg",
+     "activity": "The Road to Marathon",
+     "label": "The Athenian generals vote on whether to fight",
+     "bytes": 19517
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Tied Vote/01 - Sign - Vote to wait inside the walls.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Tied Vote/01 - Sign - Vote to wait inside the walls.jpg",
+     "activity": "The Tied Vote",
+     "label": "Vote to wait inside the walls",
+     "bytes": 18190
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Tied Vote/02 - Sign - Vote to march out and fight.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/The Tied Vote/02 - Sign - Vote to march out and fight.jpg",
+     "activity": "The Tied Vote",
+     "label": "Vote to march out and fight",
+     "bytes": 19091
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/01 - Sign - From Herodotus.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/01 - Sign - From Herodotus.jpg",
+     "activity": "Record or Legend?",
+     "label": "From Herodotus",
+     "bytes": 18899
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/02 - Sign - From legend or tradition.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/02 - Sign - From legend or tradition.jpg",
+     "activity": "Record or Legend?",
+     "label": "From legend or tradition",
+     "bytes": 18982
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/03 - Moment 1 - A runner ran from.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/03 - Moment 1 - A runner ran from.jpg",
+     "activity": "Record or Legend?",
+     "label": "A runner ran from Marathon to Athens, announced the victory, and died.",
+     "bytes": 20422
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/04 - Moment 2 - Callimachus voted for battle.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/04 - Moment 2 - Callimachus voted for battle.jpg",
+     "activity": "Record or Legend?",
+     "label": "Callimachus voted for battle after Miltiades urged him.",
+     "bytes": 20570
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/05 - Moment 3 - Pheidippides ran to Sparta.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/05 - Moment 3 - Pheidippides ran to Sparta.jpg",
+     "activity": "Record or Legend?",
+     "label": "Pheidippides ran to Sparta to ask for help.",
+     "bytes": 19175
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/06 - Moment 4 - Our modern marathon race.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/06 - Moment 4 - Our modern marathon race.jpg",
+     "activity": "Record or Legend?",
+     "label": "Our modern marathon race remembers the runner who died.",
+     "bytes": 20414
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/07 - Moment 5 - A mound near the.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/07 - Moment 5 - A mound near the.jpg",
+     "activity": "Record or Legend?",
+     "label": "A mound near the plain is said to cover the Athenian dead.",
+     "bytes": 20410
+    },
+    {
+     "path": "Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/08 - Moment 6 - Herodotus says that Athenians.pdf",
+     "thumb": "thumbs/Week 21/Lesson 2 - Marathon Ten Thousand Athenians Against an Empire/Record or Legend/08 - Moment 6 - Herodotus says that Athenians.jpg",
+     "activity": "Record or Legend?",
+     "label": "Herodotus says that 192 Athenians died.",
+     "bytes": 19250
+    }
+   ]
+  }
+ ]
+}

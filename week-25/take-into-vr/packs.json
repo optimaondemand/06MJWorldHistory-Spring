@@ -1,0 +1,244 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Socrates on Trial",
+   "week": 25,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Socrates on Trial"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · Athens After the War",
+       "caption": "Athens, its harbor at Piraeus, and Thebes to the north. The democrats who drove out the Thirty began their return from Thebes.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The line of the exiles' return is approximate."
+      },
+      {
+       "type": "picture",
+       "img": "l1-death-of-socrates.jpg",
+       "label": "The Death of Socrates",
+       "caption": "The painter shows Socrates reaching for the cup while his friends weep around him.",
+       "credit": "Jacques-Louis David, 1787. Metropolitan Museum of Art, New York. Wikimedia Commons, public domain."
+      }
+     ]
+    },
+    {
+     "name": "After the War",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Democracy returns and an amnesty is passed",
+       "short": "Democracy returns and an"
+      },
+      {
+       "type": "moment",
+       "text": "Thrasybulus seizes the harbor at Piraeus",
+       "short": "Thrasybulus seizes the harbor"
+      },
+      {
+       "type": "moment",
+       "text": "Thirty rich Athenians take power",
+       "short": "Thirty rich Athenians take"
+      },
+      {
+       "type": "moment",
+       "text": "Socrates is brought to court",
+       "short": "Socrates is brought to"
+      }
+     ]
+    },
+    {
+     "name": "What Did They Believe?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Socrates"
+      },
+      {
+       "type": "sign",
+       "label": "Some of the sophists"
+      },
+      {
+       "type": "moment",
+       "text": "A good soul matters more than money or fame.",
+       "short": "A good soul matters"
+      },
+      {
+       "type": "moment",
+       "text": "The strong should rule.",
+       "short": "The strong should rule"
+      },
+      {
+       "type": "moment",
+       "text": "Justice is only an agreement between people.",
+       "short": "Justice is only an"
+      },
+      {
+       "type": "moment",
+       "text": "There is a real justice a person can look for.",
+       "short": "There is a real"
+      }
+     ]
+    },
+    {
+     "name": "Weighing the Evidence",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Toward guilty"
+      },
+      {
+       "type": "sign",
+       "label": "Toward not guilty"
+      },
+      {
+       "type": "moment",
+       "text": "Socrates had been a companion of Critias and Alcibiades, who had hurt Athens.",
+       "short": "Socrates had been a"
+      },
+      {
+       "type": "moment",
+       "text": "Socrates had refused an order from the Thirty to help arrest an innocent man.",
+       "short": "Socrates had refused an"
+      },
+      {
+       "type": "moment",
+       "text": "Socrates doubted some democratic customs, such as choosing officials by lot.",
+       "short": "Socrates doubted some democratic"
+      },
+      {
+       "type": "moment",
+       "text": "The poet Aristophanes had made Socrates look foolish and dangerous years before.",
+       "short": "The poet Aristophanes had"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Sparta's Empire and Thebes's Moment",
+   "week": 25,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Sparta's Empire and Thebes's Moment"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-route.png",
+       "label": "Main map · Sparta, Thebes, and the Persian Coast",
+       "caption": "Thebes in Boeotia lies north of Athens. Messenia, in the southwest, was the land Sparta had ruled for centuries. Ionia, on the far coast, was handed back to Persia.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "l2-epaminondas-deathbed.jpg",
+       "label": "The Deathbed of Epaminondas",
+       "caption": "A painter pictures the dying general in his tent with soldiers and friends gathered around him.",
+       "credit": "Isaac Walraven, 1726. Rijksmuseum, Amsterdam. Wikimedia Commons, CC0."
+      }
+     ]
+    },
+    {
+     "name": "What Greeks Hoped For, and What They Got",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What Greeks hoped for"
+      },
+      {
+       "type": "sign",
+       "label": "What they got"
+      },
+      {
+       "type": "moment",
+       "text": "Friendly oligarchs put in power",
+       "short": "Friendly oligarchs put in"
+      },
+      {
+       "type": "moment",
+       "text": "Freedom from Athens",
+       "short": "Freedom from Athens"
+      },
+      {
+       "type": "moment",
+       "text": "Spartan officers giving orders",
+       "short": "Spartan officers giving orders"
+      },
+      {
+       "type": "moment",
+       "text": "Cities left to govern themselves",
+       "short": "Cities left to govern"
+      }
+     ]
+    },
+    {
+     "name": "Sparta on Top",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Sparta beats Athens and takes over its empire (404 BC).",
+       "short": "Sparta beats Athens and"
+      },
+      {
+       "type": "moment",
+       "text": "Thebes, Corinth, Argos, and Athens go to war against Sparta.",
+       "short": "Thebes Corinth Argos and"
+      },
+      {
+       "type": "moment",
+       "text": "Sparta seizes the high fort of Thebes by trick (382 BC).",
+       "short": "Sparta seizes the high"
+      },
+      {
+       "type": "moment",
+       "text": "The Thebans rise up and throw out the garrison.",
+       "short": "The Thebans rise up"
+      },
+      {
+       "type": "moment",
+       "text": "The Persian king's terms end the war (387 BC).",
+       "short": "The Persian kings terms"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The promise comes first"
+      },
+      {
+       "type": "sign",
+       "label": "Power makes promises hard to keep"
+      },
+      {
+       "type": "sign",
+       "label": "The strong will break them anyway"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Solon Weakens the Athenian Aristocracy",
+   "week": 20,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Solon Weakens the Athenian Aristocracy"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-main.png",
+       "label": "Main map · Athens and Its Neighbors",
+       "caption": "Find Athens on the eastern coast, facing the Aegean Sea. Compare its position with Sparta, far to the south.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      }
+     ]
+    },
+    {
+     "name": "Who Was Pleased?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Pleased"
+      },
+      {
+       "type": "sign",
+       "label": "Upset"
+      },
+      {
+       "type": "sign",
+       "label": "Both pleased and upset"
+      },
+      {
+       "type": "moment",
+       "text": "A rich man who had lent money to many farmers.",
+       "short": "A rich man who"
+      },
+      {
+       "type": "moment",
+       "text": "An Athenian who had been sold as a slave in a foreign land because of a debt.",
+       "short": "An Athenian who had"
+      },
+      {
+       "type": "moment",
+       "text": "A poor farmer who had hoped Solon would divide the rich men's land.",
+       "short": "A poor farmer who"
+      }
+     ]
+    },
+    {
+     "name": "Who Could Rule?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Before Solon: birth decided"
+      },
+      {
+       "type": "sign",
+       "label": "After Solon: wealth decided"
+      },
+      {
+       "type": "moment",
+       "text": "The best land and the highest offices belonged to a few families.",
+       "short": "The best land and"
+      },
+      {
+       "type": "moment",
+       "text": "A rich man from a family that was not noble could rise.",
+       "short": "A rich man from"
+      },
+      {
+       "type": "moment",
+       "text": "The nine rulers were chosen from among the aristocrats.",
+       "short": "The nine rulers were"
+      },
+      {
+       "type": "moment",
+       "text": "Citizens were sorted into four classes by the crops their land produced.",
+       "short": "Citizens were sorted into"
+      },
+      {
+       "type": "moment",
+       "text": "Middle farmers could hold lower offices.",
+       "short": "Middle farmers could hold"
+      },
+      {
+       "type": "moment",
+       "text": "The highest offices went to the men with the biggest farms.",
+       "short": "The highest offices went"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "It was justice",
+       "short": "It was justice"
+      },
+      {
+       "type": "moment",
+       "text": "It was only a compromise",
+       "short": "It was only a"
+      },
+      {
+       "type": "moment",
+       "text": "Being fair and being liked are different things",
+       "short": "Being fair and being"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Cleisthenes Invents Democracy",
+   "week": 20,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Cleisthenes Invents Democracy"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-main.png",
+       "label": "Main map · Athens and Attica",
+       "caption": "Athens sits near the coast, with the harbor of Piraeus close by. Sparta lies far to the south.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      }
+     ]
+    },
+    {
+     "name": "From Tyrant to the People",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Cleisthenes returns in triumph.",
+       "short": "Cleisthenes returns in triumph"
+      },
+      {
+       "type": "moment",
+       "text": "A Spartan army drives Hippias out (510 BC).",
+       "short": "A Spartan army drives"
+      },
+      {
+       "type": "moment",
+       "text": "Hippias's brother is killed (514 BC), and Hippias turns harsh.",
+       "short": "Hippiass brother is killed"
+      },
+      {
+       "type": "moment",
+       "text": "The people trap the Spartans on the Acropolis.",
+       "short": "The people trap the"
+      },
+      {
+       "type": "moment",
+       "text": "Cleisthenes asks ordinary Athenians for help against his rival Isagoras.",
+       "short": "Cleisthenes asks ordinary Athenians"
+      },
+      {
+       "type": "moment",
+       "text": "A Spartan king arrives to help Isagoras.",
+       "short": "A Spartan king arrives"
+      }
+     ]
+    },
+    {
+     "name": "Who Helped Rule?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Could help rule"
+      },
+      {
+       "type": "sign",
+       "label": "Was left out"
+      },
+      {
+       "type": "moment",
+       "text": "A woman born in Athens.",
+       "short": "A woman born in"
+      },
+      {
+       "type": "moment",
+       "text": "The poorest free man born in Athens, a laborer.",
+       "short": "The poorest free man"
+      },
+      {
+       "type": "moment",
+       "text": "A foreigner whose family had lived in Athens for years.",
+       "short": "A foreigner whose family"
+      },
+      {
+       "type": "moment",
+       "text": "A free man from the hills of Attica, born in Athens.",
+       "short": "A free man from"
+      },
+      {
+       "type": "moment",
+       "text": "A slave who worked in an Athenian home.",
+       "short": "A slave who worked"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Yes, a good system includes everyone",
+       "short": "Yes a good system"
+      },
+      {
+       "type": "moment",
+       "text": "No, a first step still counts",
+       "short": "No a first step"
+      },
+      {
+       "type": "moment",
+       "text": "Both are true",
+       "short": "Both are true"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

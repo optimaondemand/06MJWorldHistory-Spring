@@ -1,0 +1,242 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Carthage Destroyed, Greece Conquered",
+   "week": 31,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Carthage Destroyed, Greece Conquered"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · Rome, Carthage and Greece",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Places are approximate."
+      }
+     ]
+    },
+    {
+     "name": "Was Carthage a Threat?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "No threat"
+      },
+      {
+       "type": "sign",
+       "label": "Mixed"
+      },
+      {
+       "type": "sign",
+       "label": "A reason to fear it"
+      },
+      {
+       "type": "moment",
+       "text": "Carthage's farms and markets were thriving again.",
+       "short": "Carthages farms and markets"
+      },
+      {
+       "type": "moment",
+       "text": "Romans still remembered Hannibal.",
+       "short": "Romans still remembered Hannibal"
+      },
+      {
+       "type": "moment",
+       "text": "Carthage had no fleet and no empire.",
+       "short": "Carthage had no fleet"
+      }
+     ]
+    },
+    {
+     "name": "Gainers and Losers",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Gained from the wars"
+      },
+      {
+       "type": "sign",
+       "label": "Lost from the wars"
+      },
+      {
+       "type": "moment",
+       "text": "Rich Romans who bought up farmland.",
+       "short": "Rich Romans who bought"
+      },
+      {
+       "type": "moment",
+       "text": "Families who drifted to Rome and found little work.",
+       "short": "Families who drifted to"
+      },
+      {
+       "type": "moment",
+       "text": "The city of Rome, as the wealth of the world flowed in.",
+       "short": "The city of Rome"
+      },
+      {
+       "type": "moment",
+       "text": "Governors who squeezed the people they ruled.",
+       "short": "Governors who squeezed the"
+      },
+      {
+       "type": "moment",
+       "text": "Free farmers who sold their land.",
+       "short": "Free farmers who sold"
+      },
+      {
+       "type": "moment",
+       "text": "A farmer who was away across the sea for years.",
+       "short": "A farmer who was"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Carthaginians and Greeks"
+      },
+      {
+       "type": "sign",
+       "label": "The Roman poor"
+      },
+      {
+       "type": "sign",
+       "label": "Everyone, Rome included"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Marius and the Army of the Poor",
+   "week": 31,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Marius and the Army of the Poor"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l3-map-route.png",
+       "label": "Main map · Numidia, Italy and Gaul",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Places are approximate."
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Someone who will not take bribes",
+       "short": "Someone who will not"
+      },
+      {
+       "type": "moment",
+       "text": "Someone who will end the war",
+       "short": "Someone who will end"
+      },
+      {
+       "type": "moment",
+       "text": "Someone who knows how the Senate works",
+       "short": "Someone who knows how"
+      }
+     ]
+    },
+    {
+     "name": "The Army Changes",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Before Marius"
+      },
+      {
+       "type": "sign",
+       "label": "After Marius"
+      },
+      {
+       "type": "moment",
+       "text": "Soldiers saw themselves as citizens who served Rome.",
+       "short": "Soldiers saw themselves as"
+      },
+      {
+       "type": "moment",
+       "text": "Only men who owned some land could join.",
+       "short": "Only men who owned"
+      },
+      {
+       "type": "moment",
+       "text": "The state gave soldiers their weapons and armor.",
+       "short": "The state gave soldiers"
+      },
+      {
+       "type": "moment",
+       "text": "A soldier could go back to his own farm when his service ended.",
+       "short": "A soldier could go"
+      },
+      {
+       "type": "moment",
+       "text": "Men with no property could join.",
+       "short": "Men with no property"
+      },
+      {
+       "type": "moment",
+       "text": "A veteran with no land needed his general to help him.",
+       "short": "A veteran with no"
+      }
+     ]
+    },
+    {
+     "name": "Emergency After Emergency",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Sulla leads his army into Rome.",
+       "short": "Sulla leads his army"
+      },
+      {
+       "type": "moment",
+       "text": "Marius is elected consul and ends the war.",
+       "short": "Marius is elected consul"
+      },
+      {
+       "type": "moment",
+       "text": "The Italian allies revolt in the Social War.",
+       "short": "The Italian allies revolt"
+      },
+      {
+       "type": "moment",
+       "text": "Marius defeats the Cimbri and the Teutones.",
+       "short": "Marius defeats the Cimbri"
+      },
+      {
+       "type": "moment",
+       "text": "Jugurtha bribes Roman officials in Numidia.",
+       "short": "Jugurtha bribes Roman officials"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

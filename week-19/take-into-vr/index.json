@@ -1,0 +1,264 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 19,
+   "lesson": 1,
+   "title": "Mountains and Sea: Why Greece Became Many Cities",
+   "folder": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities",
+   "combined": {
+    "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Lesson 1 - all cards.pdf",
+    "bytes": 486293
+   },
+   "files": [
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Maps and Pictures/01 - Main map Greece and the Aegean.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Maps and Pictures/01 - Main map Greece and the Aegean.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Greece and the Aegean",
+     "bytes": 323336
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Maps and Pictures/02 - Olympia.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Maps and Pictures/02 - Olympia.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Olympia",
+     "bytes": 170386
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/01 - Sign - Mountains divided the Greeks.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/01 - Sign - Mountains divided the Greeks.jpg",
+     "activity": "Mountains or Sea?",
+     "label": "Mountains divided the Greeks",
+     "bytes": 20230
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/02 - Sign - The sea connected the Greeks.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/02 - Sign - The sea connected the Greeks.jpg",
+     "activity": "Mountains or Sea?",
+     "label": "The sea connected the Greeks",
+     "bytes": 19838
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/03 - Moment 1 - Greeks became sailors and.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/03 - Moment 1 - Greeks became sailors and.jpg",
+     "activity": "Mountains or Sea?",
+     "label": "Greeks became sailors and traders.",
+     "bytes": 19373
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/04 - Moment 2 - Each valley went its.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/04 - Moment 2 - Each valley went its.jpg",
+     "activity": "Mountains or Sea?",
+     "label": "Each valley went its own way.",
+     "bytes": 19561
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/05 - Moment 3 - No wide plain let.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/05 - Moment 3 - No wide plain let.jpg",
+     "activity": "Mountains or Sea?",
+     "label": "No wide plain let a ruler march an army across the land.",
+     "bytes": 20319
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/06 - Moment 4 - A traveler had to.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/06 - Moment 4 - A traveler had to.jpg",
+     "activity": "Mountains or Sea?",
+     "label": "A traveler had to climb a steep pass to reach the next valley.",
+     "bytes": 20752
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/07 - Moment 5 - Greek language gods and.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/07 - Moment 5 - Greek language gods and.jpg",
+     "activity": "Mountains or Sea?",
+     "label": "Greek language, gods, and stories traveled to faraway places.",
+     "bytes": 20646
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/08 - Moment 6 - A ship could cross.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Mountains or Sea/08 - Moment 6 - A ship could cross.jpg",
+     "activity": "Mountains or Sea?",
+     "label": "A ship could cross the Aegean faster than a farmer could cross a mountain range.",
+     "bytes": 20016
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/01 - Sign - A polis.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/01 - Sign - A polis.jpg",
+     "activity": "Polis or Not?",
+     "label": "A polis",
+     "bytes": 17563
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/02 - Sign - Not a polis.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/02 - Sign - Not a polis.jpg",
+     "activity": "Polis or Not?",
+     "label": "Not a polis",
+     "bytes": 17663
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/03 - Moment 1 - Sparta with its farmland.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/03 - Moment 1 - Sparta with its farmland.jpg",
+     "activity": "Polis or Not?",
+     "label": "Sparta, with its farmland, citizens, and gods.",
+     "bytes": 20128
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/04 - Moment 2 - Olympia the sacred place.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/04 - Moment 2 - Olympia the sacred place.jpg",
+     "activity": "Polis or Not?",
+     "label": "Olympia, the sacred place set aside for Zeus.",
+     "bytes": 20362
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/05 - Moment 3 - All of Greece as.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/05 - Moment 3 - All of Greece as.jpg",
+     "activity": "Polis or Not?",
+     "label": "All of Greece, as one country with one government.",
+     "bytes": 21656
+    },
+    {
+     "path": "Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/06 - Moment 4 - Athens a city on.pdf",
+     "thumb": "thumbs/Week 19/Lesson 1 - Mountains and Sea Why Greece Became Many Cities/Polis or Not/06 - Moment 4 - Athens a city on.jpg",
+     "activity": "Polis or Not?",
+     "label": "Athens, a city on the coast of Attica.",
+     "bytes": 19265
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 19,
+   "lesson": 2,
+   "title": "Sparta: A Polis Built for War",
+   "folder": "Week 19/Lesson 2 - Sparta A Polis Built for War",
+   "combined": {
+    "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Lesson 2 - all cards.pdf",
+    "bytes": 285709
+   },
+   "files": [
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Maps and Pictures/01 - Main map Sparta and Its Neighbors.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Maps and Pictures/01 - Main map Sparta and Its Neighbors.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Sparta and Its Neighbors",
+     "bytes": 270151
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/01 - Sign - Plutarch's story.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/01 - Sign - Plutarch's story.jpg",
+     "activity": "Story or Fact?",
+     "label": "Plutarch's story",
+     "bytes": 19839
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/02 - Sign - Settled fact.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/02 - Sign - Settled fact.jpg",
+     "activity": "Story or Fact?",
+     "label": "Settled fact",
+     "bytes": 19081
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/03 - Moment 1 - Lycurgus brought home a.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/03 - Moment 1 - Lycurgus brought home a.jpg",
+     "activity": "Story or Fact?",
+     "label": "Lycurgus brought home a set of rules from the oracle at Delphi.",
+     "bytes": 20569
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/04 - Moment 2 - Nobody agreed on when.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/04 - Moment 2 - Nobody agreed on when.jpg",
+     "activity": "Story or Fact?",
+     "label": "Nobody agreed on when Lycurgus lived.",
+     "bytes": 20200
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/05 - Moment 3 - The Spartans believed in.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/05 - Moment 3 - The Spartans believed in.jpg",
+     "activity": "Story or Fact?",
+     "label": "The Spartans believed in Lycurgus.",
+     "bytes": 20108
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/06 - Moment 4 - Lycurgus traveled to other.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Story or Fact/06 - Moment 4 - Lycurgus traveled to other.jpg",
+     "activity": "Story or Fact?",
+     "label": "Lycurgus traveled to other lands and studied their laws.",
+     "bytes": 19890
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/01 - Sign - Spartiates.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/01 - Sign - Spartiates.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Spartiates",
+     "bytes": 19488
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/02 - Sign - Perioikoi.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/02 - Sign - Perioikoi.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Perioikoi",
+     "bytes": 19057
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/03 - Sign - Helots.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/03 - Sign - Helots.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Helots",
+     "bytes": 19053
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/04 - Moment 1 - Ate in a common.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/04 - Moment 1 - Ate in a common.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Ate in a common dining group and paid a share of the food.",
+     "bytes": 20232
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/05 - Moment 2 - Worked the fields and.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/05 - Moment 2 - Worked the fields and.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Worked the fields and gave Sparta a big share of every crop.",
+     "bytes": 19656
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/06 - Moment 3 - Could take part in.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/06 - Moment 3 - Could take part in.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Could take part in the assembly.",
+     "bytes": 20374
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/07 - Moment 4 - Made tools and goods.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/07 - Moment 4 - Made tools and goods.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Made tools and goods, traded, and fought beside the Spartans.",
+     "bytes": 19875
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/08 - Moment 5 - Free but with no.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/08 - Moment 5 - Free but with no.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Free, but with no vote in the assembly.",
+     "bytes": 20982
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/09 - Moment 6 - Owned by the city.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/09 - Moment 6 - Owned by the city.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Owned by the city, not by any one Spartan.",
+     "bytes": 19989
+    },
+    {
+     "path": "Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/10 - Moment 7 - Trained for war from.pdf",
+     "thumb": "thumbs/Week 19/Lesson 2 - Sparta A Polis Built for War/Three Groups in the Spartan Lands/10 - Moment 7 - Trained for war from.jpg",
+     "activity": "Three Groups in the Spartan Lands",
+     "label": "Trained for war from the age of seven.",
+     "bytes": 19977
+    }
+   ]
+  }
+ ]
+}

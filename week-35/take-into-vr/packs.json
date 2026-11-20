@@ -1,0 +1,231 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "The Pax Romana: Governing an Empire",
+   "week": 35,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "The Pax Romana: Governing an Empire"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-empire.png",
+       "label": "Main map · The Roman Empire about AD 117",
+       "caption": "The empire at its greatest size, from Britain in the northwest to Syria in the east.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Rivers: Natural Earth 1:50m, public domain."
+      }
+     ]
+    },
+    {
+     "name": "Roman Builders",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Roman roads"
+      },
+      {
+       "type": "sign",
+       "label": "The emperor's post"
+      },
+      {
+       "type": "sign",
+       "label": "Aqueducts"
+      },
+      {
+       "type": "sign",
+       "label": "Roman concrete"
+      }
+     ]
+    },
+    {
+     "name": "Three Tools of the Peace",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Soldiers"
+      },
+      {
+       "type": "sign",
+       "label": "Roads"
+      },
+      {
+       "type": "sign",
+       "label": "Law"
+      },
+      {
+       "type": "moment",
+       "text": "Was written down and applied to everyone in the same way.",
+       "short": "Was written down and"
+      },
+      {
+       "type": "moment",
+       "text": "Brought silks, spices, and grain to the cities.",
+       "short": "Brought silks spices and"
+      },
+      {
+       "type": "moment",
+       "text": "Were stationed at the borders, not in the cities.",
+       "short": "Were stationed at the"
+      },
+      {
+       "type": "moment",
+       "text": "Were paid in a silver coin used across the empire.",
+       "short": "Were paid in a"
+      },
+      {
+       "type": "moment",
+       "text": "Let messengers change horses at stations.",
+       "short": "Let messengers change horses"
+      },
+      {
+       "type": "moment",
+       "text": "Let a property owner expect the courts to protect what was theirs.",
+       "short": "Let a property owner"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Yes, safety and law matter to millions",
+       "short": "Yes safety and law"
+      },
+      {
+       "type": "moment",
+       "text": "No, people who cannot choose are not truly free",
+       "short": "No people who cannot"
+      },
+      {
+       "type": "moment",
+       "text": "It depends on the ruler",
+       "short": "It depends on the"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Rome's Frontiers: Germans, Jews, and Persians",
+   "week": 35,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Rome's Frontiers: Germans, Jews, and Persians"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l3-map-frontiers.png",
+       "label": "Main map · Rome's Frontiers",
+       "caption": "The places in this lesson, from Britain in the northwest to Han China at the far end of the Silk Road.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Rivers: Natural Earth 1:50m, public domain. The Silk Road is drawn by hand and is approximate."
+      }
+     ]
+    },
+    {
+     "name": "Where Rome Held and Where It Stopped",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rome held it"
+      },
+      {
+       "type": "sign",
+       "label": "Rome never took it"
+      },
+      {
+       "type": "moment",
+       "text": "Germany as far as the Elbe.",
+       "short": "Germany as far as"
+      },
+      {
+       "type": "moment",
+       "text": "The far north of Britain, where the Caledonians lived.",
+       "short": "The far north of"
+      },
+      {
+       "type": "moment",
+       "text": "The Rhine and Danube frontier.",
+       "short": "The Rhine and Danube"
+      },
+      {
+       "type": "moment",
+       "text": "Southern Britain.",
+       "short": "Southern Britain"
+      }
+     ]
+    },
+    {
+     "name": "Rome and the Silk Road",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rome"
+      },
+      {
+       "type": "sign",
+       "label": "Parthia"
+      },
+      {
+       "type": "sign",
+       "label": "Han China"
+      },
+      {
+       "type": "sign",
+       "label": "The Silk Road"
+      }
+     ]
+    },
+    {
+     "name": "Rome's Edges",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Claudius sends an army to conquer Britain",
+       "short": "Claudius sends an army"
+      },
+      {
+       "type": "moment",
+       "text": "The Persian king captures Emperor Valerian",
+       "short": "The Persian king captures"
+      },
+      {
+       "type": "moment",
+       "text": "Arminius destroys the Roman force in Germany",
+       "short": "Arminius destroys the Roman"
+      },
+      {
+       "type": "moment",
+       "text": "Titus breaks into Jerusalem",
+       "short": "Titus breaks into Jerusalem"
+      },
+      {
+       "type": "moment",
+       "text": "Trajan takes the Parthian capital",
+       "short": "Trajan takes the Parthian"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

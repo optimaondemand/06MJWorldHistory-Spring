@@ -1,0 +1,232 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Christianity in the Roman World",
+   "week": 36,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Christianity in the Roman World"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · Where the Story Happens",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The sea line is approximate."
+      },
+      {
+       "type": "picture",
+       "img": "l1-good-shepherd.jpg",
+       "label": "The Good Shepherd",
+       "caption": "A wall painting from a Roman catacomb, made in the 200s AD.",
+       "credit": "As printed in Wilpert, Die Malereien der Katakomben Roms (1903). Wikimedia Commons, public domain."
+      }
+     ]
+    },
+    {
+     "name": "The Movement Begins",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "His followers say he has risen from the dead",
+       "short": "His followers say he"
+      },
+      {
+       "type": "moment",
+       "text": "The movement spreads to other towns",
+       "short": "The movement spreads to"
+      },
+      {
+       "type": "moment",
+       "text": "Jesus teaches in Galilee and crowds follow him",
+       "short": "Jesus teaches in Galilee"
+      },
+      {
+       "type": "moment",
+       "text": "The apostles begin to teach in Jerusalem",
+       "short": "The apostles begin to"
+      }
+     ]
+    },
+    {
+     "name": "Paul's Choice",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Yes. They must follow all the Jewish laws.",
+       "short": "Yes They must follow"
+      },
+      {
+       "type": "moment",
+       "text": "No. They can join without following all of them.",
+       "short": "No They can join"
+      }
+     ]
+    },
+    {
+     "name": "Fear and Growth",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Why Rome distrusted Christians"
+      },
+      {
+       "type": "sign",
+       "label": "Why the faith kept growing"
+      },
+      {
+       "type": "moment",
+       "text": "They would not offer a sacrifice to the emperor's spirit.",
+       "short": "They would not offer"
+      },
+      {
+       "type": "moment",
+       "text": "Many chose to die as martyrs, and crowds noticed.",
+       "short": "Many chose to die"
+      },
+      {
+       "type": "moment",
+       "text": "They welcomed slaves and free people, women and men, poor and rich.",
+       "short": "They welcomed slaves and"
+      },
+      {
+       "type": "moment",
+       "text": "They would not worship the old gods.",
+       "short": "They would not worship"
+      },
+      {
+       "type": "moment",
+       "text": "They looked after the sick and the poor when others ran away.",
+       "short": "They looked after the"
+      },
+      {
+       "type": "moment",
+       "text": "They met in private houses, and rumors spread.",
+       "short": "They met in private"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Constantine and the Christian Empire",
+   "week": 36,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Constantine and the Christian Empire"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l3-map-route.png",
+       "label": "Main map · The Empire and Beyond",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Place positions are approximate."
+      },
+      {
+       "type": "picture",
+       "img": "l3-constantine-head.jpg",
+       "label": "Constantine",
+       "caption": "A colossal bronze head, part of a statue made in the 300s AD.",
+       "credit": "Capitoline Museums, Rome. Photo: D. Benjamin Miller, Wikimedia Commons, public domain."
+      }
+     ]
+    },
+    {
+     "name": "What Constantine Did and Did Not Do",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "He did this"
+      },
+      {
+       "type": "sign",
+       "label": "He did not do this"
+      },
+      {
+       "type": "moment",
+       "text": "Made Sunday a day of rest.",
+       "short": "Made Sunday a day"
+      },
+      {
+       "type": "moment",
+       "text": "Closed the old temples.",
+       "short": "Closed the old temples"
+      },
+      {
+       "type": "moment",
+       "text": "Excused Christian leaders from certain taxes.",
+       "short": "Excused Christian leaders from"
+      },
+      {
+       "type": "moment",
+       "text": "Made everyone become Christian.",
+       "short": "Made everyone become Christian"
+      },
+      {
+       "type": "moment",
+       "text": "Gave money to build great churches.",
+       "short": "Gave money to build"
+      }
+     ]
+    },
+    {
+     "name": "From Diocletian to Constantine",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Constantine and Licinius agree to end the persecution",
+       "short": "Constantine and Licinius agree"
+      },
+      {
+       "type": "moment",
+       "text": "The Great Persecution begins",
+       "short": "The Great Persecution begins"
+      },
+      {
+       "type": "moment",
+       "text": "Constantine dedicates a new capital",
+       "short": "Constantine dedicates a new"
+      },
+      {
+       "type": "moment",
+       "text": "Constantine calls the bishops to a council",
+       "short": "Constantine calls the bishops"
+      },
+      {
+       "type": "moment",
+       "text": "Constantine wins at the bridge",
+       "short": "Constantine wins at the"
+      },
+      {
+       "type": "moment",
+       "text": "Soldiers in Britain declare Constantine emperor",
+       "short": "Soldiers in Britain declare"
+      },
+      {
+       "type": "moment",
+       "text": "Diocletian becomes emperor",
+       "short": "Diocletian becomes emperor"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 28,
+   "lesson": 1,
+   "title": "From Romulus to the Republic",
+   "folder": "Week 28/Lesson 1 - From Romulus to the Republic",
+   "combined": {
+    "path": "Week 28/Lesson 1 - From Romulus to the Republic/Lesson 1 - all cards.pdf",
+    "bytes": 1583742
+   },
+   "files": [
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Maps and Pictures/01 - Main map Italy and the Site of Rome.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Maps and Pictures/01 - Main map Italy and the Site of Rome.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Italy and the Site of Rome",
+     "bytes": 1565991
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/QUICK CHECK-IN/01 - Moment 1 - To feel proud of.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/QUICK CHECK-IN/01 - Moment 1 - To feel proud of.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "To feel proud of where they come from",
+     "bytes": 20149
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/QUICK CHECK-IN/02 - Moment 2 - To explain a beginning.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/QUICK CHECK-IN/02 - Moment 2 - To explain a beginning.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "To explain a beginning no one remembers",
+     "bytes": 19711
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/QUICK CHECK-IN/03 - Moment 3 - To show what a.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/QUICK CHECK-IN/03 - Moment 3 - To show what a.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "To show what a good citizen is like",
+     "bytes": 19749
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/01 - Sign - A story the Romans told.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/01 - Sign - A story the Romans told.jpg",
+     "activity": "Legend or Evidence?",
+     "label": "A story the Romans told",
+     "bytes": 20308
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/02 - Sign - Something diggers have found.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/02 - Sign - Something diggers have found.jpg",
+     "activity": "Legend or Evidence?",
+     "label": "Something diggers have found",
+     "bytes": 20960
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/03 - Moment 1 - A Trojan prince sailed.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/03 - Moment 1 - A Trojan prince sailed.jpg",
+     "activity": "Legend or Evidence?",
+     "label": "A Trojan prince sailed to Italy from a burning city.",
+     "bytes": 20887
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/04 - Moment 2 - A small village once.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/04 - Moment 2 - A small village once.jpg",
+     "activity": "Legend or Evidence?",
+     "label": "A small village once stood on the hills.",
+     "bytes": 19927
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/05 - Moment 3 - Twin brothers raised by.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/05 - Moment 3 - Twin brothers raised by.jpg",
+     "activity": "Legend or Evidence?",
+     "label": "Twin brothers raised by a wolf founded the city.",
+     "bytes": 20753
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/06 - Moment 4 - Huts on the Roman.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Legend or Evidence/06 - Moment 4 - Huts on the Roman.jpg",
+     "activity": "Legend or Evidence?",
+     "label": "Huts on the Roman hills from about that time.",
+     "bytes": 20354
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/01 - Moment 1 - The Romans rise up.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/01 - Moment 1 - The Romans rise up.jpg",
+     "activity": "From King to Tribunes",
+     "label": "The Romans rise up, and the king flees (509 BC).",
+     "bytes": 21940
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/02 - Moment 2 - The plebeians march out.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/02 - Moment 2 - The plebeians march out.jpg",
+     "activity": "From King to Tribunes",
+     "label": "The plebeians march out of the city and refuse to fight or work (494 BC).",
+     "bytes": 22588
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/03 - Moment 3 - The kings son wrongs.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/03 - Moment 3 - The kings son wrongs.jpg",
+     "activity": "From King to Tribunes",
+     "label": "The king's son wrongs Lucretia, and Brutus swears an oath.",
+     "bytes": 21057
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/04 - Moment 4 - The plebeians win the.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/04 - Moment 4 - The plebeians win the.jpg",
+     "activity": "From King to Tribunes",
+     "label": "The plebeians win the right to choose officials of their own, called tribunes.",
+     "bytes": 20947
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/05 - Moment 5 - Rome chooses two consuls.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/From King to Tribunes/05 - Moment 5 - Rome chooses two consuls.jpg",
+     "activity": "From King to Tribunes",
+     "label": "Rome chooses two consuls, each to serve for one year.",
+     "bytes": 21416
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Your View/01 - Sign - Taking turns.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Your View/01 - Sign - Taking turns.jpg",
+     "activity": "Your View",
+     "label": "Taking turns",
+     "bytes": 18932
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Your View/02 - Sign - Listening to the other side.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Your View/02 - Sign - Listening to the other side.jpg",
+     "activity": "Your View",
+     "label": "Listening to the other side",
+     "bytes": 18173
+    },
+    {
+     "path": "Week 28/Lesson 1 - From Romulus to the Republic/Your View/03 - Sign - Obeying the law.pdf",
+     "thumb": "thumbs/Week 28/Lesson 1 - From Romulus to the Republic/Your View/03 - Sign - Obeying the law.jpg",
+     "activity": "Your View",
+     "label": "Obeying the law",
+     "bytes": 19416
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 28,
+   "lesson": 2,
+   "title": "Consuls, Senate, and People",
+   "folder": "Week 28/Lesson 2 - Consuls, Senate, and People",
+   "combined": {
+    "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Lesson 2 - all cards.pdf",
+    "bytes": 1254331
+   },
+   "files": [
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Maps and Pictures/01 - Main map Rome, Athens and Sparta.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Maps and Pictures/01 - Main map Rome, Athens and Sparta.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Rome, Athens and Sparta",
+     "bytes": 1153922
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Maps and Pictures/02 - The city of Rome The hills, the Tiber and the Forum.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Maps and Pictures/02 - The city of Rome The hills, the Tiber and the Forum.jpg",
+     "activity": "Maps and Pictures",
+     "label": "The city of Rome · The hills, the Tiber and the Forum",
+     "bytes": 107389
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/01 - Sign - Consuls.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/01 - Sign - Consuls.jpg",
+     "activity": "How Rome Shared Power",
+     "label": "Consuls",
+     "bytes": 18423
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/02 - Sign - Dictator.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/02 - Sign - Dictator.jpg",
+     "activity": "How Rome Shared Power",
+     "label": "Dictator",
+     "bytes": 18461
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/03 - Sign - Senate.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/03 - Sign - Senate.jpg",
+     "activity": "How Rome Shared Power",
+     "label": "Senate",
+     "bytes": 18176
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/04 - Sign - Assemblies.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/04 - Sign - Assemblies.jpg",
+     "activity": "How Rome Shared Power",
+     "label": "Assemblies",
+     "bytes": 18540
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/05 - Sign - Tribunes.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/How Rome Shared Power/05 - Sign - Tribunes.jpg",
+     "activity": "How Rome Shared Power",
+     "label": "Tribunes",
+     "bytes": 18755
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/01 - Sign - Could vote and run for office.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/01 - Sign - Could vote and run for office.jpg",
+     "activity": "Who Counted?",
+     "label": "Could vote and run for office",
+     "bytes": 19661
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/02 - Sign - Shut out of voting and office.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/02 - Sign - Shut out of voting and office.jpg",
+     "activity": "Who Counted?",
+     "label": "Shut out of voting and office",
+     "bytes": 19923
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/03 - Moment 1 - A foreigner who was.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/03 - Moment 1 - A foreigner who was.jpg",
+     "activity": "Who Counted?",
+     "label": "A foreigner who was not a citizen.",
+     "bytes": 20316
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/04 - Moment 2 - A plebeian farmer in.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/04 - Moment 2 - A plebeian farmer in.jpg",
+     "activity": "Who Counted?",
+     "label": "A plebeian farmer, in time.",
+     "bytes": 19721
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/05 - Moment 3 - A slave.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/05 - Moment 3 - A slave.jpg",
+     "activity": "Who Counted?",
+     "label": "A slave.",
+     "bytes": 19173
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/06 - Moment 4 - A free adult man.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/06 - Moment 4 - A free adult man.jpg",
+     "activity": "Who Counted?",
+     "label": "A free adult man who was a citizen.",
+     "bytes": 21195
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/07 - Moment 5 - A man elected consul.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/07 - Moment 5 - A man elected consul.jpg",
+     "activity": "Who Counted?",
+     "label": "A man elected consul after serving as a quaestor and a praetor.",
+     "bytes": 21003
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/08 - Moment 6 - A woman who was.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Who Counted/08 - Moment 6 - A woman who was.jpg",
+     "activity": "Who Counted?",
+     "label": "A woman who was a citizen by birth.",
+     "bytes": 20631
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Your View/01 - Moment 1 - Yes honor and habit.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Your View/01 - Moment 1 - Yes honor and habit.jpg",
+     "activity": "Your View",
+     "label": "Yes, honor and habit can hold a country together",
+     "bytes": 20235
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Your View/02 - Moment 2 - No the rules must.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Your View/02 - Moment 2 - No the rules must.jpg",
+     "activity": "Your View",
+     "label": "No, the rules must be written down",
+     "bytes": 19912
+    },
+    {
+     "path": "Week 28/Lesson 2 - Consuls, Senate, and People/Your View/03 - Moment 3 - A country needs both.pdf",
+     "thumb": "thumbs/Week 28/Lesson 2 - Consuls, Senate, and People/Your View/03 - Moment 3 - A country needs both.jpg",
+     "activity": "Your View",
+     "label": "A country needs both",
+     "bytes": 19409
+    }
+   ]
+  }
+ ]
+}

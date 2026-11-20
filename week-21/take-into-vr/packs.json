@@ -1,0 +1,245 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "The Ionian Revolt Against Persia and Darius's Revenge",
+   "week": 21,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "The Ionian Revolt Against Persia and Darius's Revenge"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · Ionia and the Aegean Crossing",
+       "caption": "Follow the Aegean Sea from the Greek mainland on the left to the coast of Ionia on the right. Notice how much open water lies between them, and how many islands could be stepping stones.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Positions are approximate."
+      }
+     ]
+    },
+    {
+     "name": "A Merchant of Miletus",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Uneasy: I cannot vote on my taxes",
+       "short": "Uneasy I cannot vote"
+      },
+      {
+       "type": "moment",
+       "text": "Content: trade is good for business",
+       "short": "Content trade is good"
+      },
+      {
+       "type": "moment",
+       "text": "Torn: I like the money but I envy Athens",
+       "short": "Torn I like the"
+      }
+     ]
+    },
+    {
+     "name": "From Naxos to Eretria",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The Persian fleet wins near Lade (494 BC).",
+       "short": "The Persian fleet wins"
+      },
+      {
+       "type": "moment",
+       "text": "Athenian and Eretrian ships help the Ionians, and Sardis burns.",
+       "short": "Athenian and Eretrian ships"
+      },
+      {
+       "type": "moment",
+       "text": "Aristagoras's attack on Naxos fails.",
+       "short": "Aristagorass attack on Naxos"
+      },
+      {
+       "type": "moment",
+       "text": "Persia destroys Miletus.",
+       "short": "Persia destroys Miletus"
+      },
+      {
+       "type": "moment",
+       "text": "A Persian fleet crosses the Aegean and destroys Eretria (490 BC).",
+       "short": "A Persian fleet crosses"
+      },
+      {
+       "type": "moment",
+       "text": "Aristagoras gives up his tyranny and calls the Ionian cities to revolt (499 BC).",
+       "short": "Aristagoras gives up his"
+      }
+     ]
+    },
+    {
+     "name": "Two Ways of Seeing the War",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Persian view"
+      },
+      {
+       "type": "sign",
+       "label": "The Greek view"
+      },
+      {
+       "type": "moment",
+       "text": "Athens sided with the rebels and set one of my cities on fire.",
+       "short": "Athens sided with the"
+      },
+      {
+       "type": "moment",
+       "text": "This is a matter of freedom.",
+       "short": "This is a matter"
+      },
+      {
+       "type": "moment",
+       "text": "We must punish the cities that burned Sardis.",
+       "short": "We must punish the"
+      },
+      {
+       "type": "moment",
+       "text": "This is a matter of order and punishment.",
+       "short": "This is a matter"
+      },
+      {
+       "type": "moment",
+       "text": "In Athens, men decide such things for themselves. We should too.",
+       "short": "In Athens men decide"
+      },
+      {
+       "type": "moment",
+       "text": "No Greek city should ever again help my subjects rebel.",
+       "short": "No Greek city should"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Marathon: Ten Thousand Athenians Against an Empire",
+   "week": 21,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Marathon: Ten Thousand Athenians Against an Empire"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l2-map-main.png",
+       "label": "Main map · Attica and the Road to Athens",
+       "caption": "Marathon lay on the eastern coast of Attica, north and east of Athens. Notice how far Sparta lay to the southwest.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      },
+      {
+       "type": "picture",
+       "img": "l2-marathon-tumulus.jpg",
+       "label": "The plain of Marathon today",
+       "caption": "A grassy mound stands among olive trees, with mountains behind it. It is the mound traditionally said to cover the Athenian dead.",
+       "credit": "Photo: George E. Koronaios, Wikimedia Commons, CC0."
+      }
+     ]
+    },
+    {
+     "name": "The Road to Marathon",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The Persians burn the temples of Eretria",
+       "short": "The Persians burn the"
+      },
+      {
+       "type": "moment",
+       "text": "The Persian fleet lands at Marathon",
+       "short": "The Persian fleet lands"
+      },
+      {
+       "type": "moment",
+       "text": "The Greek hoplites charge the Persian line",
+       "short": "The Greek hoplites charge"
+      },
+      {
+       "type": "moment",
+       "text": "The Athenian generals vote on whether to fight",
+       "short": "The Athenian generals vote"
+      }
+     ]
+    },
+    {
+     "name": "The Tied Vote",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Vote to wait inside the walls"
+      },
+      {
+       "type": "sign",
+       "label": "Vote to march out and fight"
+      }
+     ]
+    },
+    {
+     "name": "Record or Legend?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "From Herodotus"
+      },
+      {
+       "type": "sign",
+       "label": "From legend or tradition"
+      },
+      {
+       "type": "moment",
+       "text": "A runner ran from Marathon to Athens, announced the victory, and died.",
+       "short": "A runner ran from"
+      },
+      {
+       "type": "moment",
+       "text": "Callimachus voted for battle after Miltiades urged him.",
+       "short": "Callimachus voted for battle"
+      },
+      {
+       "type": "moment",
+       "text": "Pheidippides ran to Sparta to ask for help.",
+       "short": "Pheidippides ran to Sparta"
+      },
+      {
+       "type": "moment",
+       "text": "Our modern marathon race remembers the runner who died.",
+       "short": "Our modern marathon race"
+      },
+      {
+       "type": "moment",
+       "text": "A mound near the plain is said to cover the Athenian dead.",
+       "short": "A mound near the"
+      },
+      {
+       "type": "moment",
+       "text": "Herodotus says that 192 Athenians died.",
+       "short": "Herodotus says that Athenians"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

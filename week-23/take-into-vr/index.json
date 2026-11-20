@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "module": "World History Spring",
+ "made": "2026-11-19",
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "week": 23,
+   "lesson": 1,
+   "title": "From Delian League to Athenian Empire",
+   "folder": "Week 23/Lesson 1 - From Delian League to Athenian Empire",
+   "combined": {
+    "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/Lesson 1 - all cards.pdf",
+    "bytes": 2064603
+   },
+   "files": [
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/Maps and Pictures/01 - Main map The Athenian Sea Empire.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/Maps and Pictures/01 - Main map The Athenian Sea Empire.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · The Athenian Sea Empire",
+     "bytes": 2050677
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/01 - Moment 1 - Most members stop sending.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/01 - Moment 1 - Most members stop sending.jpg",
+     "activity": "League to Empire",
+     "label": "Most members stop sending ships and send tribute to Athens instead.",
+     "bytes": 20259
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/02 - Moment 2 - The treasury moves from.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/02 - Moment 2 - The treasury moves from.jpg",
+     "activity": "League to Empire",
+     "label": "The treasury moves from Delos to Athens (about 454 BC).",
+     "bytes": 22354
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/03 - Moment 3 - Naxos and Thasos try.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/03 - Moment 3 - Naxos and Thasos try.jpg",
+     "activity": "League to Empire",
+     "label": "Naxos and Thasos try to leave and are forced to stay.",
+     "bytes": 20049
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/04 - Moment 4 - The league fights Persia.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/04 - Moment 4 - The league fights Persia.jpg",
+     "activity": "League to Empire",
+     "label": "The league fights Persia and frees Greek cities along the coast.",
+     "bytes": 20513
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/05 - Moment 5 - Athens and its allies.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League to Empire/05 - Moment 5 - Athens and its allies.jpg",
+     "activity": "League to Empire",
+     "label": "Athens and its allies form the Delian League (478 BC).",
+     "bytes": 22406
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/01 - Sign - At first.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/01 - Sign - At first.jpg",
+     "activity": "League Members: Then and Later",
+     "label": "At first",
+     "bytes": 19618
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/02 - Sign - Later.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/02 - Sign - Later.jpg",
+     "activity": "League Members: Then and Later",
+     "label": "Later",
+     "bytes": 19744
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/03 - Moment 1 - Members that tried to.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/03 - Moment 1 - Members that tried to.jpg",
+     "activity": "League Members: Then and Later",
+     "label": "Members that tried to leave were forced to stay.",
+     "bytes": 20678
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/04 - Moment 2 - Most members sent tribute.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/04 - Moment 2 - Most members sent tribute.jpg",
+     "activity": "League Members: Then and Later",
+     "label": "Most members sent tribute to Athens instead of ships.",
+     "bytes": 20355
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/05 - Moment 3 - Members sent ships or.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/05 - Moment 3 - Members sent ships or.jpg",
+     "activity": "League Members: Then and Later",
+     "label": "Members sent ships or money to fight Persia.",
+     "bytes": 19872
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/06 - Moment 4 - The league freed Greek.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/League Members Then and Later/06 - Moment 4 - The league freed Greek.jpg",
+     "activity": "League Members: Then and Later",
+     "label": "The league freed Greek cities along the coast.",
+     "bytes": 19794
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/QUICK CHECK-IN/01 - Moment 1 - Wise citizens learn how.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/QUICK CHECK-IN/01 - Moment 1 - Wise citizens learn how.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Wise: citizens learn how to govern",
+     "bytes": 19714
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/QUICK CHECK-IN/02 - Moment 2 - Only popular the best.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/QUICK CHECK-IN/02 - Moment 2 - Only popular the best.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Only popular: the best speaker wins",
+     "bytes": 19611
+    },
+    {
+     "path": "Week 23/Lesson 1 - From Delian League to Athenian Empire/QUICK CHECK-IN/03 - Moment 3 - Some of both.pdf",
+     "thumb": "thumbs/Week 23/Lesson 1 - From Delian League to Athenian Empire/QUICK CHECK-IN/03 - Moment 3 - Some of both.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Some of both",
+     "bytes": 18908
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "week": 23,
+   "lesson": 2,
+   "title": "The Parthenon and the Theater of Dionysus",
+   "folder": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus",
+   "combined": {
+    "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Lesson 2 - all cards.pdf",
+    "bytes": 776870
+   },
+   "files": [
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Maps and Pictures/01 - Main map Athens at Its Height.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Maps and Pictures/01 - Main map Athens at Its Height.jpg",
+     "activity": "Maps and Pictures",
+     "label": "Main map · Athens at Its Height",
+     "bytes": 549930
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Maps and Pictures/02 - The Acropolis, as a painter imagined it.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Maps and Pictures/02 - The Acropolis, as a painter imagined it.jpg",
+     "activity": "Maps and Pictures",
+     "label": "The Acropolis, as a painter imagined it",
+     "bytes": 236743
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/QUICK CHECK-IN/01 - Sign - Only the people of Athens.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/QUICK CHECK-IN/01 - Sign - Only the people of Athens.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Only the people of Athens",
+     "bytes": 19014
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/QUICK CHECK-IN/02 - Sign - Everyone Athens defended.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/QUICK CHECK-IN/02 - Sign - Everyone Athens defended.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Everyone Athens defended",
+     "bytes": 19112
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/QUICK CHECK-IN/03 - Sign - Each city should decide for itself.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/QUICK CHECK-IN/03 - Sign - Each city should decide for itself.jpg",
+     "activity": "QUICK CHECK-IN",
+     "label": "Each city should decide for itself",
+     "bytes": 19579
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/01 - Sign - Glory for one man alone.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/01 - Sign - Glory for one man alone.jpg",
+     "activity": "Whose Glory?",
+     "label": "Glory for one man alone",
+     "bytes": 18681
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/02 - Sign - A gift that won glory for everyone.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/02 - Sign - A gift that won glory for everyone.jpg",
+     "activity": "Whose Glory?",
+     "label": "A gift that won glory for everyone",
+     "bytes": 19616
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/03 - Moment 1 - A warriors honor that.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/03 - Moment 1 - A warriors honor that.jpg",
+     "activity": "Whose Glory?",
+     "label": "A warrior's honor that did nothing for his city.",
+     "bytes": 20240
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/04 - Moment 2 - If his chorus won.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/04 - Moment 2 - If his chorus won.jpg",
+     "activity": "Whose Glory?",
+     "label": "If his chorus won, the sponsor won glory, and so did the city.",
+     "bytes": 20361
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/05 - Moment 3 - The love of contest.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/05 - Moment 3 - The love of contest.jpg",
+     "activity": "Whose Glory?",
+     "label": "The love of contest was put to use for the whole community.",
+     "bytes": 20738
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/06 - Moment 4 - A rich citizen pays.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/06 - Moment 4 - A rich citizen pays.jpg",
+     "activity": "Whose Glory?",
+     "label": "A rich citizen pays for the training and costumes of a chorus.",
+     "bytes": 20793
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/07 - Moment 5 - A hero fights to.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Whose Glory/07 - Moment 5 - A hero fights to.jpg",
+     "activity": "Whose Glory?",
+     "label": "A hero fights to win honor only for himself, as in the Homeric stories.",
+     "bytes": 20591
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Your View/01 - Moment 1 - Pericles was right.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Your View/01 - Moment 1 - Pericles was right.jpg",
+     "activity": "Your View",
+     "label": "Pericles was right",
+     "bytes": 19271
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Your View/02 - Moment 2 - His enemies were right.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Your View/02 - Moment 2 - His enemies were right.jpg",
+     "activity": "Your View",
+     "label": "His enemies were right",
+     "bytes": 18569
+    },
+    {
+     "path": "Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Your View/03 - Moment 3 - Beauty matters and so.pdf",
+     "thumb": "thumbs/Week 23/Lesson 2 - The Parthenon and the Theater of Dionysus/Your View/03 - Moment 3 - Beauty matters and so.jpg",
+     "activity": "Your View",
+     "label": "Beauty matters, and so does how it was paid for",
+     "bytes": 20309
+    }
+   ]
+  }
+ ]
+}

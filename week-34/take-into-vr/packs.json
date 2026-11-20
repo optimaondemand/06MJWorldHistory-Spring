@@ -1,0 +1,244 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "Octavian, Antony, and the Second Triumvirate",
+   "week": 34,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Octavian, Antony, and the Second Triumvirate"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-main.png",
+       "label": "Main map · Where the Story Happens",
+       "caption": "Every place named in the reading is on this map, with its name beside it.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain."
+      }
+     ]
+    },
+    {
+     "name": "The Triumvirs",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The armies fight at Philippi",
+       "short": "The armies fight at"
+      },
+      {
+       "type": "moment",
+       "text": "Octavian, Antony, and Lepidus meet on an island in a river",
+       "short": "Octavian Antony and Lepidus"
+      },
+      {
+       "type": "moment",
+       "text": "The three publish lists of men to be killed",
+       "short": "The three publish lists"
+      },
+      {
+       "type": "moment",
+       "text": "Caesar's will names Octavian as his heir",
+       "short": "Caesars will names Octavian"
+      },
+      {
+       "type": "moment",
+       "text": "Antony meets Cleopatra at Tarsus",
+       "short": "Antony meets Cleopatra at"
+      },
+      {
+       "type": "moment",
+       "text": "Cicero is caught and killed",
+       "short": "Cicero is caught and"
+      }
+     ]
+    },
+    {
+     "name": "Two Halves of the World",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Antony's share"
+      },
+      {
+       "type": "sign",
+       "label": "Octavian's share"
+      },
+      {
+       "type": "moment",
+       "text": "Took land from Italian farmers, who lost their homes.",
+       "short": "Took land from Italian"
+      },
+      {
+       "type": "moment",
+       "text": "Had the harder task of settling veterans in Italy.",
+       "short": "Had the harder task"
+      },
+      {
+       "type": "moment",
+       "text": "Met Cleopatra at Tarsus in 41 BC.",
+       "short": "Met Cleopatra at Tarsus"
+      },
+      {
+       "type": "moment",
+       "text": "Took the West as his share.",
+       "short": "Took the West as"
+      },
+      {
+       "type": "moment",
+       "text": "Took the rich East, with Greece and Asia.",
+       "short": "Took the rich East"
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Courage to hide someone in danger",
+       "short": "Courage to hide someone"
+      },
+      {
+       "type": "moment",
+       "text": "Courage to speak out",
+       "short": "Courage to speak out"
+      },
+      {
+       "type": "moment",
+       "text": "Knowing the cost and choosing anyway",
+       "short": "Knowing the cost and"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "Actium and the First Emperor",
+   "week": 34,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "Actium and the First Emperor"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l3-map-main.png",
+       "label": "Main map · Rome, Actium, and Egypt",
+       "caption": "Every place named in the reading is on this map, with its name beside it.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. The sea route is approximate."
+      }
+     ]
+    },
+    {
+     "name": "From Alexandria to the First Emperor",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Antony names Cleopatra's children rulers of eastern lands (34 BC).",
+       "short": "Antony names Cleopatras children"
+      },
+      {
+       "type": "moment",
+       "text": "Octavian marches into Alexandria (30 BC).",
+       "short": "Octavian marches into Alexandria"
+      },
+      {
+       "type": "moment",
+       "text": "Octavian gives up his special powers and is named Augustus (27 BC).",
+       "short": "Octavian gives up his"
+      },
+      {
+       "type": "moment",
+       "text": "The two fleets meet off Actium (31 BC).",
+       "short": "The two fleets meet"
+      }
+     ]
+    },
+    {
+     "name": "What Augustus Kept and What He Held",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Kept for show"
+      },
+      {
+       "type": "sign",
+       "label": "Real power"
+      },
+      {
+       "type": "moment",
+       "text": "The old offices.",
+       "short": "The old offices"
+      },
+      {
+       "type": "moment",
+       "text": "Command of the armies.",
+       "short": "Command of the armies"
+      },
+      {
+       "type": "moment",
+       "text": "The old names and costumes.",
+       "short": "The old names and"
+      },
+      {
+       "type": "moment",
+       "text": "The power of a tribune for life.",
+       "short": "The power of a"
+      }
+     ]
+    },
+    {
+     "name": "What Augustus Gave Rome",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The army"
+      },
+      {
+       "type": "sign",
+       "label": "The city"
+      },
+      {
+       "type": "sign",
+       "label": "The peace"
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A safe life"
+      },
+      {
+       "type": "sign",
+       "label": "A life with a voice"
+      },
+      {
+       "type": "sign",
+       "label": "It is hard to separate them"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

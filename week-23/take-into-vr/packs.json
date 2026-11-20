@@ -1,0 +1,224 @@
+{
+ "module": "World History Spring",
+ "note": "Signs (the groups, choices, parts and words an activity names), numbered moments (the statements students sort, judge or put in order) and the maps and pictures the lesson shows, with the page's own captions and credits. Cover art and Mr. Peregrin are left out. Built by make_packs.py from the live lesson pages; run it again after any lesson change.",
+ "look": {
+  "accent": "#C7922C",
+  "paper": "#FFFCF6",
+  "ink": "#1F1A15",
+  "muted": "#5B5148",
+  "font": "Marcellus, Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "lesson-1.html",
+   "title": "From Delian League to Athenian Empire",
+   "week": 23,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "From Delian League to Athenian Empire"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l1-map-route.png",
+       "label": "Main map · The Athenian Sea Empire",
+       "caption": "Notice how many islands and coastal cities ring the Aegean Sea. Athens used the sea to link them, and to rule them.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Places are approximate."
+      }
+     ]
+    },
+    {
+     "name": "League to Empire",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Most members stop sending ships and send tribute to Athens instead.",
+       "short": "Most members stop sending"
+      },
+      {
+       "type": "moment",
+       "text": "The treasury moves from Delos to Athens (about 454 BC).",
+       "short": "The treasury moves from"
+      },
+      {
+       "type": "moment",
+       "text": "Naxos and Thasos try to leave and are forced to stay.",
+       "short": "Naxos and Thasos try"
+      },
+      {
+       "type": "moment",
+       "text": "The league fights Persia and frees Greek cities along the coast.",
+       "short": "The league fights Persia"
+      },
+      {
+       "type": "moment",
+       "text": "Athens and its allies form the Delian League (478 BC).",
+       "short": "Athens and its allies"
+      }
+     ]
+    },
+    {
+     "name": "League Members: Then and Later",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "At first"
+      },
+      {
+       "type": "sign",
+       "label": "Later"
+      },
+      {
+       "type": "moment",
+       "text": "Members that tried to leave were forced to stay.",
+       "short": "Members that tried to"
+      },
+      {
+       "type": "moment",
+       "text": "Most members sent tribute to Athens instead of ships.",
+       "short": "Most members sent tribute"
+      },
+      {
+       "type": "moment",
+       "text": "Members sent ships or money to fight Persia.",
+       "short": "Members sent ships or"
+      },
+      {
+       "type": "moment",
+       "text": "The league freed Greek cities along the coast.",
+       "short": "The league freed Greek"
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Wise: citizens learn how to govern",
+       "short": "Wise citizens learn how"
+      },
+      {
+       "type": "moment",
+       "text": "Only popular: the best speaker wins",
+       "short": "Only popular the best"
+      },
+      {
+       "type": "moment",
+       "text": "Some of both",
+       "short": "Some of both"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "lesson-2.html",
+   "title": "The Parthenon and the Theater of Dionysus",
+   "week": 23,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Maps and Pictures",
+     "verify": [
+      "The Parthenon and the Theater of Dionysus"
+     ],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "l3-map.png",
+       "label": "Main map · Athens at Its Height",
+       "caption": "Athens and its harbor, Piraeus, sat close together on the coast. The city stood at the center of a sea empire.",
+       "credit": "Map drawn for this lesson. Terrain: NOAA ETOPO1 via OpenTopoData, public domain. Places are approximate."
+      },
+      {
+       "type": "picture",
+       "img": "l3-klenze-acropolis.jpg",
+       "label": "The Acropolis, as a painter imagined it",
+       "caption": "A German painter made this view in 1846 from what scholars knew then; it is not a photograph of ancient Athens.",
+       "credit": "Leo von Klenze, 1846, Neue Pinakothek, Munich. Wikimedia Commons, public domain."
+      }
+     ]
+    },
+    {
+     "name": "QUICK CHECK-IN",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Only the people of Athens"
+      },
+      {
+       "type": "sign",
+       "label": "Everyone Athens defended"
+      },
+      {
+       "type": "sign",
+       "label": "Each city should decide for itself"
+      }
+     ]
+    },
+    {
+     "name": "Whose Glory?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Glory for one man alone"
+      },
+      {
+       "type": "sign",
+       "label": "A gift that won glory for everyone"
+      },
+      {
+       "type": "moment",
+       "text": "A warrior's honor that did nothing for his city.",
+       "short": "A warriors honor that"
+      },
+      {
+       "type": "moment",
+       "text": "If his chorus won, the sponsor won glory, and so did the city.",
+       "short": "If his chorus won"
+      },
+      {
+       "type": "moment",
+       "text": "The love of contest was put to use for the whole community.",
+       "short": "The love of contest"
+      },
+      {
+       "type": "moment",
+       "text": "A rich citizen pays for the training and costumes of a chorus.",
+       "short": "A rich citizen pays"
+      },
+      {
+       "type": "moment",
+       "text": "A hero fights to win honor only for himself, as in the Homeric stories.",
+       "short": "A hero fights to"
+      }
+     ]
+    },
+    {
+     "name": "Your View",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Pericles was right",
+       "short": "Pericles was right"
+      },
+      {
+       "type": "moment",
+       "text": "His enemies were right",
+       "short": "His enemies were right"
+      },
+      {
+       "type": "moment",
+       "text": "Beauty matters, and so does how it was paid for",
+       "short": "Beauty matters and so"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
